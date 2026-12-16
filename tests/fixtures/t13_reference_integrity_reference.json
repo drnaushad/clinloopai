@@ -1,0 +1,1122 @@
+{
+  "description": "Independent hand-authored synthetic T13 reference and prediction contract. No authentic records, human review, unseen evaluation, or clinical authorization.",
+  "packet": {
+    "schema_version": 1,
+    "synthetic_only": true,
+    "dataset_id": "t13-independent-engineering",
+    "version": "1",
+    "purpose": "development",
+    "partition_axes": [
+      "patient",
+      "document",
+      "site",
+      "template"
+    ],
+    "governance": {
+      "human_qualification": "pending",
+      "study_authorization": "pending",
+      "clinical_use_authorized": false
+    },
+    "documents": [
+      {
+        "id": "doc_en_positive_0",
+        "site": "site_en_positive",
+        "source": "synthetic_report",
+        "patient": "patient_en_positive",
+        "document_group": "document_group_en_positive",
+        "version": "1",
+        "text": "SYNTHETIC 0-0\nRight nodule: repeat CT.\nEND",
+        "sha256": "7bfa40444aa5b685c36fc8ef69db480bfeafec91a11494e54acb023b312e223b",
+        "language": "en",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_ko_positive_0",
+        "site": "site_ko_positive",
+        "source": "synthetic_report",
+        "patient": "patient_ko_positive",
+        "document_group": "document_group_ko_positive",
+        "version": "1",
+        "text": "SYNTHETIC 1-0\n좌측 결절: CT 추적 권고.\nEND",
+        "sha256": "fc54a68d22e14144ead3d73d391abad805dc1e0b825405c967637c974d7f4cfc",
+        "language": "ko",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_negative_0",
+        "site": "site_negative",
+        "source": "synthetic_report",
+        "patient": "patient_negative",
+        "document_group": "document_group_negative",
+        "version": "1",
+        "text": "SYNTHETIC 2-0\nNo follow-up recommendation in complete synthetic source.\nEND",
+        "sha256": "9d7e051784d4ea8236ed4d60b6f2275030f6abd623ee6f684bba1e50b6bd42f2",
+        "language": "en",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_multi_target_0",
+        "site": "site_multi_target",
+        "source": "synthetic_report",
+        "patient": "patient_multi_target",
+        "document_group": "document_group_multi_target",
+        "version": "1",
+        "text": "SYNTHETIC 3-0\nRight nodule CT follow-up.\nEND",
+        "sha256": "6228e39d95f2c96e06b874578a83c05c3f116ddafb0a4d179d84b7d59f0e4f0b",
+        "language": "mixed",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_multi_target_1",
+        "site": "site_multi_target",
+        "source": "synthetic_report",
+        "patient": "patient_multi_target",
+        "document_group": "document_group_multi_target",
+        "version": "1",
+        "text": "SYNTHETIC 3-1\n왼쪽 결절 CT 추적.\nEND",
+        "sha256": "b8814cdb46fffdf82b33da7d90210352a2e0e6aad73bee14d2255ba379ba5fa7",
+        "language": "mixed",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_longitudinal_0",
+        "site": "site_longitudinal",
+        "source": "synthetic_report",
+        "patient": "patient_longitudinal",
+        "document_group": "document_group_longitudinal",
+        "version": "1",
+        "text": "SYNTHETIC 4-0\nJanuary nodule repeat CT.\nEND",
+        "sha256": "dd66c465c15ee083f591820373af11ac8592e1e2eb248a9e3a3101cb85864129",
+        "language": "en",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_longitudinal_1",
+        "site": "site_longitudinal",
+        "source": "synthetic_report",
+        "patient": "patient_longitudinal",
+        "document_group": "document_group_longitudinal",
+        "version": "1",
+        "text": "SYNTHETIC 4-1\nJuly nodule repeat CT.\nEND",
+        "sha256": "807270b82a3343c0260a058784c65e54680e879c57ae121e2b4f0a4e8d0b3ca9",
+        "language": "en",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_ambiguous_0",
+        "site": "site_ambiguous",
+        "source": "synthetic_report",
+        "patient": "patient_ambiguous",
+        "document_group": "document_group_ambiguous",
+        "version": "1",
+        "text": "SYNTHETIC 5-0\nFinding unclear; repeat CT recommended.\nEND",
+        "sha256": "603e0ea49642342d573ca994fdae4b3f266960d037cad62147f9f2323bc654ea",
+        "language": "en",
+        "completeness": "complete"
+      },
+      {
+        "id": "doc_incomplete_0",
+        "site": "site_incomplete",
+        "source": "synthetic_report",
+        "patient": "patient_incomplete",
+        "document_group": "document_group_incomplete",
+        "version": "1",
+        "text": "SYNTHETIC 6-0\n이전 검사 미상; CT 추적 권고.\nEND",
+        "sha256": "a21110b032ff1649aa558e2fd526a9341a5b4a531f22e33136b7a21e9a8f119d",
+        "language": "ko",
+        "completeness": "incomplete"
+      },
+      {
+        "id": "doc_evaluation_0",
+        "site": "site_evaluation",
+        "source": "synthetic_report",
+        "patient": "patient_evaluation",
+        "document_group": "document_group_evaluation",
+        "version": "1",
+        "text": "SYNTHETIC 7-0\nFuture simulation repeat CT.\nEND",
+        "sha256": "9d3b8f190a4c782dfb02c8aecb8f3b9241e72abc4a42e5cbe33530273d6353a7",
+        "language": "en",
+        "completeness": "complete"
+      }
+    ],
+    "cases": [
+      {
+        "id": "case_en_positive",
+        "partition": "development",
+        "patient_group": "group_en_positive",
+        "template_family": "template_en_positive",
+        "document_ids": [
+          "doc_en_positive_0"
+        ],
+        "reference": {
+          "id": "case_en_positive",
+          "patient_group": "group_en_positive",
+          "language": "en",
+          "instances": [
+            {
+              "id": "instance_en_positive_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_en_positive",
+              "finding": "finding_en_positive_0",
+              "action": "repeat-CT",
+              "episode": "episode_en_positive_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_en_positive_0": [
+            {
+              "document_id": "doc_en_positive_0",
+              "start": 14,
+              "end": 38,
+              "quote": "Right nodule: repeat CT."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "5966dc12c7b88ca1180ab6c2cd3fa49c449a970504e62d3e907c23df744fd5f4",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "5966dc12c7b88ca1180ab6c2cd3fa49c449a970504e62d3e907c23df744fd5f4",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "5966dc12c7b88ca1180ab6c2cd3fa49c449a970504e62d3e907c23df744fd5f4",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_ko_positive",
+        "partition": "development",
+        "patient_group": "group_ko_positive",
+        "template_family": "template_ko_positive",
+        "document_ids": [
+          "doc_ko_positive_0"
+        ],
+        "reference": {
+          "id": "case_ko_positive",
+          "patient_group": "group_ko_positive",
+          "language": "ko",
+          "instances": [
+            {
+              "id": "instance_ko_positive_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_ko_positive",
+              "finding": "finding_ko_positive_0",
+              "action": "repeat-CT",
+              "episode": "episode_ko_positive_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_ko_positive_0": [
+            {
+              "document_id": "doc_ko_positive_0",
+              "start": 14,
+              "end": 30,
+              "quote": "좌측 결절: CT 추적 권고."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "5970782315917546451ab9182d8b5e95e2f4ef25cf68c03606258a9cd12e0f00",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "5970782315917546451ab9182d8b5e95e2f4ef25cf68c03606258a9cd12e0f00",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "5970782315917546451ab9182d8b5e95e2f4ef25cf68c03606258a9cd12e0f00",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_negative",
+        "partition": "development",
+        "patient_group": "group_negative",
+        "template_family": "template_negative",
+        "document_ids": [
+          "doc_negative_0"
+        ],
+        "reference": {
+          "id": "case_negative",
+          "patient_group": "group_negative",
+          "language": "en",
+          "instances": []
+        },
+        "evidence": {},
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "20aa8bc199511aedfffc49b297174f0e7410c2f9620e63fcbdaf9fe2d26679bc",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "20aa8bc199511aedfffc49b297174f0e7410c2f9620e63fcbdaf9fe2d26679bc",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "20aa8bc199511aedfffc49b297174f0e7410c2f9620e63fcbdaf9fe2d26679bc",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_multi_target",
+        "partition": "development",
+        "patient_group": "group_multi_target",
+        "template_family": "template_multi_target",
+        "document_ids": [
+          "doc_multi_target_0",
+          "doc_multi_target_1"
+        ],
+        "reference": {
+          "id": "case_multi_target",
+          "patient_group": "group_multi_target",
+          "language": "mixed",
+          "instances": [
+            {
+              "id": "instance_multi_target_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_multi_target",
+              "finding": "finding_multi_target_0",
+              "action": "repeat-CT",
+              "episode": "episode_multi_target_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            },
+            {
+              "id": "instance_multi_target_1",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_multi_target",
+              "finding": "finding_multi_target_1",
+              "action": "repeat-CT",
+              "episode": "episode_multi_target_1",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_multi_target_0": [
+            {
+              "document_id": "doc_multi_target_0",
+              "start": 14,
+              "end": 40,
+              "quote": "Right nodule CT follow-up."
+            }
+          ],
+          "instance_multi_target_1": [
+            {
+              "document_id": "doc_multi_target_1",
+              "start": 14,
+              "end": 26,
+              "quote": "왼쪽 결절 CT 추적."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "b4091ab06fed79efd52cc35c515a50008e5dc49803094a6b5c230b7c2facc3a3",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "b4091ab06fed79efd52cc35c515a50008e5dc49803094a6b5c230b7c2facc3a3",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "b4091ab06fed79efd52cc35c515a50008e5dc49803094a6b5c230b7c2facc3a3",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_longitudinal",
+        "partition": "development",
+        "patient_group": "group_longitudinal",
+        "template_family": "template_longitudinal",
+        "document_ids": [
+          "doc_longitudinal_0",
+          "doc_longitudinal_1"
+        ],
+        "reference": {
+          "id": "case_longitudinal",
+          "patient_group": "group_longitudinal",
+          "language": "en",
+          "instances": [
+            {
+              "id": "instance_longitudinal_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_longitudinal",
+              "finding": "finding_longitudinal_0",
+              "action": "repeat-CT",
+              "episode": "episode_longitudinal_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            },
+            {
+              "id": "instance_longitudinal_1",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_longitudinal",
+              "finding": "finding_longitudinal_1",
+              "action": "repeat-CT",
+              "episode": "episode_longitudinal_1",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_longitudinal_0": [
+            {
+              "document_id": "doc_longitudinal_0",
+              "start": 14,
+              "end": 39,
+              "quote": "January nodule repeat CT."
+            }
+          ],
+          "instance_longitudinal_1": [
+            {
+              "document_id": "doc_longitudinal_1",
+              "start": 14,
+              "end": 36,
+              "quote": "July nodule repeat CT."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "a9960d4662328e2756b92fe0d35ca356d43abdcbb1b7cbd9d7a4d831059abef1",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "a9960d4662328e2756b92fe0d35ca356d43abdcbb1b7cbd9d7a4d831059abef1",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "a9960d4662328e2756b92fe0d35ca356d43abdcbb1b7cbd9d7a4d831059abef1",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_ambiguous",
+        "partition": "development",
+        "patient_group": "group_ambiguous",
+        "template_family": "template_ambiguous",
+        "document_ids": [
+          "doc_ambiguous_0"
+        ],
+        "reference": {
+          "id": "case_ambiguous",
+          "patient_group": "group_ambiguous",
+          "language": "en",
+          "instances": [
+            {
+              "id": "instance_ambiguous_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_ambiguous",
+              "finding": null,
+              "action": "repeat-CT",
+              "episode": "episode_ambiguous_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "unresolved",
+              "closed": false,
+              "deadline": null,
+              "workflow": "review_required"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_ambiguous_0": [
+            {
+              "document_id": "doc_ambiguous_0",
+              "start": 14,
+              "end": 53,
+              "quote": "Finding unclear; repeat CT recommended."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "1cf11d2987a18217720cf125107392c4ccbd5d9c49ffe88a2c0b0997139132e6",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "1cf11d2987a18217720cf125107392c4ccbd5d9c49ffe88a2c0b0997139132e6",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "1cf11d2987a18217720cf125107392c4ccbd5d9c49ffe88a2c0b0997139132e6",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_incomplete",
+        "partition": "development",
+        "patient_group": "group_incomplete",
+        "template_family": "template_incomplete",
+        "document_ids": [
+          "doc_incomplete_0"
+        ],
+        "reference": {
+          "id": "case_incomplete",
+          "patient_group": "group_incomplete",
+          "language": "ko",
+          "instances": [
+            {
+              "id": "instance_incomplete_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_incomplete",
+              "finding": "finding_incomplete_0",
+              "action": "repeat-CT",
+              "episode": "episode_incomplete_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "unresolved",
+              "closed": false,
+              "deadline": null,
+              "workflow": "review_required"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_incomplete_0": [
+            {
+              "document_id": "doc_incomplete_0",
+              "start": 14,
+              "end": 33,
+              "quote": "이전 검사 미상; CT 추적 권고."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "ad746220eac70b15dcc2f43106312d24136f65a0d12196e3b31b30d53f1bc4de",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "ad746220eac70b15dcc2f43106312d24136f65a0d12196e3b31b30d53f1bc4de",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "ad746220eac70b15dcc2f43106312d24136f65a0d12196e3b31b30d53f1bc4de",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      },
+      {
+        "id": "case_evaluation",
+        "partition": "evaluation",
+        "patient_group": "group_evaluation",
+        "template_family": "template_evaluation",
+        "document_ids": [
+          "doc_evaluation_0"
+        ],
+        "reference": {
+          "id": "case_evaluation",
+          "patient_group": "group_evaluation",
+          "language": "en",
+          "instances": [
+            {
+              "id": "instance_evaluation_0",
+              "rule": "repeat-imaging",
+              "source": "synthetic_report",
+              "patient": "patient_evaluation",
+              "finding": "finding_evaluation_0",
+              "action": "repeat-CT",
+              "episode": "episode_evaluation_0",
+              "milestone": "followup",
+              "grounded": true,
+              "coverage": "supported",
+              "closed": false,
+              "deadline": null,
+              "workflow": "open"
+            }
+          ]
+        },
+        "evidence": {
+          "instance_evaluation_0": [
+            {
+              "document_id": "doc_evaluation_0",
+              "start": 14,
+              "end": 42,
+              "quote": "Future simulation repeat CT."
+            }
+          ]
+        },
+        "annotations": [
+          {
+            "reviewer_id": "synthetic_reviewer_A",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "503ee7b2e0c6c676193a946d1f1922ecc17f8dc06ee66dff9fba2f3febf7eba5",
+            "independent": true
+          },
+          {
+            "reviewer_id": "synthetic_reviewer_B",
+            "origin": "synthetic_engineering",
+            "reference_sha256": "503ee7b2e0c6c676193a946d1f1922ecc17f8dc06ee66dff9fba2f3febf7eba5",
+            "independent": true
+          }
+        ],
+        "adjudication": {
+          "state": "resolved_synthetic",
+          "reviewer_id": "synthetic_adjudicator_C",
+          "reference_sha256": "503ee7b2e0c6c676193a946d1f1922ecc17f8dc06ee66dff9fba2f3febf7eba5",
+          "rationale": "Simulated engineering source check; no human clinical qualification."
+        }
+      }
+    ]
+  },
+  "arms": {
+    "baseline": {
+      "case_en_positive": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_en_positive_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_en_positive",
+            "finding": "finding_en_positive_0",
+            "action": "repeat-CT",
+            "episode": "episode_en_positive_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_en_positive_0": [
+            {
+              "document_id": "doc_en_positive_0",
+              "start": 14,
+              "end": 38,
+              "quote": "Right nodule: repeat CT."
+            }
+          ]
+        }
+      },
+      "case_ko_positive": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_ko_positive_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_ko_positive",
+            "finding": "finding_ko_positive_0",
+            "action": "repeat-CT",
+            "episode": "episode_ko_positive_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_ko_positive_0": [
+            {
+              "document_id": "doc_ko_positive_0",
+              "start": 14,
+              "end": 30,
+              "quote": "좌측 결절: CT 추적 권고."
+            }
+          ]
+        }
+      },
+      "case_negative": {
+        "status": "accepted",
+        "instances": [],
+        "evidence": {}
+      },
+      "case_multi_target": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_multi_target_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_multi_target",
+            "finding": "finding_multi_target_0",
+            "action": "repeat-CT",
+            "episode": "episode_multi_target_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          },
+          {
+            "id": "instance_multi_target_1",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_multi_target",
+            "finding": "finding_multi_target_1",
+            "action": "repeat-CT",
+            "episode": "episode_multi_target_1",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_multi_target_0": [
+            {
+              "document_id": "doc_multi_target_0",
+              "start": 14,
+              "end": 40,
+              "quote": "Right nodule CT follow-up."
+            }
+          ],
+          "instance_multi_target_1": [
+            {
+              "document_id": "doc_multi_target_1",
+              "start": 14,
+              "end": 26,
+              "quote": "왼쪽 결절 CT 추적."
+            }
+          ]
+        }
+      },
+      "case_longitudinal": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_longitudinal_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_longitudinal",
+            "finding": "finding_longitudinal_0",
+            "action": "repeat-CT",
+            "episode": "episode_longitudinal_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          },
+          {
+            "id": "instance_longitudinal_1",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_longitudinal",
+            "finding": "finding_longitudinal_1",
+            "action": "repeat-CT",
+            "episode": "episode_longitudinal_1",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_longitudinal_0": [
+            {
+              "document_id": "doc_longitudinal_0",
+              "start": 14,
+              "end": 39,
+              "quote": "January nodule repeat CT."
+            }
+          ],
+          "instance_longitudinal_1": [
+            {
+              "document_id": "doc_longitudinal_1",
+              "start": 14,
+              "end": 36,
+              "quote": "July nodule repeat CT."
+            }
+          ]
+        }
+      },
+      "case_ambiguous": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_ambiguous_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_ambiguous",
+            "finding": null,
+            "action": "repeat-CT",
+            "episode": "episode_ambiguous_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "unresolved",
+            "closed": false,
+            "deadline": null,
+            "workflow": "review_required"
+          }
+        ],
+        "evidence": {
+          "instance_ambiguous_0": [
+            {
+              "document_id": "doc_ambiguous_0",
+              "start": 14,
+              "end": 53,
+              "quote": "Finding unclear; repeat CT recommended."
+            }
+          ]
+        }
+      },
+      "case_incomplete": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_incomplete_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_incomplete",
+            "finding": "finding_incomplete_0",
+            "action": "repeat-CT",
+            "episode": "episode_incomplete_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "unresolved",
+            "closed": false,
+            "deadline": null,
+            "workflow": "review_required"
+          }
+        ],
+        "evidence": {
+          "instance_incomplete_0": [
+            {
+              "document_id": "doc_incomplete_0",
+              "start": 14,
+              "end": 33,
+              "quote": "이전 검사 미상; CT 추적 권고."
+            }
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "case_en_positive": {
+        "status": "accepted",
+        "instances": [],
+        "evidence": {}
+      },
+      "case_ko_positive": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_ko_positive_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_ko_positive",
+            "finding": "finding_ko_positive_0",
+            "action": "repeat-CT",
+            "episode": "episode_ko_positive_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_ko_positive_0": [
+            {
+              "document_id": "doc_ko_positive_0",
+              "start": 14,
+              "end": 30,
+              "quote": "좌측 결절: CT 추적 권고."
+            }
+          ]
+        }
+      },
+      "case_negative": {
+        "status": "accepted",
+        "instances": [],
+        "evidence": {}
+      },
+      "case_multi_target": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_multi_target_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_multi_target",
+            "finding": "wrong_finding",
+            "action": "repeat-CT",
+            "episode": "episode_multi_target_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          },
+          {
+            "id": "instance_multi_target_1",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_multi_target",
+            "finding": "finding_multi_target_1",
+            "action": "repeat-CT",
+            "episode": "episode_multi_target_1",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          },
+          {
+            "id": "duplicate_prediction",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_multi_target",
+            "finding": "finding_multi_target_1",
+            "action": "repeat-CT",
+            "episode": "episode_multi_target_1",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_multi_target_0": [
+            {
+              "document_id": "doc_multi_target_0",
+              "start": 14,
+              "end": 40,
+              "quote": "Right nodule CT follow-up."
+            }
+          ],
+          "instance_multi_target_1": [
+            {
+              "document_id": "doc_multi_target_1",
+              "start": 14,
+              "end": 26,
+              "quote": "왼쪽 결절 CT 추적."
+            }
+          ],
+          "duplicate_prediction": [
+            {
+              "document_id": "doc_multi_target_1",
+              "start": 14,
+              "end": 26,
+              "quote": "왼쪽 결절 CT 추적."
+            }
+          ]
+        }
+      },
+      "case_longitudinal": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_longitudinal_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_longitudinal",
+            "finding": "finding_longitudinal_0",
+            "action": "repeat-CT",
+            "episode": "episode_longitudinal_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "partial",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          },
+          {
+            "id": "instance_longitudinal_1",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_longitudinal",
+            "finding": "finding_longitudinal_1",
+            "action": "repeat-CT",
+            "episode": "episode_longitudinal_1",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-01-01T00:00:00Z",
+            "workflow": "open"
+          }
+        ],
+        "evidence": {
+          "instance_longitudinal_0": [
+            {
+              "document_id": "doc_longitudinal_0",
+              "start": 14,
+              "end": 39,
+              "quote": "January nodule repeat CT."
+            }
+          ],
+          "instance_longitudinal_1": [
+            {
+              "document_id": "doc_longitudinal_1",
+              "start": 14,
+              "end": 36,
+              "quote": "July nodule repeat CT."
+            }
+          ]
+        }
+      },
+      "case_ambiguous": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "instance_ambiguous_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_ambiguous",
+            "finding": null,
+            "action": "repeat-CT",
+            "episode": "episode_ambiguous_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "unresolved",
+            "closed": false,
+            "deadline": null,
+            "workflow": "review_required"
+          }
+        ],
+        "evidence": {
+          "instance_ambiguous_0": [
+            {
+              "document_id": "doc_ambiguous_0",
+              "start": 14,
+              "end": 53,
+              "quote": "Finding unclear; repeat CT recommended."
+            }
+          ]
+        }
+      },
+      "case_incomplete": {
+        "status": "review_required",
+        "instances": [
+          {
+            "id": "instance_incomplete_0",
+            "rule": "repeat-imaging",
+            "source": "synthetic_report",
+            "patient": "patient_incomplete",
+            "finding": "finding_incomplete_0",
+            "action": "repeat-CT",
+            "episode": "episode_incomplete_0",
+            "milestone": "followup",
+            "grounded": true,
+            "coverage": "unresolved",
+            "closed": false,
+            "deadline": null,
+            "workflow": "review_required"
+          }
+        ],
+        "evidence": {
+          "instance_incomplete_0": [
+            {
+              "document_id": "doc_incomplete_0",
+              "start": 14,
+              "end": 33,
+              "quote": "이전 검사 미상; CT 추적 권고."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

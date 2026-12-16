@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "synthetic_only": true,
+  "cases": [
+    {
+      "id": "AD01",
+      "split": "development",
+      "language": "en",
+      "patient": "adaptive-patient-AD01",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD01",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD01",
+          "version": "1",
+          "text": "Left breast mass Q measures 17 mm.\nCore needle biopsy of mass Q is recommended.\nFor core needle biopsy of mass Q: episode Encounter/adq; deadline 2027-04-01T09:00:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD01-ref-1",
+          "label": "Q",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/adq",
+          "deadline": "2027-04-01T09:00:00+09:00",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 35,
+              "quote": "Left breast mass Q measures 17 mm.\n"
+            },
+            {
+              "start": 35,
+              "end": 80,
+              "quote": "Core needle biopsy of mass Q is recommended.\n"
+            },
+            {
+              "start": 80,
+              "end": 173,
+              "quote": "For core needle biopsy of mass Q: episode Encounter/adq; deadline 2027-04-01T09:00:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "explicit-context"
+    },
+    {
+      "id": "AD02",
+      "split": "development",
+      "language": "en",
+      "patient": "adaptive-patient-AD02",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD02",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD02",
+          "version": "1",
+          "text": "Right breast lesion R measures 4 mm.\nFine needle aspiration of lesion R is recommended.\nFor fine needle aspiration of lesion R: episode Encounter/adr; deadline 2027-04-02T11:00:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD02-ref-1",
+          "label": "R",
+          "action": "fine_needle_aspiration",
+          "episode": "Encounter/adr",
+          "deadline": "2027-04-02T11:00:00+09:00",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 37,
+              "quote": "Right breast lesion R measures 4 mm.\n"
+            },
+            {
+              "start": 37,
+              "end": 88,
+              "quote": "Fine needle aspiration of lesion R is recommended.\n"
+            },
+            {
+              "start": 88,
+              "end": 187,
+              "quote": "For fine needle aspiration of lesion R: episode Encounter/adr; deadline 2027-04-02T11:00:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "explicit-context"
+    },
+    {
+      "id": "AD03",
+      "split": "development",
+      "language": "en",
+      "patient": "adaptive-patient-AD03",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD03",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD03",
+          "version": "1",
+          "text": "Left breast mass S measures 19 mm.\nBiopsy of mass S is recommended.\nFor biopsy of mass S: episode Encounter/ads1; deadline 2027-04-03T10:00:00+09:00.\nFor biopsy of mass S: episode Encounter/ads2; deadline 2027-04-04T10:00:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD03-ref-1",
+          "label": "S",
+          "action": "biopsy_unspecified",
+          "episode": null,
+          "deadline": null,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 35,
+              "quote": "Left breast mass S measures 19 mm.\n"
+            },
+            {
+              "start": 35,
+              "end": 68,
+              "quote": "Biopsy of mass S is recommended.\n"
+            },
+            {
+              "start": 68,
+              "end": 150,
+              "quote": "For biopsy of mass S: episode Encounter/ads1; deadline 2027-04-03T10:00:00+09:00.\n"
+            },
+            {
+              "start": 150,
+              "end": 232,
+              "quote": "For biopsy of mass S: episode Encounter/ads2; deadline 2027-04-04T10:00:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "conflicting-context"
+    },
+    {
+      "id": "AD04",
+      "split": "development",
+      "language": "en",
+      "patient": "adaptive-patient-AD04",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD04",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD04",
+          "version": "1",
+          "text": "Right breast mass T measures 9 mm.\nCore needle biopsy of mass T is recommended.\nEpisode: Encounter/adt. Deadline: 2027-04-05T12:00:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD04-ref-1",
+          "label": "T",
+          "action": "core_needle_biopsy",
+          "episode": null,
+          "deadline": null,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 35,
+              "quote": "Right breast mass T measures 9 mm.\n"
+            },
+            {
+              "start": 35,
+              "end": 80,
+              "quote": "Core needle biopsy of mass T is recommended.\n"
+            },
+            {
+              "start": 80,
+              "end": 141,
+              "quote": "Episode: Encounter/adt. Deadline: 2027-04-05T12:00:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "unscoped-metadata"
+    },
+    {
+      "id": "AD05",
+      "split": "development",
+      "language": "ko",
+      "patient": "adaptive-patient-AD05",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD05",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD05",
+          "version": "1",
+          "text": "좌측 유방 종괴 R은 13 mm입니다.\n종괴 R에 대한 중심부 바늘 생검을 권고합니다.\n종괴 R의 중심부 바늘 생검 메타데이터: 에피소드 Encounter/adkr; 기한 2027-04-06T09:30:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD05-ref-1",
+          "label": "R",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/adkr",
+          "deadline": "2027-04-06T09:30:00+09:00",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 22,
+              "quote": "좌측 유방 종괴 R은 13 mm입니다.\n"
+            },
+            {
+              "start": 22,
+              "end": 49,
+              "quote": "종괴 R에 대한 중심부 바늘 생검을 권고합니다.\n"
+            },
+            {
+              "start": 49,
+              "end": 123,
+              "quote": "종괴 R의 중심부 바늘 생검 메타데이터: 에피소드 Encounter/adkr; 기한 2027-04-06T09:30:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "explicit-context"
+    },
+    {
+      "id": "AD06",
+      "split": "development",
+      "language": "ko",
+      "patient": "adaptive-patient-AD06",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD06",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD06",
+          "version": "1",
+          "text": "우측 유방 병변 S는 8 mm입니다.\n병변 S에 대한 세침 흡인을 권고합니다.\n병변 S의 세침 흡인 메타데이터는 확정되지 않았습니다: 에피소드 Encounter/adks; 기한 2027-04-07T13:00:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD06-ref-1",
+          "label": "S",
+          "action": "fine_needle_aspiration",
+          "episode": null,
+          "deadline": null,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 21,
+              "quote": "우측 유방 병변 S는 8 mm입니다.\n"
+            },
+            {
+              "start": 21,
+              "end": 44,
+              "quote": "병변 S에 대한 세침 흡인을 권고합니다.\n"
+            },
+            {
+              "start": 44,
+              "end": 126,
+              "quote": "병변 S의 세침 흡인 메타데이터는 확정되지 않았습니다: 에피소드 Encounter/adks; 기한 2027-04-07T13:00:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "negated-metadata"
+    },
+    {
+      "id": "AD07",
+      "split": "development",
+      "language": "ko",
+      "patient": "adaptive-patient-AD07",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD07",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD07",
+          "version": "1",
+          "text": "최종 유방 검사. 의심스러운 유방 종괴가 없습니다.\n생검을 권고하지 않습니다. 과거 세침 흡인 시행 기록은 현재 권고가 아닙니다.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [],
+      "feature": "complete-negative"
+    },
+    {
+      "id": "AD08",
+      "split": "development",
+      "language": "ko",
+      "patient": "adaptive-patient-AD08",
+      "source": [
+        "adaptive-synthetic",
+        "documentary"
+      ],
+      "template_family": "adaptive-template-AD08",
+      "documents": [
+        {
+          "local_id": "adaptive-report-AD08",
+          "version": "1",
+          "text": "좌측 유방 종괴 N은 10 mm입니다.\n우측 유방 병변 P는 6 mm입니다.\n종괴 N에 대한 중심부 바늘 생검을 권고합니다.\n병변 P에 대한 세침 흡인을 권고합니다.\n종괴 N의 중심부 바늘 생검 메타데이터: 에피소드 Encounter/adkn; 기한 2027-04-08T10:00:00+09:00.\n병변 P의 세침 흡인 메타데이터: 에피소드 Encounter/adkp; 기한 2027-04-09T14:00:00+09:00.\n",
+          "text_status": "complete"
+        }
+      ],
+      "reference_instances": [
+        {
+          "id": "AD08-ref-1",
+          "label": "N",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/adkn",
+          "deadline": "2027-04-08T10:00:00+09:00",
+          "evidence": [
+            {
+              "start": 0,
+              "end": 22,
+              "quote": "좌측 유방 종괴 N은 10 mm입니다.\n"
+            },
+            {
+              "start": 43,
+              "end": 70,
+              "quote": "종괴 N에 대한 중심부 바늘 생검을 권고합니다.\n"
+            },
+            {
+              "start": 93,
+              "end": 167,
+              "quote": "종괴 N의 중심부 바늘 생검 메타데이터: 에피소드 Encounter/adkn; 기한 2027-04-08T10:00:00+09:00.\n"
+            }
+          ]
+        },
+        {
+          "id": "AD08-ref-2",
+          "label": "P",
+          "action": "fine_needle_aspiration",
+          "episode": "Encounter/adkp",
+          "deadline": "2027-04-09T14:00:00+09:00",
+          "evidence": [
+            {
+              "start": 22,
+              "end": 43,
+              "quote": "우측 유방 병변 P는 6 mm입니다.\n"
+            },
+            {
+              "start": 70,
+              "end": 93,
+              "quote": "병변 P에 대한 세침 흡인을 권고합니다.\n"
+            },
+            {
+              "start": 167,
+              "end": 237,
+              "quote": "병변 P의 세침 흡인 메타데이터: 에피소드 Encounter/adkp; 기한 2027-04-09T14:00:00+09:00.\n"
+            }
+          ]
+        }
+      ],
+      "feature": "multiple-target-method-context"
+    }
+  ]
+}

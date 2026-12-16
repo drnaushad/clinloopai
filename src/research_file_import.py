@@ -59,7 +59,9 @@ def _pdf(content: bytes, language: str) -> list[dict]:
         if not 1 <= len(pdf.pages) <= MAX_PAGES:
             raise ImportFailure('PDF exceeds 20 pages. No partial document was loaded.')
         for number, page in enumerate(pdf.pages, 1):
-            text = '\n'.join(line.rstrip() for line in (page.extract_text(layout=True) or '').splitlines()).strip('\n')
+            text = page.extract_text() or ''
+            native = text
+            ocr_text = None
             method, confidence = 'pdf-text', None
             # An image-bearing page may contain a scan plus a short searchable header.
             # OCR the full page instead of accepting that header as the complete report.
@@ -70,9 +72,11 @@ def _pdf(content: bytes, language: str) -> list[dict]:
                     raise ImportFailure('PDF exceeds the rendering limit. No partial document was loaded.')
                 text, confidence = _ocr(page.to_image(resolution=200).original, language)
                 method = 'ocr'
+                ocr_text = text
             if not text.strip():
                 raise ImportFailure('A page has no readable text. No partial document was loaded.')
-            pages.append({'number': number, 'text': _text(text), 'method': method, 'confidence': confidence})
+            from .clinloop_engine.document_sources import page_record
+            pages.append(page_record(number,native,ocr_text,confidence,method))
     return pages
 
 
@@ -96,7 +100,8 @@ def _image(content: bytes, language: str) -> list[dict]:
                 text, confidence = _ocr(frame, language)
                 if not text.strip():
                     raise ImportFailure('An image has no readable text. No partial document was loaded.')
-                pages.append({'number': index + 1, 'text': _text(text), 'method': 'ocr', 'confidence': confidence})
+                from .clinloop_engine.document_sources import page_record
+                pages.append(page_record(index+1,None,text,confidence,'ocr'))
     return pages
 
 
@@ -211,6 +216,7 @@ def _docx(content: bytes) -> list[dict]:
         properties = {'pPr', 'rPr', 'tblPr', 'tblGrid', 'trPr', 'tcPr', 'sectPr'}
         leaves = {'t', 'tab', 'br', 'cr', 'lastRenderedPageBreak'}
         blocked = {'vanish', 'webHidden', 'numPr', 'gridSpan', 'vMerge', 'textDirection',
+                   'vertAlign', 'strike', 'dstrike', 'position', 'rtl', 'bidi',
                    'headerReference', 'footerReference', 'rPrChange', 'pPrChange', 'sectPrChange',
                    'tblPrChange', 'trPrChange', 'tcPrChange'}
         def render(node):
@@ -241,7 +247,7 @@ def _docx(content: bytes) -> list[dict]:
         # Style inheritance/numbering can hide text or generate visible list labels.
         if 'word/styles.xml' in names:
             styles = ET.fromstring(archive.read('word/styles.xml'))
-            if any(node.tag.rsplit('}', 1)[-1] in {'vanish', 'webHidden'} for node in styles.iter()):
+            if any(node.tag.rsplit('}', 1)[-1] in {'vanish', 'webHidden', 'vertAlign', 'strike', 'dstrike', 'position', 'rtl', 'bidi'} for node in styles.iter()):
                 raise ImportFailure(failure)
             by_id = {style.attrib.get(ns + 'styleId'): style for style in styles.findall(ns + 'style')}
             used = [node.attrib.get(ns + 'val') for node in body.iter()
@@ -274,6 +280,12 @@ def import_document(content: bytes, filename: str, language: str = 'eng') -> dic
         raise ImportFailure('Choose a supported OCR language.')
     extension = filename.lower().rsplit('.', 1)[-1]
     try:
+        if extension in {'html', 'rtf'}:
+            from .clinloop_engine.safe_clinical_text import extract_safe_clinical_text
+            result = extract_safe_clinical_text(content, extension)
+            result.update(model_input_within_limit=result['text_review_allowed'] and 0 < len(result['text'].encode('utf8')) <= 6000,
+                          human_check_required=True, external_model_called=False)
+            return result
         if extension == 'pdf' and content.startswith(b'%PDF-'):
             result = {'kind': 'pdf', 'pages': _pdf(content, language), 'text_review_allowed': True}
         elif extension in {'png', 'jpg', 'jpeg', 'tif', 'tiff'}:
@@ -285,9 +297,17 @@ def import_document(content: bytes, filename: str, language: str = 'eng') -> dic
         else:
             raise ImportFailure('Choose a PDF, PNG, JPEG, TIFF or DICOM file.')
         pages = result['pages']
+        if pages:
+            from .clinloop_engine.document_sources import page_record, summary
+            pages=[p if 'representations' in p else page_record(p['number'],p['text'],None,p['confidence'],p['method']) for p in pages]
+            preservation=summary(pages,'\n\n')
+            allowed=result['text_review_allowed'] and preservation['text_review_allowed']
+            result.update(preservation,pages=pages,text_review_allowed=allowed)
+        else:
+            result.update(extraction_complete=False,source_document_complete='unknown',requires_representation_review=True)
         text = _text('\n\n'.join(page['text'] for page in pages))
         result.update(text=text, sha256=hashlib.sha256(content).hexdigest(), page_count=len(pages),
-                      model_input_within_limit=0 < len(text.encode('utf-8')) <= 6000,
+                      model_input_within_limit=result['text_review_allowed'] and 0 < len(text.encode('utf-8')) <= 6000,
                       human_check_required=True, external_model_called=False)
         return result
     except ImportFailure:

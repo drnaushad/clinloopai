@@ -262,7 +262,7 @@ def patient_graph(patient_id: str,
     _patient_resource(patient_id)
     store = get_store()
     resources, warnings = patient_record(patient_id, store, client_from_env(), pacs_from_env())
-    events_by_patient, w2 = bundle_to_events(resources)
+    events_by_patient, w2 = bundle_to_events(resources, source_identity=store.source_identity)
     graph = build_patient_graph(patient_id, events_by_patient.get(patient_id, []), when)
     for h in graph["hyperedges"]:
         try:
@@ -270,5 +270,6 @@ def patient_graph(patient_id: str,
             h["worklist"] = {"loop_key": row["loop_key"], "state": row["workflow_state"], "owner": row["owner"]}
         except KeyError:
             h["worklist"] = None
+    graph['source_namespace'] = store.source_identity.key if store.source_identity else None
     graph["warnings"] = warnings + w2
     return graph

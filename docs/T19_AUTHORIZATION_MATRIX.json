@@ -1,0 +1,1505 @@
+{
+  "baseline": "0cd29accde6815b280d933367548eeaa334bb5b7",
+  "routes": [
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 152,
+      "handler": "health_check",
+      "method": "GET",
+      "path_expression": "'/api/v1/health'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 161,
+      "handler": "list_cases",
+      "method": "GET",
+      "path_expression": "'/api/v1/cases'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 171,
+      "handler": "get_case",
+      "method": "GET",
+      "path_expression": "'/api/v1/cases/{scenario_id}'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 179,
+      "handler": "get_case_counterfactual",
+      "method": "GET",
+      "path_expression": "'/api/v1/cases/{scenario_id}/counterfactual'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 201,
+      "handler": "close_clinical_loop",
+      "method": "POST",
+      "path_expression": "'/api/v1/cases/{scenario_id}/close-loop'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 252,
+      "handler": "biomcp_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/biomcp/call'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 265,
+      "handler": "biomcp_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/biomcp/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 270,
+      "handler": "guideline_library_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/guidelines/call'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 279,
+      "handler": "ehr_mcp_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/ehr/call'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 289,
+      "handler": "pacs_mcp_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/pacs/call'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 299,
+      "handler": "list_all_mcp_tools",
+      "method": "GET",
+      "path_expression": "'/api/v1/mcp/tools'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 316,
+      "handler": "get_hippocratic_charter",
+      "method": "GET",
+      "path_expression": "'/api/v1/ethics/hippocratic-charter'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 356,
+      "handler": "get_health_economics",
+      "method": "GET",
+      "path_expression": "'/api/v1/health-economics'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 388,
+      "handler": "get_local_llm_engine_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/local-llm/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 398,
+      "handler": "get_model_registry",
+      "method": "GET",
+      "path_expression": "'/api/v1/models/registry'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 419,
+      "handler": "demo_reports",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 429,
+      "handler": "demo_report",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports/{case_id}'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 439,
+      "handler": "demo_report_live",
+      "method": "POST",
+      "path_expression": "'/api/v1/demo/reports/{case_id}/live'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 452,
+      "handler": "generate_with_local_llm",
+      "method": "POST",
+      "path_expression": "'/api/v1/local-llm/generate'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 485,
+      "handler": "get_compute_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/compute/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 493,
+      "handler": "get_gpu_telemetry",
+      "method": "GET",
+      "path_expression": "'/api/v1/gpu/telemetry'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 523,
+      "handler": "get_api_key_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/config/api-keys'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 541,
+      "handler": "save_api_key_config",
+      "method": "POST",
+      "path_expression": "'/api/v1/config/api-keys'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 563,
+      "handler": "test_api_key",
+      "method": "POST",
+      "path_expression": "'/api/v1/config/test-api-key'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 575,
+      "handler": "agent_evidence_synthesis",
+      "method": "POST",
+      "path_expression": "'/api/v1/agent/evidence-synthesis'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 593,
+      "handler": "agent_safety_clock_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/agent/safety-clock/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 600,
+      "handler": "agent_generate_patient_outreach",
+      "method": "POST",
+      "path_expression": "'/api/v1/agent/patient-outreach/generate'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 640,
+      "handler": "web_config",
+      "method": "GET",
+      "path_expression": "'/config.js'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 654,
+      "handler": "fhir_client_jwks",
+      "method": "GET",
+      "path_expression": "'/.well-known/jwks.json'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/cds_hooks.py",
+      "line": 174,
+      "handler": "discovery",
+      "method": "GET",
+      "path_expression": "'/cds-services'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/cds_hooks.py",
+      "line": 259,
+      "handler": "patient_view",
+      "method": "POST",
+      "path_expression": "f'/cds-services/{SERVICE_ID}'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/cds_hooks.py",
+      "line": 297,
+      "handler": "feedback",
+      "method": "POST",
+      "path_expression": "f'/cds-services/{SERVICE_ID}/feedback'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 111,
+      "handler": "list_rules",
+      "method": "GET",
+      "path_expression": "'/rules'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 129,
+      "handler": "governance_summary",
+      "method": "GET",
+      "path_expression": "'/governance/summary'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 134,
+      "handler": "governance_rules",
+      "method": "GET",
+      "path_expression": "'/governance/rules'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 150,
+      "handler": "review_rule",
+      "method": "POST",
+      "path_expression": "'/governance/rules/{rule_id}/review'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 168,
+      "handler": "rule_monitor_report",
+      "method": "GET",
+      "path_expression": "'/governance/monitor'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 178,
+      "handler": "rule_monitor_run",
+      "method": "POST",
+      "path_expression": "'/governance/monitor/run'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 185,
+      "handler": "resume_rule",
+      "method": "POST",
+      "path_expression": "'/governance/rules/{rule_id}/resume'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 192,
+      "handler": "rule_check",
+      "method": "GET",
+      "path_expression": "'/governance/rule-check'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 199,
+      "handler": "critical_findings",
+      "method": "GET",
+      "path_expression": "'/governance/critical-findings'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 204,
+      "handler": "approve_critical_findings",
+      "method": "POST",
+      "path_expression": "'/governance/critical-findings/approve'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 217,
+      "handler": "connections_status",
+      "method": "GET",
+      "path_expression": "'/connections/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 264,
+      "handler": "rule_evidence",
+      "method": "GET",
+      "path_expression": "'/evidence/{rule_id}'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 316,
+      "handler": "access_log",
+      "method": "GET",
+      "path_expression": "'/access-log'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 326,
+      "handler": "access_log_audit_events",
+      "method": "GET",
+      "path_expression": "'/access-log/audit-events'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 339,
+      "handler": "verify_access_log",
+      "method": "GET",
+      "path_expression": "'/access-log/verify'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 344,
+      "handler": "ingest_fhir",
+      "method": "POST",
+      "path_expression": "'/fhir/ingest'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 415,
+      "handler": "whoami",
+      "method": "GET",
+      "path_expression": "'/me'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 420,
+      "handler": "worklist",
+      "method": "GET",
+      "path_expression": "'/worklist'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 438,
+      "handler": "loop_audit",
+      "method": "GET",
+      "path_expression": "'/loops/{loop_key:path}/audit'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 445,
+      "handler": "acknowledge",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/acknowledge'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 451,
+      "handler": "defer",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/defer'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 459,
+      "handler": "close",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/close'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 465,
+      "handler": "users",
+      "method": "GET",
+      "path_expression": "'/users'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 485,
+      "handler": "assign",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/assign'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 497,
+      "handler": "list_outreach",
+      "method": "GET",
+      "path_expression": "'/loops/{loop_key:path}/outreach'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 504,
+      "handler": "draft_outreach",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/outreach'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 520,
+      "handler": "get_outreach_preference",
+      "method": "GET",
+      "path_expression": "'/patients/{patient_id}/outreach-preference'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 527,
+      "handler": "set_outreach_preference",
+      "method": "PUT",
+      "path_expression": "'/patients/{patient_id}/outreach-preference'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 536,
+      "handler": "decide_outreach",
+      "method": "POST",
+      "path_expression": "'/outreach/{message_id}/decision'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 558,
+      "handler": "open_loop_rate",
+      "method": "GET",
+      "path_expression": "'/metrics/open-loop-rate'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 564,
+      "handler": "breakdowns",
+      "method": "GET",
+      "path_expression": "'/metrics/breakdowns'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 570,
+      "handler": "quality_outcomes",
+      "method": "GET",
+      "path_expression": "'/quality/outcomes'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 578,
+      "handler": "second_reader_summary",
+      "method": "GET",
+      "path_expression": "'/quality/second-reader'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 589,
+      "handler": "second_reader_suggestions",
+      "method": "GET",
+      "path_expression": "'/quality/second-reader/suggestions'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 610,
+      "handler": "review_second_reader_suggestion",
+      "method": "POST",
+      "path_expression": "'/quality/second-reader/suggestions/{sid}/review'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 625,
+      "handler": "documentation_audit",
+      "method": "GET",
+      "path_expression": "'/quality/documentation-audit'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 661,
+      "handler": "escalate_now",
+      "method": "POST",
+      "path_expression": "'/watchdog/escalate'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 672,
+      "handler": "feed_status",
+      "method": "GET",
+      "path_expression": "'/feed/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 678,
+      "handler": "sync_now",
+      "method": "POST",
+      "path_expression": "'/fhir/sync'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 691,
+      "handler": "fhir_check",
+      "method": "GET",
+      "path_expression": "'/fhir/check'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 705,
+      "handler": "verify_audit",
+      "method": "GET",
+      "path_expression": "'/audit/verify'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 713,
+      "handler": "get_loop",
+      "method": "GET",
+      "path_expression": "'/loops/{loop_key:path}'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 161,
+      "handler": "extract_outside_report",
+      "method": "POST",
+      "path_expression": "'/documents/outside-report/extract'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 187,
+      "handler": "file_outside_report",
+      "method": "POST",
+      "path_expression": "'/documents/outside-report'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 244,
+      "handler": "extract_clinical_note",
+      "method": "POST",
+      "path_expression": "'/documents/clinical-note/extract'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 260,
+      "handler": "file_clinical_note",
+      "method": "POST",
+      "path_expression": "'/documents/clinical-note'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 315,
+      "handler": "analyze_image",
+      "method": "POST",
+      "path_expression": "'/imaging/analyze'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 346,
+      "handler": "measure_ct_series",
+      "method": "POST",
+      "path_expression": "'/imaging/ct-organs'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 381,
+      "handler": "receive_ai_results",
+      "method": "POST",
+      "path_expression": "'/imaging/ai-results'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 442,
+      "handler": "imaging_models",
+      "method": "GET",
+      "path_expression": "'/imaging/models'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 463,
+      "handler": "patient_documents",
+      "method": "GET",
+      "path_expression": "'/patients/{patient_id}/documents'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 477,
+      "handler": "second_read_status",
+      "method": "GET",
+      "path_expression": "'/reports/second-read/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 484,
+      "handler": "second_read_preview",
+      "method": "POST",
+      "path_expression": "'/reports/second-read/preview'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 511,
+      "handler": "image_scan_status",
+      "method": "GET",
+      "path_expression": "'/imaging/scan/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 518,
+      "handler": "image_scan_run",
+      "method": "POST",
+      "path_expression": "'/imaging/scan/run'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 535,
+      "handler": "pacs_check",
+      "method": "POST",
+      "path_expression": "'/pacs/check'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/patient_graph.py",
+      "line": 235,
+      "handler": "patient_graph",
+      "method": "GET",
+      "path_expression": "'/patients/{patient_id}/graph'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 369,
+      "handler": "status",
+      "method": "GET",
+      "path_expression": "'/status'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 376,
+      "handler": "sample",
+      "method": "POST",
+      "path_expression": "'/sample'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 381,
+      "handler": "my_queue",
+      "method": "GET",
+      "path_expression": "'/queue'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 389,
+      "handler": "add_review",
+      "method": "POST",
+      "path_expression": "'/reviews'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 398,
+      "handler": "pilot_metrics",
+      "method": "GET",
+      "path_expression": "'/metrics'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 403,
+      "handler": "safety_referrals",
+      "method": "GET",
+      "path_expression": "'/safety-referrals'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 411,
+      "handler": "export",
+      "method": "GET",
+      "path_expression": "'/export.csv'",
+      "disposition": "legacy_unmounted_default_deny",
+      "policy": "unavailable; no unscoped retrieval",
+      "test": "tests/test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 81,
+      "handler": "health",
+      "method": "GET",
+      "path_expression": "'/health'",
+      "disposition": "separate_fixed_report_synthetic_gateway_only",
+      "policy": "fixed synthetic catalog only; no arbitrary caller report/store",
+      "test": "tests/test_public_model_gateway.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 86,
+      "handler": "models",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/models'",
+      "disposition": "separate_fixed_report_synthetic_gateway_only",
+      "policy": "fixed synthetic catalog only; no arbitrary caller report/store",
+      "test": "tests/test_public_model_gateway.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 94,
+      "handler": "reports",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports'",
+      "disposition": "separate_fixed_report_synthetic_gateway_only",
+      "policy": "fixed synthetic catalog only; no arbitrary caller report/store",
+      "test": "tests/test_public_model_gateway.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 101,
+      "handler": "report",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports/{case_id}'",
+      "disposition": "separate_fixed_report_synthetic_gateway_only",
+      "policy": "fixed synthetic catalog only; no arbitrary caller report/store",
+      "test": "tests/test_public_model_gateway.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 110,
+      "handler": "live",
+      "method": "POST",
+      "path_expression": "'/api/v1/demo/reports/{case_id}/live'",
+      "disposition": "separate_fixed_report_synthetic_gateway_only",
+      "policy": "fixed synthetic catalog only; no arbitrary caller report/store",
+      "test": "tests/test_public_model_gateway.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 83,
+      "handler": "index",
+      "method": "GET",
+      "path_expression": "'/research/'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 85,
+      "handler": "asset",
+      "method": "GET",
+      "path_expression": "'/research/{asset}'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 89,
+      "handler": "patients",
+      "method": "GET",
+      "path_expression": "'/research/v1/patients'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 94,
+      "handler": "summary",
+      "method": "GET",
+      "path_expression": "'/research/v1/worklist'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 98,
+      "handler": "history",
+      "method": "GET",
+      "path_expression": "'/research/v1/history'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 102,
+      "handler": "relations",
+      "method": "GET",
+      "path_expression": "'/research/v1/relations'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 106,
+      "handler": "evidence",
+      "method": "GET",
+      "path_expression": "'/research/v1/evidence'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 110,
+      "handler": "action",
+      "method": "POST",
+      "path_expression": "'/research/v1/workflow'",
+      "disposition": "separate_fixed_seed_synthetic_preview_only",
+      "policy": "fresh exclusive synthetic store; no patient import/hospital bindings",
+      "test": "tests/test_t10_ui.py and tests/test_t19_inventory.py"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 324,
+      "handler": "setup_page",
+      "method": "GET",
+      "path_expression": "'/setup'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 328,
+      "handler": "setup_script",
+      "method": "GET",
+      "path_expression": "'/setup.js'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 336,
+      "handler": "setup_style",
+      "method": "GET",
+      "path_expression": "'/setup.css'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 340,
+      "handler": "configure",
+      "method": "POST",
+      "path_expression": "'/review/configure'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 353,
+      "handler": "forget",
+      "method": "POST",
+      "path_expression": "'/review/forget'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 363,
+      "handler": "status",
+      "method": "GET",
+      "path_expression": "'/review/status'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 371,
+      "handler": "import_file",
+      "method": "POST",
+      "path_expression": "'/review/files/import'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 418,
+      "handler": "document_plan",
+      "method": "POST",
+      "path_expression": "'/review/files/plan'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 442,
+      "handler": "evidence",
+      "method": "POST",
+      "path_expression": "'/review/files/evidence'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 459,
+      "handler": "analyze",
+      "method": "POST",
+      "path_expression": "'/review/analyze'",
+      "disposition": "legacy_executable_disabled",
+      "policy": "no shared-token fallback; factory historical tests only",
+      "test": "test_t19_inventory.py::test_every_legacy_path_denied"
+    }
+  ],
+  "background_library_candidates": [
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 201,
+      "name": "close_clinical_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/biomcp_server.py",
+      "line": 158,
+      "name": "handle_call_tool",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 438,
+      "name": "loop_audit",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 558,
+      "name": "open_loop_rate",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 678,
+      "name": "sync_now",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 713,
+      "name": "get_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 719,
+      "name": "escalation_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/ehr_mcp_server.py",
+      "line": 40,
+      "name": "handle_call_tool",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/fhir_sync.py",
+      "line": 296,
+      "name": "sync_once",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/fhir_sync.py",
+      "line": 500,
+      "name": "sync_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/governance.py",
+      "line": 241,
+      "name": "visible_loops",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 511,
+      "name": "image_scan_status",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 518,
+      "name": "image_scan_run",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 221,
+      "name": "scan_study",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 330,
+      "name": "scan_once",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 364,
+      "name": "_scan_once",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 510,
+      "name": "scan_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/long_document.py",
+      "line": 175,
+      "name": "_close_worker",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 338,
+      "name": "loop_key",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 821,
+      "name": "loop_audit_events",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 830,
+      "name": "first_loop_opened",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1361,
+      "name": "scan_study",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1366,
+      "name": "set_scan_study",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1495,
+      "name": "record_scan_run",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1503,
+      "name": "scan_status",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1665,
+      "name": "open_loop_rate",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/outcomes.py",
+      "line": 67,
+      "name": "loop_outcomes",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/pacs_mcp_server.py",
+      "line": 27,
+      "name": "handle_call_tool",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 77,
+      "name": "may_see_loops",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 82,
+      "name": "reviews_per_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/safety_clock.py",
+      "line": 64,
+      "name": "scan_for_violations",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/safety_clock.py",
+      "line": 122,
+      "name": "safety_clock_loop",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/temporal_hypergraph.py",
+      "line": 617,
+      "name": "detect_open_loops",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/temporal_hypergraph.py",
+      "line": 624,
+      "name": "detect_closed_loops",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/clinloop_engine/temporal_hypergraph.py",
+      "line": 631,
+      "name": "get_all_loops",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    },
+    {
+      "file": "src/model.py",
+      "line": 22,
+      "name": "detect_loops",
+      "disposition": "not scheduled/exposed by authorized app; offline pure library not an authority"
+    }
+  ],
+  "enabled_t19": [
+    {
+      "operation": "summary",
+      "required_actions": [
+        "list",
+        "count"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/summary",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    },
+    {
+      "operation": "history",
+      "required_actions": [
+        "read"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/history",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    },
+    {
+      "operation": "relations",
+      "required_actions": [
+        "graph"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/relations",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    },
+    {
+      "operation": "evidence",
+      "required_actions": [
+        "evidence"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/evidence",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    },
+    {
+      "operation": "export",
+      "required_actions": [
+        "export",
+        "list",
+        "count"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/export",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    },
+    {
+      "operation": "workflow",
+      "required_actions": [
+        "workflow"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/workflow",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    },
+    {
+      "operation": "audit",
+      "required_actions": [
+        "audit"
+      ],
+      "path": "/api/v2/sources/{source}/patients/{patient}/audit",
+      "tests": [
+        "tests/test_t19_independent.py",
+        "tests/test_t19_lifecycle.py"
+      ]
+    }
+  ],
+  "supporting_boundaries": {
+    "cache": "request-local evidence adapter; no cached authorization/response",
+    "original_attachment": "only exact authorized evidence chunks; other routes unavailable",
+    "LLM_context": "unavailable, no input leaves authorized local boundary",
+    "errors_logs": "generic ASGI errors, no body logs, Docker no-access-log; external proxy review pending",
+    "policy_admin": "HTTP unavailable; explicit T18 offline authority only",
+    "workers": "no startup scheduling, no inherited lifespan",
+    "emergency": "disabled, no route/grant/action",
+    "clinical_use_authorized": false
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "synthetic_only": true,
+  "partition": "development",
+  "human_clinical_labels": false,
+  "not_sealed": true,
+  "authoring": "Independent hand-specified engineering references before implementation. No clinical approval.",
+  "cases": [
+    {
+      "id": "en-core-complete",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Core needle biopsy of mass A was performed.",
+      "action": "core_needle_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-core-complete",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 중심부 바늘 생검을 시행하였다.",
+      "action": "core_needle_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-core-chart",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 총생검 시행함.",
+      "action": "core_needle_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-fna-complete",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Fine needle aspiration of mass A was completed.",
+      "action": "fine_needle_aspiration",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-fna-complete",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 세침흡인검사를 완료하였다.",
+      "action": "fine_needle_aspiration",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-fna-short",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 세침흡인 시행함.",
+      "action": "fine_needle_aspiration",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-unspecified",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Biopsy of mass A was performed.",
+      "action": "biopsy_unspecified",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-unspecified",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 조직검사 시행 완료됨.",
+      "action": "biopsy_unspecified",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-vab",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Vacuum-assisted biopsy of mass A was performed.",
+      "action": "vacuum_assisted_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-vab",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 진공보조생검을 시행하였다.",
+      "action": "vacuum_assisted_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-excision",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Excisional biopsy of mass A was performed.",
+      "action": "excisional_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-excision",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 절제생검을 시행하였다.",
+      "action": "excisional_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-negated",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Core needle biopsy of mass A was not performed.",
+      "action": "core_needle_biopsy",
+      "assertion": "negated",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-negated",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 총생검을 시행하지 않았다.",
+      "action": "core_needle_biopsy",
+      "assertion": "negated",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-history",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. History: core needle biopsy of mass A performed in 2020.",
+      "action": "core_needle_biopsy",
+      "assertion": "historical",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-history",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 과거 종괴 A 총생검을 시행하였다.",
+      "action": "core_needle_biopsy",
+      "assertion": "historical",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-plan",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Core needle biopsy of mass A is scheduled.",
+      "action": "core_needle_biopsy",
+      "assertion": "planned",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-plan",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 총생검 시행 예정.",
+      "action": "core_needle_biopsy",
+      "assertion": "planned",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-cancelled",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Core needle biopsy of mass A was cancelled.",
+      "action": "core_needle_biopsy",
+      "assertion": "cancelled",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-cancelled",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 총생검이 취소됨.",
+      "action": "core_needle_biopsy",
+      "assertion": "cancelled",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-uncertain",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Consider core needle biopsy of mass A.",
+      "action": "core_needle_biopsy",
+      "assertion": "uncertain",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-uncertain",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 총생검 고려.",
+      "action": "core_needle_biopsy",
+      "assertion": "uncertain",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-conditional",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. If mass A grows, core needle biopsy of mass A is recommended.",
+      "action": "core_needle_biopsy",
+      "assertion": "conditional",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-conditional",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 필요시 종괴 A 총생검 권고.",
+      "action": "core_needle_biopsy",
+      "assertion": "conditional",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "mixed-core",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A core needle biopsy 시행함.",
+      "action": "core_needle_biopsy",
+      "assertion": "completed",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "ko-negated-notplanned",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 총생검 시행 예정 없음.",
+      "action": "core_needle_biopsy",
+      "assertion": "negated",
+      "obligations": 0,
+      "target": "A"
+    },
+    {
+      "id": "en-core-recommend",
+      "language": "en",
+      "text": "Left breast mass A 10 mm. Core needle biopsy of mass A is recommended.",
+      "action": "core_needle_biopsy",
+      "assertion": "recommended",
+      "obligations": 1,
+      "target": "A"
+    },
+    {
+      "id": "ko-core-recommend",
+      "language": "ko",
+      "text": "좌측 유방 종괴 A 10 mm. 종괴 A 중심부 바늘 생검을 권고합니다.",
+      "action": "core_needle_biopsy",
+      "assertion": "recommended",
+      "obligations": 1,
+      "target": "A"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "schema": "clinloop.t11.independent-reference.v1",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "frozen_before_implementation": true,
+  "scope": "Inactive T11 exact recommendation instances; no production migration or clinical activation.",
+  "model_schema": {
+    "items": "array of exact category/quote/start/end/action objects",
+    "abstain": "boolean"
+  },
+  "actions": [
+    "mri",
+    "ct",
+    "ultrasound",
+    "xray",
+    "pet",
+    "biopsy",
+    "specialist_referral",
+    "communicate",
+    "pathology_review"
+  ],
+  "cases": [
+    {
+      "id": "M01",
+      "text": "Recommend pelvic MRI. Recommend chest CT.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend pelvic MRI",
+          "start": 0,
+          "end": 20,
+          "action": "mri"
+        },
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend chest CT",
+          "start": 22,
+          "end": 40,
+          "action": "ct"
+        }
+      ],
+      "expected_actions": [
+        "mri",
+        "ct"
+      ],
+      "invariant": "Both same-category explicit tasks survive; no category-only IDs."
+    },
+    {
+      "id": "M02",
+      "text": "Left lesion: Recommend MRI. Right lesion: Recommend MRI.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend MRI",
+          "start": 13,
+          "end": 26,
+          "action": "mri"
+        },
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend MRI",
+          "start": 42,
+          "end": 55,
+          "action": "mri"
+        }
+      ],
+      "expected_actions": [
+        "mri",
+        "mri"
+      ],
+      "invariant": "Identical wording at different offsets remains two unresolved targets."
+    },
+    {
+      "id": "duplicate_output",
+      "text": "Recommend pelvic MRI.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend pelvic MRI",
+          "start": 0,
+          "end": 20,
+          "action": "mri"
+        },
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend pelvic MRI",
+          "start": 0,
+          "end": 20,
+          "action": "mri"
+        }
+      ],
+      "expected_actions": [
+        "mri"
+      ],
+      "invariant": "Exact same span/action replay is idempotent."
+    },
+    {
+      "id": "unicode",
+      "text": "소견. Recommend MRI. 추적 검사.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend MRI",
+          "start": 4,
+          "end": 17,
+          "action": "mri"
+        }
+      ],
+      "expected_actions": [
+        "mri"
+      ],
+      "invariant": "Offsets are original Unicode code points."
+    },
+    {
+      "id": "negated_context",
+      "text": "No need to Recommend MRI.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend MRI",
+          "start": 11,
+          "end": 24,
+          "action": "mri"
+        }
+      ],
+      "expected_actions": [],
+      "invariant": "A clipped affirmative quote cannot hide preceding negation."
+    },
+    {
+      "id": "conditional_context",
+      "text": "If clinically indicated, Recommend MRI.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend MRI",
+          "start": 25,
+          "end": 38,
+          "action": "mri"
+        }
+      ],
+      "expected_actions": [],
+      "invariant": "Conditional recommendation remains abstained/review-only."
+    },
+    {
+      "id": "historical_context",
+      "text": "History: prior report stated Recommend MRI.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend MRI",
+          "start": 29,
+          "end": 42,
+          "action": "mri"
+        }
+      ],
+      "expected_actions": [],
+      "invariant": "Historical recommendation is not a new task."
+    },
+    {
+      "id": "wrong_modality",
+      "text": "Recommend pelvic MRI.",
+      "model_items": [
+        {
+          "category": "imaging_followup",
+          "quote": "Recommend pelvic MRI",
+          "start": 0,
+          "end": 20,
+          "action": "ct"
+        }
+      ],
+      "expected_actions": [],
+      "invariant": "Model action must be explicit in source words."
+    }
+  ],
+  "guards": [
+    "invalid offsets including bool/negative/out-of-bounds",
+    "case/whitespace normalized quote rejected",
+    "unknown or extra model keys rejected",
+    "duplicate JSON keys rejected",
+    "malformed JSON rejected",
+    "incomplete response unavailable",
+    "model exceptions unavailable without source text in reason",
+    "empty and >6000-byte input unavailable before call",
+    "checkpoint unavailable or changes does not yield cacheable success",
+    "scrubbed identifier offsets never remap by inference",
+    "different source/patient/report/revision never collide",
+    "M03 category or rule alone cannot suppress; exact typed equivalence only",
+    "typed candidates have unresolved target cardinality/assignment, episode and deadline",
+    "no closure authorization or clinical record writes"
+  ]
+}

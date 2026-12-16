@@ -34,7 +34,11 @@ NAVIGATOR_DEFER_REASONS = {"completed_elsewhere", "patient_declined", "duplicate
 def get_store() -> LoopStore:
     global _store
     if _store is None:
-        _store = LoopStore(os.environ.get("CLINLOOP_DB", DEFAULT_DB))
+        from .source_identity import source_from_env
+        try:
+            _store = LoopStore(os.environ.get("CLINLOOP_DB", DEFAULT_DB), source_identity=source_from_env(required=True))
+        except ValueError:
+            raise HTTPException(503, 'Configured source identity or legacy reconciliation is required') from None
     return _store
 
 
@@ -348,7 +352,7 @@ def ingest_fhir(bundle: Dict[str, Any] = Body(..., description="FHIR R4 Bundle")
     # Keep each patient's records, so later uploads (outside reports, DICOM) are judged in context
     from .fhir_ingest import _patient_id, resolved_resources
     try:
-        incoming = resolved_resources(bundle)
+        incoming = resolved_resources(bundle, source_identity=store.source_identity)
     except (ValueError, TypeError, AttributeError):
         raise HTTPException(422, "FHIR resource identities or references are invalid or ambiguous") from None
     by_patient: Dict[str, list] = {}
@@ -366,11 +370,14 @@ def ingest_fhir(bundle: Dict[str, Any] = Body(..., description="FHIR R4 Bundle")
     resources, record_warnings = [], []
     for pid, items in by_patient.items():
         # Stage new histories without replacing existing snapshots until mapping succeeds.
-        record, w = patient_record(pid, store, None, pacs, resources=items)
+        try:
+            record, w = patient_record(pid, store, None, pacs, resources=items)
+        except (ValueError, TypeError, AttributeError):
+            raise HTTPException(422, 'Patient/source identity requires reconciliation; no snapshot replaced') from None
         resources += record
         record_warnings += w
     try:
-        events_by_patient, warnings = bundle_to_events(resources, evaluation_time=when)
+        events_by_patient, warnings = bundle_to_events(resources, evaluation_time=when, source_identity=store.source_identity)
         strata = patient_strata(incoming)
     except (ValueError, TypeError, AttributeError):
         raise HTTPException(422, "FHIR clinical content could not be mapped safely; no snapshot replaced") from None
@@ -379,15 +386,20 @@ def ingest_fhir(bundle: Dict[str, Any] = Body(..., description="FHIR R4 Bundle")
     detections = []
     for pid, events in events_by_patient.items():
         detections.extend(lapse_after_death(detector.process_patient("fhir-ingest", pid, events), resources))
-    with store.atomic():
-        for pid, items in by_patient.items():
-            store.save_snapshot(pid, items)
-        store.note_patients(events_by_patient)
-        counts = store.upsert_detections(detections, strata=strata, actor=user.name)
-        from .fhir_ingest import superseded_reports
-        counts["superseded"] = store.supersede_sources(superseded_reports(resources), actor=user.name)
-        store.record_ingest("manual-upload", user.name, ok=True, patients=len(events_by_patient),
-                            events=sum(len(v) for v in events_by_patient.values()), warnings=len(warnings))
+    try:
+        with store.atomic():
+            if store.source_identity is not None:
+                store.record_source_resources(bundle)
+            for pid, items in by_patient.items():
+                store.save_snapshot(pid, items)
+            store.note_patients(events_by_patient)
+            counts = store.upsert_detections(detections, strata=strata, actor=user.name)
+            from .fhir_ingest import superseded_reports
+            counts["superseded"] = store.supersede_sources(superseded_reports(resources), actor=user.name)
+            store.record_ingest("manual-upload", user.name, ok=True, patients=len(events_by_patient),
+                                events=sum(len(v) for v in events_by_patient.values()), warnings=len(warnings))
+    except (ValueError, TypeError, AttributeError):
+        raise HTTPException(422, 'Patient/source identity requires reconciliation; no snapshot replaced') from None
     return {
         "patients": len(events_by_patient),
         "events": sum(len(v) for v in events_by_patient.values()),

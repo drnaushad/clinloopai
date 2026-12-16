@@ -1,0 +1,62 @@
+{
+  "format_version": 2,
+  "base_commit": "d7b2417ad3ee00c6414daba47c6486db50714b9f",
+  "files": [
+    {
+      "file": "scripts/clinical_review_packet.py",
+      "sha256": "6fcc7e3cf4d866016d0910a619032e11c66f12c07487b598f9cd92d14471db3d",
+      "changed_hunks": [
+        "@@ -21 +21,2 @@ CLINICAL = {'clinical_ontology.py', 'radiology.py', 'fhir_ingest.py', 'motifs.py"
+      ],
+      "requires_clinician": false,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/instance_migration.py",
+      "sha256": "cde5bbe817c80d83184639149a7f2daf12864ce56b7386f7bbb34a77600b78ae",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/instance_store.py",
+      "sha256": "0fbb199e26b8984c38bedc45f9e6ffd1750b2d6a185c2f60eb7d143894117f2e",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    }
+  ],
+  "software_tests_do_not_approve_clinical_use": true,
+  "runtime_rule_signoffs_created": false
+}

@@ -265,6 +265,11 @@ def patient_view(request: Request, body: Dict[str, Any] = Body(...)) -> Dict[str
     if not patient_id:
         raise HTTPException(400, "context.patientId is required")
     store = get_store()
+    if store.source_identity is not None:
+        try:
+            store.source_identity.require_endpoint(body.get('fhirServer'))
+        except ValueError:
+            raise HTTPException(422, 'CDS source identity is unresolved or mismatched') from None
     loops = store.worklist(patient_id=patient_id)
     loops, _ = governance.visible_loops(store, loops)            # shadow-mode and paused rules stay silent
     from . import pilot

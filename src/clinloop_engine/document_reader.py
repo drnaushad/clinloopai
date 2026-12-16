@@ -82,10 +82,14 @@ def extract_text(content: bytes, filename: str = "") -> Dict[str, Any]:
     if len(content) > MAX_BYTES:
         raise DocumentError(f"File larger than {MAX_BYTES // (1024 * 1024)} MB")
     results, methods, pixels = [], [], 0
+    from .document_sources import page_record, summary
+    page_records=[]
 
-    def add(text: str, confidence: Optional[float], method: str) -> None:
+    def add(text: str, confidence: Optional[float], method: str, native=None, ocr=None) -> None:
         if not text.strip():
             raise DocumentError("A page has no readable text; no partial report was loaded")
+        page_records.append(page_record(len(results)+1,native,ocr,confidence,method))
+        summary(page_records)
         results.append((text, confidence))
         methods.append(method)
         if len("\n".join(t for t, _ in results).encode("utf-8")) > MAX_TEXT_BYTES:
@@ -109,15 +113,16 @@ def extract_text(content: bytes, filename: str = "") -> Dict[str, Any]:
                     raise DocumentError("PDF exceeds the page limit; no partial report was loaded")
                 for page in pdf.pages:
                     text = page.extract_text() or ""
+                    native = text
                     # A searchable header must not hide scanned findings below it.
                     if page.images or not text.strip():
                         if not ocr_available():
                             raise DocumentError("A page needs OCR; Tesseract is not installed")
                         render_budget(int(page.width * 200 / 72), int(page.height * 200 / 72))
                         text, confidence = _ocr_image(page.to_image(resolution=200).original)
-                        add(text, confidence, "ocr")
+                        add(text, confidence, "ocr", native=native, ocr=text)
                     else:
-                        add(text, None, "pdf-text")
+                        add(text, None, "pdf-text",native=native)
         else:
             from PIL import Image, ImageOps
             if not ocr_available():
@@ -136,14 +141,19 @@ def extract_text(content: bytes, filename: str = "") -> Dict[str, Any]:
                         frame = ImageOps.exif_transpose(image.copy())
                         render_budget(frame.width, frame.height)
                         text, confidence = _ocr_image(frame)
-                        add(text, confidence, "ocr")
+                        add(text, confidence, "ocr",ocr=text)
         confs = [c for _, c in results if c is not None]
-        return {"text": "\n".join(t for t, _ in results),
+        return {**summary(page_records), "page_records":page_records,
+                "text": "\n".join(t for t, _ in results),
                 "method": "ocr" if "ocr" in methods else "pdf-text",
                 "confidence": round(sum(confs) / len(confs), 1) if confs else None,
                 "pages": len(results)}
     except DocumentError:
         raise
+    except ValueError as error:
+        if str(error).startswith("Extracted text exceeds"):
+            raise DocumentError("Extracted text exceeds the limit; nothing was truncated") from None
+        raise DocumentError("Could not read the complete document; no partial report was loaded") from None
     except Exception:
         # Parser/OCR errors can contain filenames and source text; never expose them.
         raise DocumentError("Could not read the complete document; check the original") from None
@@ -334,6 +344,9 @@ def outside_report_resource(patient_id: str, content: bytes, extracted: Dict[str
     `confirmed_by`: the person who checked the extracted title, date and impression
     against the original at upload. Unconfirmed text keeps a "verify" flag on every loop.
     """
+    from .document_sources import require_reviewable
+    try:require_reviewable(extracted)
+    except ValueError:raise DocumentError('Document evidence requires reconciliation; nothing was filed') from None
     sha = hashlib.sha256(content).hexdigest()
     conclusion = scrub_identifiers(parsed["conclusion"], names)
     tags = ["outside-report", "ocr" if extracted["method"] == "ocr" else "pdf-text"]

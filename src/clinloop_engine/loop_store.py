@@ -340,11 +340,37 @@ def loop_key(patient_id: str, rule_id: str, trigger_event_id: str) -> str:
 
 
 class LoopStore:
-    def __init__(self, path: str = ":memory:"):
+    def __init__(self, path: str = ":memory:", source_identity=None):
         self._lock = threading.RLock()
         self._savepoint_counter = 0
         self._db = sqlite3.connect(path, check_same_thread=False, timeout=30)
         self._db.row_factory = sqlite3.Row
+        self._source_identity = source_identity
+        # Refuse source reassignment before DDL/WAL changes to a legacy database.
+        from .source_identity import SourceIdentity, ERROR
+        try:
+            if source_identity is not None and not isinstance(source_identity, SourceIdentity):
+                raise ValueError(ERROR)
+            self._db.execute('BEGIN IMMEDIATE')
+            tables = {r[0] for r in self._db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+            bound = self._db.execute('SELECT namespace FROM source_compartment').fetchone() if 'source_compartment' in tables else None
+            if bound:
+                if source_identity is None or bound[0] != source_identity.key:
+                    raise ValueError(ERROR)
+            elif source_identity is not None:
+                # Unknown historical provenance is never assigned retroactively.
+                if tables - {'sqlite_sequence'}:
+                    # Even an empty legacy schema may have an unscoped live
+                    # connection. Only a new database can acquire this binding.
+                    raise ValueError('Legacy source provenance requires independent reconciliation')
+                self._db.execute('CREATE TABLE IF NOT EXISTS source_compartment (singleton INTEGER PRIMARY KEY CHECK(singleton=1), namespace TEXT NOT NULL, institution TEXT NOT NULL, source TEXT NOT NULL)')
+                self._db.execute('INSERT INTO source_compartment VALUES (1,?,?,?)',
+                                 (source_identity.key, source_identity.institution, source_identity.source))
+            self._db.commit()
+        except BaseException:
+            self._db.rollback()
+            self._db.close()
+            raise
         with self._lock:
             # Many users at once: within this server, the lock serialises writes. WAL lets a second
             # process (a command-line ingest, a backup) read while the server writes, and the busy
@@ -366,7 +392,93 @@ class LoopStore:
             for col in ("basis", "basis_ko"):
                 if col not in loop_cols:
                     self._db.execute(f"ALTER TABLE loops ADD COLUMN {col} TEXT")
+            bound = self._db.execute('SELECT namespace FROM source_compartment WHERE singleton=1').fetchone() if self._db.execute("SELECT 1 FROM sqlite_master WHERE name='source_compartment'").fetchone() else None
+            expected = source_identity.key if source_identity else None
+            if (bound[0] if bound else None) != expected:
+                self._db.rollback()
+                self._db.close()
+                raise ValueError('Source compartment changed during initialization')
+            self._db.execute("CREATE TABLE IF NOT EXISTS source_originals (resource_type TEXT NOT NULL, logical_id TEXT NOT NULL, version_id TEXT NOT NULL, content_hash TEXT NOT NULL, full_url TEXT NOT NULL, resource TEXT NOT NULL, PRIMARY KEY(resource_type,logical_id,version_id,content_hash,full_url))")
+            self._db.execute('CREATE TABLE IF NOT EXISTS source_resource_owners (resource_type TEXT NOT NULL, logical_id TEXT NOT NULL, patient_id TEXT NOT NULL, PRIMARY KEY(resource_type,logical_id))')
             self._db.commit()
+
+    @property
+    def source_identity(self):
+        return self._source_identity
+
+    def assert_source(self, identity):
+        from .source_identity import ERROR
+        if ((self.source_identity is None) != (identity is None) or
+                (identity is not None and self.source_identity.key != identity.key)):
+            raise ValueError(ERROR)
+
+    def validate_resources(self, resources, patient_id=None):
+        from .source_identity import validate_source_scope, ERROR
+        validate_source_scope(resources, self.source_identity)
+        if patient_id is not None:
+            from .fhir_ingest import _resources, _patient_id, MAPPERS
+            for r in _resources(resources):
+                pid = r.get('id') if r.get('resourceType') == 'Patient' else _patient_id(r)
+                if pid != patient_id and (pid or (self.source_identity is not None and r.get('resourceType') in MAPPERS)):
+                    raise ValueError(ERROR)
+        if self.source_identity is not None:
+            from .source_identity import clinical_references
+            from .fhir_ingest import resolved_resources, _patient_id
+            for r in resolved_resources(resources, source_identity=self.source_identity):
+                owner = r['id'] if r['resourceType'] == 'Patient' else _patient_id(r)
+                if not owner:
+                    continue
+                for ref in clinical_references(r):
+                    target = ref.split('/_history/')[0].split('/')
+                    if len(target) != 2:
+                        continue
+                    with self._lock:
+                        row = self._db.execute('SELECT patient_id FROM source_resource_owners WHERE resource_type=? AND logical_id=?', target).fetchone()
+                    if row and row[0] != owner:
+                        raise ValueError(ERROR)
+
+    def _record_resource_owners(self, resources):
+        if self.source_identity is None:
+            return
+        from .fhir_ingest import resolved_resources, _patient_id
+        self.validate_resources(resources)  # Recheck persisted ownership under the write transaction.
+        for resource in resolved_resources(resources, source_identity=self.source_identity):
+            rtype, rid = resource['resourceType'], resource['id']
+            pid = rid if rtype == 'Patient' else _patient_id(resource)
+            if not pid:
+                continue  # Never inherit ownership from a referring resource.
+            existing = self._db.execute('SELECT patient_id FROM source_resource_owners WHERE resource_type=? AND logical_id=?', (rtype, rid)).fetchone()
+            if existing and existing[0] != pid:
+                raise ValueError('FHIR resource patient reassignment requires reconciliation')
+            self._db.execute('INSERT OR IGNORE INTO source_resource_owners VALUES (?,?,?)', (rtype, rid, pid))
+
+    def record_source_resources(self, resources):
+        """Retain exact input resource objects/fullUrls; no clinical approval implied."""
+        from .source_identity import entries, ERROR
+        if self.source_identity is None:
+            raise ValueError(ERROR)
+        self.validate_resources(resources)
+        with self._writing():
+            self._record_resource_owners(resources)
+            for e in entries(resources):
+                r = e['resource']
+                if not isinstance(r.get('id'), str) or not isinstance(r.get('resourceType'), str):
+                    raise ValueError(ERROR)
+                meta = r.get('meta') or {}
+                if not isinstance(meta, dict):
+                    raise ValueError(ERROR)
+                version = meta.get('versionId') or ''
+                if not isinstance(version, str):
+                    raise ValueError(ERROR)
+                content = json.dumps(r, ensure_ascii=False, sort_keys=True)
+                digest = hashlib.sha256(content.encode()).hexdigest()
+                self._db.execute('INSERT OR IGNORE INTO source_originals VALUES (?,?,?,?,?,?)',
+                                 (r['resourceType'], r['id'], version, digest, e.get('fullUrl') or '', content))
+
+    def source_resources(self):
+        with self._lock:
+            rows = self._db.execute('SELECT * FROM source_originals ORDER BY resource_type,logical_id,version_id,content_hash,full_url').fetchall()
+        return [{**dict(r), 'resource': json.loads(r['resource']), 'source_namespace': self.source_identity.key if self.source_identity else None} for r in rows]
 
     # ── audit ────────────────────────────────────────────────────────────────
     @contextmanager
@@ -399,6 +511,10 @@ class LoopStore:
         caller's transaction; a caught inner failure rolls back only that scope.
         """
         with self._lock:
+            if self.source_identity is not None:
+                row = self._db.execute('SELECT namespace FROM source_compartment WHERE singleton=1').fetchone()
+                if not row or row[0] != self.source_identity.key:
+                    raise ValueError('Source compartment is inconsistent')
             outer = not self._db.in_transaction
             savepoint = None
             if outer:
@@ -428,6 +544,8 @@ class LoopStore:
         row = self._db.execute("SELECT hash FROM audit_log ORDER BY id DESC LIMIT 1").fetchone()
         prev = row["hash"] if row else "GENESIS"
         ts = (at or utc_now()).isoformat()
+        if self.source_identity is not None:
+            detail = {**detail, 'source_identity': self.source_identity.descriptor()}
         body = json.dumps({"ts": ts, "actor": actor, "role": role, "action": action,
                            "loop_key": key, "detail": detail, "prev": prev},
                           sort_keys=True, ensure_ascii=False, default=str)
@@ -472,6 +590,8 @@ class LoopStore:
         view by the same person from the same place was already recorded in the last
         ACCESS_REPEAT_SECONDS (the worklist refreshes itself, and each loop's messages, every 30 seconds)."""
         now = now or utc_now()
+        if self.source_identity is not None:
+            detail = {**(detail or {}), 'source_identity': self.source_identity.descriptor()}
         row = {"ts": now.isoformat(), "actor": actor, "role": role, "action": action,
                "patients": json.dumps(sorted({str(p) for p in patients if p}), ensure_ascii=False),
                "client": client, "detail": json.dumps(detail or {}, ensure_ascii=False, default=str)}
@@ -609,6 +729,9 @@ class LoopStore:
     # ── resources added outside the FHIR feed (uploads, imaging AI) ──────────
     def add_external_resource(self, resource: Dict, kind: str, actor: str, role: str,
                               source_sha256: Optional[str] = None, summary: str = "") -> None:
+        if self.source_identity is not None and kind not in {'second-reader', 'clinical-note'}:
+            raise WorkflowError('External source/patient linkage requires human reconciliation')
+        self.validate_resources([resource])
         ref = str((resource.get("subject") or {}).get("reference", ""))
         if not ref.startswith("Patient/") or ref.count("/") != 1 or not resource.get("id"):
             raise WorkflowError("External resource needs an id and a subject of the form Patient/<id>")
@@ -618,6 +741,7 @@ class LoopStore:
         row_id = f"{pid}|{resource['resourceType']}/{resource['id']}"
         now = utc_now().isoformat()
         with self._writing():
+            self._record_resource_owners([resource])
             self._db.execute(
                 "INSERT INTO external_resources (id, patient_id, kind, resource, source_sha256, summary, created_by, created_at) "
                 "VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET resource=excluded.resource, "
@@ -640,7 +764,9 @@ class LoopStore:
             return [dict(r) for r in rows]
 
     def save_snapshot(self, patient_id: str, resources: List[Dict]) -> None:
+        self.validate_resources(resources, patient_id)
         with self._writing():
+            self._record_resource_owners(resources)
             self._db.execute("INSERT INTO patient_snapshots (patient_id, resources, updated_at) VALUES (?,?,?) "
                              "ON CONFLICT(patient_id) DO UPDATE SET resources=excluded.resources, updated_at=excluded.updated_at",
                              (patient_id, json.dumps(resources, ensure_ascii=False), utc_now().isoformat()))
@@ -795,6 +921,8 @@ class LoopStore:
         n = 0
         with self._writing():
             for rtype, pid, rid, resource in rows:
+                self.validate_resources([resource], pid)
+                self._record_resource_owners([resource])
                 prior = self._db.execute("SELECT patient_id FROM fhir_mirror WHERE resource_key=?",
                                          (f"{rtype}/{rid}",)).fetchone()
                 if prior is not None and prior["patient_id"] != pid:
@@ -841,6 +969,10 @@ class LoopStore:
         ruleset = ruleset_version()
         with self._writing():
             for d in detections:
+                namespace = getattr(d, 'source_namespace', None)
+                expected = self.source_identity.key if self.source_identity else None
+                if namespace != expected:
+                    raise ValueError('Detection source namespace is unresolved or mismatched')
                 key = loop_key(d.patient_id, d.rule_id, d.trigger_event_id or d.trigger_time)
                 existing = self._db.execute("SELECT * FROM loops WHERE loop_key=?", (key,)).fetchone()
                 fields = {
@@ -894,9 +1026,10 @@ class LoopStore:
         return counts
 
     # ── read ─────────────────────────────────────────────────────────────────
-    @staticmethod
-    def _row(r: sqlite3.Row) -> Dict:
+    def _row(self, r: sqlite3.Row) -> Dict:
         d = dict(r)
+        if self.source_identity is not None:
+            d['source_namespace'] = self.source_identity.key
         for k in ("explanation", "evidence_chain", "basis", "basis_ko", "strata"):
             d[k] = json.loads(d[k]) if d.get(k) else ([] if k != "strata" else {})
         d["escalated_to"] = ESCALATION_CHAIN[min(d["escalation_level"], len(ESCALATION_CHAIN) - 1)]
@@ -1276,15 +1409,19 @@ class LoopStore:
 
     def add_second_reader_suggestion(self, patient_id: str, report_ref: str, report_kind: str,
                                      report_date: Optional[str], category: str, quote: str, reason: str,
-                                     model: str, now: Optional[datetime] = None) -> bool:
-        """File one silent-mode suggestion (once per report and category). Returns True when new."""
+                                     model: str, now: Optional[datetime] = None, *, instance_id: Optional[str] = None) -> bool:
+        """Preserve legacy keys; opt-in typed research instances remain distinct."""
         sid = hashlib.sha256(f"{patient_id}|{report_ref}|{category}".encode()).hexdigest()[:32]
+        if instance_id is not None:
+            if self.source_identity is None or not isinstance(instance_id, str) or not re.fullmatch(r"ObligationInstance-v1-[a-f0-9]{64}", instance_id):
+                raise ValueError("Research instance requires review")
+            sid = hashlib.sha256(f"{self.source_identity.key}|{patient_id}|{report_ref}|{category}|{instance_id}".encode()).hexdigest()[:32]
         ts = (now or utc_now()).isoformat()
         with self._writing():
             cur = self._db.execute(
                 "INSERT OR IGNORE INTO second_reader_suggestions (id, patient_id, report_ref, report_kind, "
                 "report_date, category, quote, reason, model, created_at) VALUES (?,?,?,?,?,?,?,?,?,?)",
-                (sid, patient_id, report_ref, report_kind, report_date, category, quote[:300], reason[:200],
+                (sid, patient_id, report_ref, report_kind, report_date, category, quote if instance_id is not None else quote[:300], reason[:200],
                  model[:100], ts))
             if cur.rowcount == 1:
                 self._audit("second-reader", "system", "second_reader_suggestion", None,

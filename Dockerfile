@@ -88,4 +88,4 @@ HEALTHCHECK --interval=30s --timeout=5s --start-period=40s --retries=3 \
 
 # CLINLOOP_API_TOKENS and CLINLOOP_SIGNING_KEY must be supplied at runtime.
 # PORT may be set by a hosting platform; CLINLOOP_DEMO=1 starts the public demo (synthetic data only).
-CMD ["sh", "-c", "exec uvicorn src.clinloop_engine.api:app --host 0.0.0.0 --port ${PORT:-8124}"]
+CMD ["sh", "-c", "exec uvicorn src.clinloop_engine.api:app --host 0.0.0.0 --port ${PORT:-8124} --no-access-log"]

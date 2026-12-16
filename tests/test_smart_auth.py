@@ -280,11 +280,14 @@ class TestKeysAndConfiguration(unittest.TestCase):
 
     def test_environment_selects_smart_login_and_a_bad_key_stops_startup(self):
         saved = {k: os.environ.pop(k, None) for k in ("CLINLOOP_FHIR_BASE", "CLINLOOP_FHIR_CLIENT_ID",
-                                                       "CLINLOOP_FHIR_PRIVATE_KEY", "CLINLOOP_FHIR_TOKEN")}
+                                                       "CLINLOOP_FHIR_PRIVATE_KEY", "CLINLOOP_FHIR_TOKEN",
+                                                       "CLINLOOP_INSTITUTION_ID", "CLINLOOP_SOURCE_ID", "CLINLOOP_SOURCE_ENDPOINTS")}
         try:
             with tempfile.TemporaryDirectory() as d:
                 out = new_key(d, "ec")
-                os.environ.update(CLINLOOP_FHIR_BASE="https://fhir.example.org/r4", CLINLOOP_FHIR_CLIENT_ID=CLIENT_ID,
+                os.environ.update(CLINLOOP_INSTITUTION_ID="synthetic", CLINLOOP_SOURCE_ID="smart-test",
+                                  CLINLOOP_SOURCE_ENDPOINTS="https://fhir.example.org/r4",
+                                  CLINLOOP_FHIR_BASE="https://fhir.example.org/r4", CLINLOOP_FHIR_CLIENT_ID=CLIENT_ID,
                                   CLINLOOP_FHIR_PRIVATE_KEY=out["private_key"])
                 client = client_from_env()
                 self.assertIsInstance(client.session.auth, SMARTBackendAuth)
@@ -302,7 +305,7 @@ class TestKeysAndConfiguration(unittest.TestCase):
 
 try:
     from fastapi.testclient import TestClient
-    from src.clinloop_engine.api import app
+    from tests.legacy_api_fixture import app
     HAVE_API = True
 except ImportError:  # optional dependencies (see requirements-api.txt)
     HAVE_API = False

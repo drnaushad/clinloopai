@@ -1,3 +1,5 @@
+> **T21 current-candidate notice (2026-12-04): historical draft below.** The authoritative preparation documents are [T21 protocol](T21_CLINICAL_VALIDATION_PROTOCOL.md), [statistical plan](T21_STATISTICAL_ANALYSIS_PLAN.md) and [site/silent-pilot preparation](T21_SITE_AND_SILENT_PILOT.md). Older percentages, sample/detected-loop schemes, thresholds, reviewer fractions and activation commands below are not current evidence or permission to initiate a study. No clinical enrollment, site approval, human labels, validated model or superiority is established. All current real-data gates remain blocked.
+
 # Stage 1A: retrospective validation on MIMIC (protocol addendum)
 
 **Status: draft for the clinical lead and the principal investigator.** Version 0.1, October 2026.

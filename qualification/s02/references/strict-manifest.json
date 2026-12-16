@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic_reference_manifest",
+  "dataset_id": "s02-independent-strict",
+  "version": "1",
+  "packet_sha256": "bb2b6dbe0c50d9b55814101737b1118584910ad7c1c717a289477b82935c3034",
+  "source_sha256": {
+    "independent-document-0": "f6ab02675d8afe766fe1cff943cf7579afac55d12d0a1b8c1f4e77a4baa295a7",
+    "independent-document-1": "1677dd39104f7f437831dae4741052697661798c95609640bb3a9b105e256756",
+    "independent-document-2": "c20cf463427d67db4d49b64323f2565688b08efd0db7070ef7016818378f5b9a",
+    "independent-document-3": "6e2192d787c3ed62106eef38ab4cabcaf1ac0f66da884571f325c431c296f256",
+    "independent-document-4": "0c853fa4f7786b8cd9732ecc2488f4c2b54ad1851d513955b8155573c4e45002",
+    "independent-document-5": "60cca5b2fcadeeecd8eb72ffb973f0b429eda2611e806005a3c5b2868c888b1b",
+    "independent-document-6": "0981462ecbb109b13f3661f10415505d9e6523fdb23cddd00e3435dc360f067d",
+    "independent-document-7": "48773980be5704233d5db49805aa0adf1220f23b583c1ad3f1cdfe01704f29da"
+  },
+  "reference_sha256": {
+    "dev-en": "6b33a605e6f36a3f93238a046f333ef702b2edd1e6eb4477d8935273b6401be6",
+    "dev-ko": "7aacfaf146579ccef226add9f3da6e51bdf294001634e20c866e5fa3b6cbfcb7",
+    "eval-adversarial": "9e19c6bf1cd4db21fd527441933ba7ef79695fc3b2f4b462e6124b2b5758a4c8",
+    "eval-ko-current": "9df71a06977bed8416bd42eca5e7f26aff2903ecc866dfb00d3ec8be000b0e17",
+    "eval-late-en": "0d8b41614b86187e99d0dbccf92f65bde0b6029d83ed0fe5bb1634d804cfc6f3",
+    "eval-multitarget": "d7aa158a1b75b79bafdbf0994750a85887d22efe0218558af0e1695eadb72984",
+    "eval-negation": "b7662fb0a487f5478705053a3fdb6f89ad4bc95d37eec0e023693c1422bbc517",
+    "eval-repeated": "94535a3bd0c305c298b16e8e0feb8424155801e15b38622f066e4067e7ed62c0"
+  },
+  "eligible_case_ids": {
+    "development": [
+      "dev-en",
+      "dev-ko"
+    ],
+    "evaluation": [
+      "eval-adversarial",
+      "eval-ko-current",
+      "eval-late-en",
+      "eval-multitarget",
+      "eval-negation",
+      "eval-repeated"
+    ]
+  },
+  "partition_axes": [
+    "document",
+    "patient",
+    "site",
+    "template"
+  ],
+  "scorer_sha256": "47faa3d9d7134d308cbfd204bf171887d1ed1bdc062aef704ffaf2a8626f52ca",
+  "integrity_sha256": "9b204dd234392c319b01274ebc13820b8073e4eb9ba3310acd80e8d957340a62",
+  "clinical_use_authorized": false,
+  "reviewer_identity_authenticated": false,
+  "genuine_sealing_established": false
+}

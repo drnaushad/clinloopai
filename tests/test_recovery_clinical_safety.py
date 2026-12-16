@@ -45,7 +45,7 @@ class TestPreservedSections(unittest.TestCase):
 class TestDocumentAPIRefusals(unittest.TestCase):
     def setUp(self):
         from fastapi.testclient import TestClient
-        from src.clinloop_engine.api import app
+        from tests.legacy_api_fixture import app
         self.client = TestClient(app)
 
     def request(self, route, extra=None):

@@ -56,7 +56,17 @@ def test_all_tiff_frames_are_read_in_order():
     with patch.object(reader, 'ocr_available', return_value=True), \
          patch.object(reader, '_ocr_image', side_effect=[('SYNTHETIC first', 95), ('SYNTHETIC second', 85)]):
         result = reader.extract_text(stream.getvalue(), 'scan.tiff')
-    assert result == {'text': 'SYNTHETIC first\nSYNTHETIC second', 'method': 'ocr', 'pages': 2, 'confidence': 90}
+    # Additive T03 provenance schema: retain all four historical values exactly.
+    expected_pages=[{'number':i,'text':t,'method':'ocr','confidence':c,
+                     'native_text':None,'ocr_text':t,'representations':[{'method':'ocr','text':t}],
+                     'reconciliation':'single','completeness':'complete'}
+                    for i,t,c in [(1,'SYNTHETIC first',95),(2,'SYNTHETIC second',85)]]
+    assert result == {'text': 'SYNTHETIC first\nSYNTHETIC second', 'method': 'ocr', 'pages': 2, 'confidence': 90,
+                      'page_records':expected_pages,'native_text':'\n','ocr_text':'SYNTHETIC first\nSYNTHETIC second',
+                      'requires_representation_review':False,'extraction_complete':True,
+                      'source_document_complete':'unknown','text_review_allowed':True,
+                      'page_accounting':{'labels':[],'missing_pages':[],'conflicting_labels':False,
+                                         'declared_over_limit':False,'incomplete':False}}
 
 
 def test_render_limit_before_allocating_image_and_generic_errors():

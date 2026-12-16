@@ -133,7 +133,7 @@ class TestQualityReview(unittest.TestCase):
     def test_endpoints_counts_for_all_quotes_for_the_team_verdicts_by_clinicians(self):
         from fastapi.testclient import TestClient
         from src.clinloop_engine import clinical_api
-        from src.clinloop_engine.api import app
+        from tests.legacy_api_fixture import app
         clinical_api.set_store(self.store)
         client = TestClient(app)
         summary = client.get("/api/v1/quality/second-reader", headers=_h("viewer")).json()

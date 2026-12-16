@@ -196,10 +196,13 @@ class TestBulkFHIR(unittest.TestCase):
         self.assertEqual(self.stub.kickoffs, [])                         # the check starts no export
 
     def test_environment_selects_bulk_mode(self):
-        keys = ("CLINLOOP_FHIR_BASE", "CLINLOOP_FHIR_MODE", "CLINLOOP_FHIR_GROUP_ID", "CLINLOOP_FHIR_CLIENT_ID")
+        keys = ("CLINLOOP_FHIR_BASE", "CLINLOOP_FHIR_MODE", "CLINLOOP_FHIR_GROUP_ID", "CLINLOOP_FHIR_CLIENT_ID",
+                "CLINLOOP_INSTITUTION_ID", "CLINLOOP_SOURCE_ID", "CLINLOOP_SOURCE_ENDPOINTS")
         saved = {k: os.environ.pop(k, None) for k in keys}
         try:
-            os.environ.update(CLINLOOP_FHIR_BASE=self.stub.base, CLINLOOP_FHIR_MODE="bulk",
+            os.environ.update(CLINLOOP_INSTITUTION_ID="synthetic", CLINLOOP_SOURCE_ID="bulk-test",
+                              CLINLOOP_SOURCE_ENDPOINTS=self.stub.base,
+                              CLINLOOP_FHIR_BASE=self.stub.base, CLINLOOP_FHIR_MODE="bulk",
                               CLINLOOP_FHIR_GROUP_ID="monitored")
             client = client_from_env()
             self.assertIsInstance(client, BulkFHIRClient)

@@ -327,7 +327,7 @@ class HTTPImagingModel(ImagingModel):
         headers = {"Content-Type": content_type, "Accept": "application/json"}
         if self.token:
             headers["Authorization"] = f"Bearer {self.token}"
-        r = requests.post(self.url, data=data, headers=headers, timeout=self.timeout)
+        r = requests.post(self.url, data=data, headers=headers, timeout=self.timeout, allow_redirects=False)
         if r.status_code != 200:
             raise ImagingError(f"{self.name}: HTTP {r.status_code}")
         try:
@@ -402,17 +402,26 @@ class VisionLanguageModel(ImagingModel):
             "Describe the visible findings in 2-4 short sentences. Then list which of these findings are present, "
             "using ONLY these keys:\n" + vocab + "\n"
             'Answer with JSON only: {"description": "...", "findings": [{"key": "<key>", "present": true, '
-            '"confidence": 0.0-1.0}]}. If unsure, say present false. Do not diagnose beyond the image.')
+            '"confidence": 0.0-1.0}]}. If unsure, use present null; uncertainty is unavailable, never a negative finding. Do not diagnose beyond the image.')
 
     def _call(self, prompt: str, png_b64: str) -> str:
         import requests
         if self.api == "ollama":
             body = {"model": self.model, "stream": False, "format": "json", "options": {"temperature": 0},
                     "messages": [{"role": "user", "content": prompt, "images": [png_b64]}]}
-            r = requests.post(f"{self.url}/api/chat", json=body, timeout=self.timeout)
+            r = requests.post(f"{self.url}/api/chat", json=body, timeout=self.timeout, allow_redirects=False)
             if r.status_code != 200:
                 raise ImagingError(f"{self.name}: HTTP {r.status_code}")
-            return ((r.json() or {}).get("message") or {}).get("content") or ""
+            try:
+                data=r.json()
+                if (not isinstance(data,dict) or data.get('model')!=self.model or data.get('done') is not True
+                        or data.get('done_reason')!='stop' or data.get('error')):
+                    raise ValueError()
+                text=data['message']['content']
+                if not isinstance(text,str) or not text.strip():raise ValueError()
+                return text
+            except (ValueError,TypeError,KeyError):
+                raise ImagingError("Incomplete or unverified model response; human review required") from None
         body = {"model": self.model, "temperature": 0, "max_tokens": 600,
                 "messages": [{"role": "user", "content": [
                     {"type": "text", "text": prompt},
@@ -420,23 +429,39 @@ class VisionLanguageModel(ImagingModel):
         headers = {}
         if os.environ.get("CLINLOOP_VLM_TOKEN"):
             headers["Authorization"] = f"Bearer {os.environ['CLINLOOP_VLM_TOKEN']}"
-        r = requests.post(f"{self.url}/v1/chat/completions", json=body, headers=headers, timeout=self.timeout)
+        r = requests.post(f"{self.url}/v1/chat/completions", json=body, headers=headers, timeout=self.timeout, allow_redirects=False)
         if r.status_code != 200:
             raise ImagingError(f"{self.name}: HTTP {r.status_code}")
-        return (((r.json() or {}).get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+        try:
+            data=r.json()
+            if not isinstance(data,dict) or data.get('model')!=self.model or data.get('error'):raise ValueError()
+            choices=data['choices']
+            if not isinstance(choices,list) or len(choices)!=1 or choices[0].get('finish_reason')!='stop':raise ValueError()
+            text=choices[0]['message']['content']
+            if not isinstance(text,str) or not text.strip():raise ValueError()
+            return text
+        except (ValueError,TypeError,KeyError,AttributeError):
+            raise ImagingError("Incomplete or unverified model response; human review required") from None
 
     def predict(self, ds, img, content):
         from .imaging_fhir import AI_FINDINGS
         summary = dicom_summary(ds)
         png = preview_png(img, size=896).split(",", 1)[1]        # the windowed image a radiologist would see
         text = self._call(self.prompt(summary), png)
-        parsed = _json_object(text)
+        from .model_json import strict_object
+        try:
+            parsed = strict_object(text, fenced=True)
+        except ValueError:
+            raise ImagingError("Invalid model findings; human review required") from None
+        if (not isinstance(parsed.get('findings'),list) or len(parsed['findings'])>100
+                or parsed.get('uncertain') is True):
+            raise ImagingError("Incomplete or uncertain model findings; human review required")
         vocab = self.vocabulary()
         regions = set(summary["regions"])
         findings, dropped = [], []
         for f in parsed.get("findings") or []:
-            if not isinstance(f, dict):
-                continue
+            if not isinstance(f, dict) or f.get("uncertain") is True:
+                raise ImagingError("Incomplete or uncertain model finding; human review required")
             key = str(f.get("key") or f.get("label") or "").strip().lower()
             if key not in vocab:
                 dropped.append(f"'{key}' is not in the vocabulary")
@@ -521,7 +546,7 @@ def registered_models() -> List[ImagingModel]:
             with open(path, encoding="utf-8") as f:
                 models.extend(HTTPImagingModel(cfg) for cfg in json.load(f))
         except (OSError, ValueError, KeyError) as e:
-            logger.error("Imaging model config %s unreadable: %s", path, e)
+            logger.error("Imaging model configuration unavailable")
     return models
 
 
@@ -651,7 +676,7 @@ def analyze_dicom(content: bytes, patient_id: str, expected_patient_ids: Optiona
                                       "imaging-ai" if source == "dicom-upload" else source)
         except Exception as e:
             logger.warning("Imaging model failed (%s)", type(e).__name__)
-            model_results.append({**info, **extra, "ran": False,
+            model_results.append({**info, **extra, "unparsed": True, "ran": False,
                                   "reason": f"failed: {type(e).__name__}; human review required", "findings": []})
             continue
         observations.extend(obs)

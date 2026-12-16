@@ -55,7 +55,7 @@ except ImportError:
 try:
     from fastapi.testclient import TestClient
     from src.clinloop_engine import clinical_api
-    from src.clinloop_engine.api import app
+    from tests.legacy_api_fixture import app
     HAVE_API = True
 except ImportError:
     HAVE_API = False

@@ -48,6 +48,42 @@ def case(case_id: str) -> Optional[Dict[str, Any]]:
     return next((c for c in catalog()["cases"] if c["id"] == case_id), None)
 
 
+def verified_saved_reading(c):
+    """Recheck archived proposals against exact current source, without inference.
+
+    Historical checkpoint/prompt identifiers remain historical. Syntactic digest
+    metadata is not proof of installed weights or present clinical qualification.
+    Missing/invalid/negated evidence is unavailable, never a normal report.
+    """
+    import re
+    from .second_reader import read_report
+    unavailable={"available":False,"items":[],"reason":"Saved reading requires evidence review",
+                 "human_review_required":True,"clinical_use_authorized":False}
+    try:
+        metadata=catalog()['model'];saved=c['saved_reading']
+        if (not isinstance(metadata,dict) or not isinstance(metadata.get('name'),str)
+            or not metadata['name'] or not re.fullmatch(r'(?:sha256:)?[a-f0-9]{64}',metadata.get('digest',''))
+            or not isinstance(metadata.get('prompt_version'),str) or not metadata['prompt_version']
+            or not isinstance(saved,dict) or saved.get('available') is not True
+            or not isinstance(saved.get('items'),list) or not saved.get('read_at')):
+            return unavailable
+        if (any(saved.get(k) for k in ('dropped','prior_dropped','not_actionable','verification_incomplete','uncertain','abstained','error'))
+            or saved.get('complete') is False or saved.get('done') is False):
+            return unavailable
+        # Use the existing quote/assertion verifier, never archived reason text.
+        result=read_report(c['text'],lambda p,s:{'text':json.dumps({'items':saved['items']}),
+            'done':True,'done_reason':'stop','model':metadata['name']})
+        negative=re.compile(r'\bno\s+(?:(?:further|additional)\s+)?(?:biopsy|follow[- ]?up|work[- ]?up|referral)\b|\bnot\s+(?:recommended|required|indicated)\b|(?:권고|권장|필요)(?:하지|가|는)?\s*(?:않|없)',re.I)
+        if (not result.get('available') or result.get('dropped') or result.get('not_actionable')
+            or any(negative.search(' '.join(i.get('source_context',[]))+' '+i['quote']) for i in result['items'])
+            or any(i.get('context_flagged') or i.get('source_ambiguous') for i in result['items'])):
+            return unavailable
+        return {**result,'read_at':saved['read_at'],'source':'Historical synthetic reading; current evidence rechecked',
+                'historical_checkpoint':metadata['digest'],'historical_prompt_version':metadata['prompt_version'],
+                'clinical_use_authorized':False,'actual_inference_executed':False}
+    except (KeyError,TypeError,ValueError,AttributeError):return unavailable
+
+
 _SMOKING = {"current": ("77176002", "Current smoker"), "former": ("8517006", "Former smoker"),
             "never": ("266919005", "Never smoked")}
 
@@ -99,7 +135,7 @@ def compare(rules: List[Dict[str, Any]], items: List[Dict[str, Any]]) -> List[Di
     from .second_reader import uncovered
     opened = {r["rule_id"] for r in rules}
     only = {id(i) for i in uncovered(items, opened)}
-    return [dict(i, agreement="model only: needs clinician review" if id(i) in only else "also tracked by a rule")
+    return [dict(i, agreement="model only: needs clinician review" if id(i) in only else "also tracked by a rule category; instance coverage unverified")
             for i in items]
 
 

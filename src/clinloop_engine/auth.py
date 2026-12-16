@@ -142,3 +142,16 @@ def require_role(minimum: str):
             raise HTTPException(status.HTTP_403_FORBIDDEN, f"Requires role '{minimum}' or higher")
         return user
     return dependency
+
+
+def authenticate_principal(token, verifier):
+    """Opt-in T18 identity context; no legacy User/role-to-authority fallback.
+
+    T19 must bind the verifier from trusted startup configuration, never request
+    data, and separately enforce source/patient entitlements. No route uses this
+    adapter until that separately approved integration.
+    """
+    from .principal_auth import IdentityVerifier, ERROR
+    if type(verifier) is not IdentityVerifier:
+        raise ValueError(ERROR)
+    return verifier.authenticate(token)

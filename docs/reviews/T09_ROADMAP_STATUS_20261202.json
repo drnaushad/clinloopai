@@ -1,0 +1,16 @@
+{
+  "scope": "Prepend T09 checkpoint; retain prior sections; mark only three bounded T09 engineering acceptance boxes complete; T10 unstarted",
+  "implementation": "010a01e8e8d7991b37d5f0275271090b9956ceed",
+  "files": [
+    {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/plan.md",
+      "before_backup": "$WORKSPACE/phase1b-t09-20261202-evidence/pre-t09-plan.md",
+      "sha256": "3959ca3bce84e649f695df6cdd8e8a056469c8a984c3a3a52fbdd42684364827"
+    },
+    {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/todo.md",
+      "before_backup": "$WORKSPACE/phase1b-t09-20261202-evidence/pre-t09-todo.md",
+      "sha256": "6ac683db4688518fd1e05cbfaebd62afeed8af8c98498c9a4b561c0b4f3c8cf1"
+    }
+  ]
+}

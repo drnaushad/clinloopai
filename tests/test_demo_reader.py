@@ -15,7 +15,7 @@ sys.path.insert(0, ROOT)
 from fastapi.testclient import TestClient  # noqa: E402
 
 from src.clinloop_engine import demo_reader  # noqa: E402
-from src.clinloop_engine.api import app  # noqa: E402
+from tests.legacy_api_fixture import app  # noqa: E402
 
 DEMO = {"CLINLOOP_DEMO": "1"}
 

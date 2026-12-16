@@ -1,0 +1,1378 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic hand-authored acceptance only; no clinical/model accuracy or authenticated identity claim.",
+  "identity_fields": [
+    "rule",
+    "source",
+    "patient",
+    "finding",
+    "action",
+    "episode",
+    "milestone"
+  ],
+  "rows": [
+    {
+      "reference": {
+        "id": "E01_two_expected_one_prediction",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          },
+          {
+            "id": "r2",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-B",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E01_status_error_does_not_cancel_missing",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          },
+          {
+            "id": "r2",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-B",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "false_closure": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_duplicate_output",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          },
+          {
+            "id": "p2",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "duplicates": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_one_output_two_indistinguishable_refs",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          },
+          {
+            "id": "r2",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "ambiguous_edges": 2
+      }
+    },
+    {
+      "reference": {
+        "id": "partial_coverage_closed",
+        "patient_group": null,
+        "language": "ko",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "partial",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "partial_coverage": 1,
+        "false_closure": 1,
+        "unsupported_closure": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_patient",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "WRONG",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_source",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "WRONG",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_finding",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "WRONG",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_action",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "WRONG",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_episode",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "WRONG",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_milestone",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "WRONG",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_rule",
+        "patient_group": null,
+        "language": "mixed",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "WRONG",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "unsupported_coverage_closed",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "unsupported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "unsupported_closure": 1,
+        "false_closure": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "deadline_wrong_instant",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-04T00:00:00Z",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "deadline_errors": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "deadline_missing",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": null,
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "deadline_errors": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "deadline_equivalent_offset",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T09:00:00+09:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "deadline_errors": 0
+      }
+    },
+    {
+      "reference": {
+        "id": "unknown_identity_not_matched",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": null,
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": null,
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          },
+          {
+            "id": "p2",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": null,
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "duplicates": 0,
+        "incorrect_linkage": 0
+      }
+    },
+    {
+      "reference": {
+        "id": "zero_reference_false_positive",
+        "patient_group": null,
+        "language": "en",
+        "instances": []
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    {
+      "reference": {
+        "id": "zero_both",
+        "patient_group": null,
+        "language": "en",
+        "instances": []
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": []
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_review_required",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "review_required",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "false_closure": 0,
+        "unsupported_closure": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_refused",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "refused",
+        "instances": []
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_failed",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "failed",
+        "instances": []
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_unavailable",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "unavailable",
+        "instances": []
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_unrun",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "unrun",
+        "instances": []
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "E02_missing",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": null,
+      "expected": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "ungrounded_closed",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": false,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "grounding_errors": 1,
+        "false_closure": 0,
+        "unsupported_closure": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "wrong_patient_closed",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "OTHER",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "incorrect_linkage": 1,
+        "false_closure": 0,
+        "unsupported_closure": 1
+      }
+    },
+    {
+      "reference": {
+        "id": "conflicting_outputs_not_proven_duplicates",
+        "patient_group": null,
+        "language": "en",
+        "instances": [
+          {
+            "id": "r1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          },
+          {
+            "id": "p2",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": true,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      },
+      "expected": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "duplicates": 0,
+        "ambiguous_edges": 2,
+        "false_closure": 0,
+        "unsupported_closure": 1
+      }
+    }
+  ]
+}

@@ -26,6 +26,7 @@ import hashlib
 import json
 import re
 import os
+from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from .clinical_ontology import OBLIGATION_RULES, EventType, ObligationRule
@@ -37,15 +38,16 @@ CRITICAL_FINDINGS_KIND = "critical_findings"
 CRITICAL_RULE = "R035"
 
 
-# Files read on every worklist request (once per rule) are read once and reused until they change
-# on disk: the worklist is what every signed-in person's page refreshes, so this is the hot path.
+# Parsed configuration may be reused only after checking exact content bytes.
 _FILE_CACHE: Dict[Tuple[str, str], Tuple[Tuple[int, int], object]] = {}
 
 
 def _cached(kind: str, path: str, load):
+    # Metadata is not content identity: same-size edits can retain mtime.
+    if kind == "sha256":
+        return load(path)
     try:
-        st = os.stat(path)
-        stamp = (st.st_mtime_ns, st.st_size)
+        stamp = _sha256_file(path)
     except OSError:
         return load(path)
     hit = _FILE_CACHE.get((kind, path))
@@ -76,6 +78,7 @@ def rule_fingerprint(rule: ObligationRule) -> str:
         "references": rule.references, "evidence_note": rule.evidence_note,
         "patient_outreach": rule.patient_outreach,
     }
+    definition["active_configuration"] = configuration_fingerprint()
     if rule.trigger_event == EventType.RADIOLOGY_REPORT:
         definition["radiology_logic"] = _radiology_logic_hash()
     # A change to status normalisation or follow-up matching affects even rules
@@ -92,7 +95,30 @@ def rule_fingerprint(rule: ObligationRule) -> str:
 _DECISION_SOURCES = ("clinical_ontology.py", "fhir_ingest.py", "radiology.py", "temporal_hypergraph.py",
                      "loop_detector.py", "safety_clock.py", "motifs.py", "guideline_reports.py", "note_reader.py",
                      "ecg.py", "report_text.py", "imaging_fhir.py", "ai_review.py", "profile.py", "second_reader.py",
-                     "risk_scorer.py", "basis.py", "document_reader.py")
+                     "risk_scorer.py", "basis.py", "document_reader.py", "model_json.py", "closure_scope.py", "source_identity.py")
+
+
+# Conservative package-wide binding also covers research parsers, transport,
+# prompts, graph/store/authorization and new future decision modules. Optional
+# capabilities remain disabled by the supported app/release policy.
+_DECISION_SOURCES = tuple(sorted(set(_DECISION_SOURCES) | {
+    str(p.relative_to(Path(__file__).parent)) for p in Path(__file__).parent.rglob('*.py')
+}))
+
+def configuration_fingerprint():
+    # Bind supplied ClinLoop settings conservatively; review vote/enforcement
+    # policy is evaluated separately and does not alter a medical rule definition. Values (which may
+    # include credentials in other deployments) are never returned or logged.
+    parts = {k: hashlib.sha256(v.encode('utf8')).hexdigest()
+             for k,v in os.environ.items() if k.startswith('CLINLOOP_') and k not in {'CLINLOOP_SIGNOFF_APPROVALS','CLINLOOP_ENFORCE_SIGNOFF'}}
+    parts['active_profile'] = profile_describe()
+    here=Path(__file__).parent
+    parts['bundled_configuration'] = {str(p.relative_to(here)): _sha256_file(str(p))
+                                      for p in sorted((here/'config').glob('*.json'))}
+    for key in ('CLINLOOP_GUIDELINES','CLINLOOP_CRITICAL_FINDINGS','CLINLOOP_IMAGING_MODELS_CONFIG'):
+        path=os.environ.get(key)
+        parts[key] = _sha256_file(path) if path else None
+    return hashlib.sha256(json.dumps(parts,sort_keys=True,ensure_ascii=False).encode('utf8')).hexdigest()
 
 
 def ruleset_version() -> str:

@@ -5,6 +5,10 @@ Keys stay in this personal process. No request/response content is logged.
 """
 from __future__ import annotations
 
+import hashlib
+from collections import OrderedDict
+from .clinloop_engine.source_envelope import SourceEnvelope
+from .clinloop_engine.source_identity import SourceIdentity
 import hmac
 import base64
 import binascii
@@ -19,6 +23,7 @@ from pathlib import Path
 from typing import Any, Dict, Literal
 
 import requests
+from .clinloop_engine.model_json import strict_object
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
@@ -54,11 +59,30 @@ MAX_FILE_BODY = ((MAX_FILE_BYTES + 2) // 3) * 4 + 2048
 
 class FileImport(BaseModel):
     model_config = ConfigDict(extra='forbid', strict=True)
-    extension: Literal['pdf', 'png', 'jpg', 'jpeg', 'tif', 'tiff', 'dcm', 'docx']
+    extension: Literal['pdf', 'png', 'jpg', 'jpeg', 'tif', 'tiff', 'dcm', 'docx', 'html', 'rtf']
     content_base64: str = Field(min_length=4, max_length=MAX_FILE_BODY, repr=False)
     ocr_language: Literal['eng', 'kor+eng'] = 'eng'
     synthetic_only: StrictBool
     local_processing_allowed: StrictBool
+
+
+class DocumentPlanRequest(BaseModel):
+    model_config = ConfigDict(extra='forbid', strict=True)
+    envelope_id: str = Field(pattern=r'^[a-f0-9]{64}$')
+    synthetic_only: StrictBool
+    local_processing_allowed: StrictBool
+    budget_bytes: int = Field(default=5000, ge=1, le=6000)
+    context_tokens: int = Field(default=8192, ge=1, le=131072)
+    output_tokens: int = Field(default=1024, ge=1, le=4096)
+
+
+class EvidenceRead(BaseModel):
+    model_config = ConfigDict(extra='forbid', strict=True)
+    envelope_id: str = Field(pattern=r'^[a-f0-9]{64}$')
+    artifact_sha256: str = Field(pattern=r'^[a-f0-9]{64}$')
+    offset: int = Field(ge=0)
+    limit: int = Field(ge=1, le=65536)
+    synthetic_only: StrictBool
 
 
 class ProviderSetup(BaseModel):
@@ -107,6 +131,16 @@ def verify_review(value: Any, text: str) -> Dict[str, Any]:
                 (finding.follow_up_quote and finding.follow_up_quote not in text) or
                 (finding.deadline_quote and finding.deadline_quote not in finding.follow_up_quote)):
             raise ValueError(ERROR)
+        # Match every source occurrence; the first may be affirmative while a
+        # later occurrence is negated. This is a conservative conflict check,
+        # not a medical assertion classifier, and never relabels model output.
+        start = 0
+        while (start := text.find(finding.quote, start)) != -1:
+            preceding = re.split(r'[.!?\n]', text[max(0, start-200):start])[-1]
+            if finding.assertion == 'present' and re.search(
+                    r'(?:^|:\s*)\s*(?:no\b|without\b|negative for\b)', preceding + finding.quote, re.I):
+                raise ValueError(ERROR)
+            start += len(finding.quote)
     return review.model_dump()
 
 
@@ -126,7 +160,7 @@ def response_review(response: Dict[str, Any], text: str) -> Dict[str, Any]:
             chunks.append(content['text'])
     if len(chunks) != 1 or len(chunks[0]) > 50000:
         raise ValueError(ERROR)
-    return verify_review(json.loads(chunks[0]), text)
+    return verify_review(strict_object(chunks[0]), text)
 
 
 def provider_schema(value: Any) -> Any:
@@ -198,7 +232,7 @@ def parse_provider_response(provider: str, response: Dict[str, Any], text: str) 
         raise ValueError(ERROR)
     if len(chunks) != 1 or len(chunks[0]) > 50000:
         raise ValueError(ERROR)
-    return verify_review(json.loads(chunks[0]), text)
+    return verify_review(strict_object(chunks[0]), text)
 
 
 def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
@@ -224,6 +258,9 @@ def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
     setup_enabled = settings.get('local_setup') is True
     setup_origin = 'http://127.0.0.1:18127'
     gate = threading.Lock()
+    evidence_lock = threading.Lock()
+    envelopes = OrderedDict()
+    evidence_source = SourceIdentity("clinloop-synthetic-document", "personal-gateway")
     calls: list[float] = []
     session = transport or requests.Session()
     if transport is None:
@@ -247,7 +284,7 @@ def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
         if not allowed:
             return JSONResponse({'detail': 'Origin or local host not allowed.'}, status_code=403)
         # Stream and cap before JSON parsing; also handles chunked bodies.
-        file_request = request.url.path == '/review/files/import'
+        file_request = request.url.path in {'/review/files/import', '/review/files/evidence', '/review/files/plan'}
         if file_request:
             supplied = request.headers.get('authorization', '').encode('utf-8')
             if not hmac.compare_digest(supplied, ('Bearer ' + token).encode('utf-8')):
@@ -259,7 +296,7 @@ def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
         body = bytearray()
         async for chunk in request.stream():
             body.extend(chunk)
-            if len(body) > (MAX_FILE_BODY if file_request else 16000):
+            if len(body) > (MAX_FILE_BODY if request.url.path == '/review/files/import' else 16000):
                 return JSONResponse({'detail': 'Input too large.'}, status_code=413)
         request._body = bytes(body)
         result = await call_next(request)
@@ -356,14 +393,67 @@ def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
             value = json.loads(result.stdout)
             if value.get('ok') is not True:
                 # Worker details are a fixed application message, never parser exceptions.
-                raise HTTPException(422, value.get('detail', 'File could not be read completely.'))
-            return value['document']
+                raise HTTPException(422, 'File could not be read completely. No partial document was loaded.')
+            document = value['document']
+            envelope = SourceEnvelope.from_extraction(content, document, evidence_source,
+                synthetic_only=True, ocr_language=req.ocr_language)
+            document['source_envelope'] = {'envelope_id': envelope.id, 'manifest': envelope.manifest(), 'manifest_json': envelope._manifest,
+                'retention': 'bounded process memory only; restart or eviction requires reimport'}
+            # Refuse the entire response rather than truncate it or enlarge the reader.
+            if len(json.dumps(document, ensure_ascii=False).encode('utf8')) > 600_000:
+                raise ValueError('response-limit')
+            with evidence_lock:
+                envelopes[envelope.id] = envelope
+                while len(envelopes) > 8 or sum(e.storage_bytes for e in envelopes.values()) > 16*1024*1024:
+                    envelopes.popitem(last=False)
+            return document
         except HTTPException:
             raise
         except Exception:
             raise HTTPException(422, 'File could not be read completely. No partial document was loaded.') from None
         finally:
             gate.release()
+
+    @app.post('/review/files/plan', dependencies=[Depends(authorize)])
+    def document_plan(req: DocumentPlanRequest):
+        if req.synthetic_only is not True or req.local_processing_allowed is not True:
+            raise HTTPException(403, 'Synthetic local processing consent required.')
+        with evidence_lock:
+            envelope = envelopes.get(req.envelope_id)
+        if envelope is None:
+            raise HTTPException(410, 'Evidence unavailable. Reimport the original source.')
+        if not gate.acquire(blocking=False):
+            raise HTTPException(429, 'Personal gateway busy.')
+        try:
+            from .clinloop_engine.long_document import plan_document
+            plan = plan_document(envelope, budget_bytes=req.budget_bytes,
+                context_tokens=req.context_tokens, output_tokens=req.output_tokens)
+            value = {**plan.to_dict(), 'plan_id': plan.id, 'processing_state': 'planned_only',
+                     'model_inference_enabled': False}
+            if len(json.dumps(value, ensure_ascii=False).encode('utf8')) > 512000:
+                raise ValueError('wire-limit')
+            return value
+        except Exception:
+            raise HTTPException(422, 'Complete document plan could not be verified. No analysis accepted.') from None
+        finally:
+            gate.release()
+
+    @app.post('/review/files/evidence', dependencies=[Depends(authorize)])
+    def evidence(req: EvidenceRead):
+        if req.synthetic_only is not True:
+            raise HTTPException(403, 'Synthetic local evidence consent required.')
+        with evidence_lock:
+            envelope = envelopes.get(req.envelope_id)
+        if envelope is None:
+            raise HTTPException(410, 'Evidence unavailable. Reimport the original source.')
+        try:
+            chunk = envelope.read(req.artifact_sha256, req.offset, req.limit)
+            total = len(dict(envelope._blobs)[req.artifact_sha256])
+        except ValueError:
+            raise HTTPException(422, 'Evidence is outside this source or range.') from None
+        return {'envelope_id': envelope.id, 'artifact_sha256': req.artifact_sha256,
+                'offset': req.offset, 'total': total, 'content_base64': base64.b64encode(chunk).decode('ascii'),
+                'complete': req.offset+len(chunk)==total, 'chunk_sha256': hashlib.sha256(chunk).hexdigest()}
 
     @app.post('/review/analyze', dependencies=[Depends(authorize)])
     def analyze(req: Input):
@@ -394,7 +484,7 @@ def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
                         raw.extend(chunk)
                         if len(raw) > 256000:
                             raise ValueError(ERROR)
-                    review = parse_provider_response(req.provider, json.loads(raw), req.text)
+                    review = parse_provider_response(req.provider, strict_object(raw.decode('utf-8')), req.text)
             except Exception:
                 raise HTTPException(502, ERROR) from None
             return {'review': review, 'provider': req.provider, 'model': model, 'human_review_required': True,
@@ -406,20 +496,8 @@ def create_app(settings: Dict[str, Any], transport=None) -> FastAPI:
 
 
 def main() -> None:
-    """Run explicitly on loopback; key values are never printed."""
-    import uvicorn
-    settings = {'providers': {
-                    'openai': {'api_key': os.environ.get('OPENAI_API_KEY', ''), 'model': os.environ.get('CLINLOOP_RESEARCH_MODEL', '')},
-                    'anthropic': {'api_key': os.environ.get('ANTHROPIC_API_KEY', ''), 'model': os.environ.get('CLINLOOP_RESEARCH_ANTHROPIC_MODEL', '')},
-                    'gemini': {'api_key': os.environ.get('GEMINI_API_KEY', ''), 'model': os.environ.get('CLINLOOP_RESEARCH_GEMINI_MODEL', '')}},
-                'token': os.environ.get('CLINLOOP_RESEARCH_GATEWAY_TOKEN', ''),
-                'local_setup': os.environ.get('CLINLOOP_RESEARCH_LOCAL_SETUP') == '1',
-                'origin': os.environ.get('CLINLOOP_RESEARCH_WEB_ORIGIN', 'https://clinloopai.app')}
-    try:
-        app = create_app(settings)
-    except ValueError:
-        raise SystemExit('Configure the research gateway access code, exact website origin and model. Never put an API key in website code.') from None
-    uvicorn.run(app, host='127.0.0.1', port=18127, access_log=False, log_level='warning')
+    """Legacy shared-token transport is unavailable pending patient authorization."""
+    raise SystemExit('Legacy research transport unavailable. Use the T19 authorized research interface; model/upload activation is not qualified.')
 
 
 if __name__ == '__main__':

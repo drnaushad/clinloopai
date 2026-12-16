@@ -45,6 +45,8 @@ class LoopDetection:
     basis: List[str] = field(default_factory=list)   # plain-language reasons a clinician can check (basis.py)
     basis_ko: List[str] = field(default_factory=list)  # the same in Korean
 
+    source_namespace: Optional[str] = None
+
     def to_dict(self):
         return asdict(self)
 
@@ -219,6 +221,9 @@ class ClinLoopDetector:
             -d.risk_score,
             not d.should_abstain,
         ))
+
+        for det in detections:
+            det.source_namespace = events[0].get('source_namespace') if events else None
 
         # Build local previews only; this code has no EHR transport connection.
         for det in detections:

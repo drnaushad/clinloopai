@@ -10,7 +10,7 @@ class TestRequestErrorPrivacy(unittest.TestCase):
     def setUp(self):
         # Import after collection: older suites provision their synthetic account
         # environment when collected, before auth captures it at import time.
-        from src.clinloop_engine.api import app
+        from tests.legacy_api_fixture import app
         from src.clinloop_engine.auth import User
         self.app = app
         self.user = User("synthetic", "clinician")

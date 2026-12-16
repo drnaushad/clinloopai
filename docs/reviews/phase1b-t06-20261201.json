@@ -1,0 +1,80 @@
+{
+  "format_version": 2,
+  "base_commit": "72962de5f93ed99db57c7c8156a95e044a11d4a9",
+  "files": [
+    {
+      "file": "scripts/clinical_review_packet.py",
+      "sha256": "86ab247d88db7affa19d149390a71a5dcffe23248139784413ab5da9fbae8782",
+      "changed_hunks": [
+        "@@ -18 +18,2 @@ CLINICAL = {'clinical_ontology.py', 'radiology.py', 'fhir_ingest.py', 'motifs.py"
+      ],
+      "requires_clinician": false,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "scripts/evaluate_t06_synthetic_extraction.py",
+      "sha256": "e97254a062fbeae4de19544de191ecc5e5902640d4969da89f9b44d5dc1d6a38",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/breast_extraction.py",
+      "sha256": "882871961bf758ab10f60ed1660d6fc8d08e30c00c4b0d9b9d112ab33bc094f5",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/breast_fhir.py",
+      "sha256": "10eb6251000c3e29c7d2846690d4f980da888c2db4c7f36349bb8f6bc51fe6fd",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    }
+  ],
+  "software_tests_do_not_approve_clinical_use": true,
+  "runtime_rule_signoffs_created": false
+}

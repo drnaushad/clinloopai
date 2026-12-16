@@ -44,8 +44,8 @@
     if($('check-source'))$('check-source').disabled=locked;
     if($('load-file'))$('load-file').disabled=locked;
     ui.set($('review-readiness'), loading?'Loading source. Wait for the complete file.':busy?'Review in progress. Wait for source checks.':
-      blocked?'DICOM preview only. Non-text or incomplete content cannot enter text analysis.':
       bytes>6000?'Report exceeds 6000 UTF-8 bytes. Use a complete report within the limit; do not remove clinical context to fit.':
+      blocked?'Preview only. Conflicting, incomplete or unverified source evidence cannot enter text analysis.':
       !connected?'You can load and check a report now. Connect a model before selecting Review report.':
       !valid?'Add a complete synthetic report in step 2.':!$('complete-confirm').checked?
       'Check the complete report and confirm it above to enable Review report.':
@@ -109,10 +109,13 @@
       const q=document.createElement('blockquote');q.textContent=item.quote;
       const follow=document.createElement('p');if(item.follow_up_quote){const label=document.createElement('span');ui.set(label,'Quoted follow-up: ');follow.append(label,document.createTextNode(item.follow_up_quote));}else ui.set(follow,'No explicit follow-up quoted; this does not exclude a required follow-up.');
       const deadline=document.createElement('p');if(item.deadline_quote){const label=document.createElement('span');ui.set(label,'Quoted timing: ');deadline.append(label,document.createTextNode(item.deadline_quote));}else ui.set(deadline,'No source timing quoted. No deadline calculated.');
-      const context=document.createElement('p');context.className='source-context';
-      const prefix=document.createElement('span');ui.set(prefix,'Surrounding source (first match): ');context.append(prefix,document.createTextNode(item.source_context));
+      const context=document.createElement('div');context.className='source-context';
+      for(const source of item.source_matches||[{context:item.source_context}]){
+        const p=document.createElement('p'),prefix=document.createElement('span');
+        ui.set(prefix,'Surrounding source: ');p.append(prefix,document.createTextNode(source.context));context.append(p);
+      }
       const matches=document.createElement('p');ui.set(matches, item.source_occurrences>1?
-        'This quote occurs '+item.source_occurrences+' times. Review every occurrence in the original report; the first match is shown here.':
+        'This quote occurs '+item.source_occurrences+' times. All matching contexts are shown; verify each against the original report.':
         'One exact occurrence found. Verify surrounding negation, dates, units and laterality in the original.');
       section.append(h,q,context,matches,follow,deadline);box.append(section);}
     if (review.unlinked_source_sentences && review.unlinked_source_sentences.length) {
@@ -135,7 +138,7 @@
       let review;
       if($('mode').value==='local'){
         const raw=await local.run(model,text,{schema,system:api.SYSTEM+' Report category: '+type+'.'});
-        review=api.validate(JSON.parse(raw),text);
+        review=api.validate(api.parseReviewJSON(raw),text);
       }else review=await research.run(text,type,$('research-confirm').checked);
       if(current===epoch&&(version!==sourceVersion||text!==$('report').value||type!==$('report-type').value||model!==$('model').value)){status('Source or model changed. Review again.');return;}
       if(current===epoch){render(review);status('Source matching passed. Clinical interpretation still requires human review.');}
@@ -157,19 +160,42 @@
         if(!fileImporter)throw Error('Local file tools unavailable.');
         const data=await fileImporter.run(file,$('file-address').value,$('file-code').value,$('file-confirm').checked,$('ocr-language').value);
         if(current!==epoch||version!==sourceVersion)return;
-        importedDocument=data;text=data.text;
+        importedDocument=data.source_envelope?data:{...data,text_review_allowed:false};text=data.text;
         const box=$('file-preview');box.replaceChildren();
         const heading=document.createElement('p');ui.set(heading,'Imported locally. Check every page, number, unit and date against the original. No model was called.');box.append(heading);
         const meta=document.createElement('p');meta.textContent=data.kind+' · '+data.page_count+' · SHA-256 '+data.sha256;box.append(meta);
+        const completeness=document.createElement('p');ui.set(completeness,'Extraction is a derived view. Source document completeness is unknown unless a gap is detected. Check the original.');box.append(completeness);
+        if(data.source_envelope){
+          const original=document.createElement('button');original.type='button';ui.set(original,'Download verified original (synthetic only)');box.append(original);
+          original.addEventListener('click',async()=>{
+            const envelope=data.source_envelope;const version=sourceVersion;original.disabled=true;
+            try{
+              const bytes=await fileImporter.readEvidence(envelope,data.sha256,$('file-address').value,$('file-code').value,$('file-confirm').checked);
+              if(current!==epoch||version!==sourceVersion||importedDocument!==data)return;
+              const url=URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
+              const link=document.createElement('a');link.href=url;link.download='synthetic-source.'+ext;link.click();URL.revokeObjectURL(url);
+              status('Original bytes verified. This does not establish clinical validity.');
+            }catch(_){if(current===epoch&&version===sourceVersion)status('Evidence unavailable or changed. Reimport the original source.');}
+            finally{original.disabled=false;}
+          });
+        }
         if(data.kind.startsWith('dicom-')){
           const notice=document.createElement('p');ui.set(notice,data.kind==='dicom-image'?
             'DICOM image imported for inspection only. Pixel interpretation is not supported by text models.':
             !data.text_review_allowed?'DICOM report is incomplete or contains non-text content. Preview only; text analysis is blocked.':
             'DICOM report text extracted. Check all values, units and context against the original. No pixels were analyzed.');box.append(notice);
         }
-        for(const page of data.pages){const detail=document.createElement('details'),summary=document.createElement('summary'),pre=document.createElement('pre');if(data.kind==='docx')ui.set(summary,'Word text in document order (pagination unavailable)');else ui.set(summary,'Source page '+page.number+' · '+page.method);pre.textContent=page.text;detail.append(summary,pre);box.append(detail);}
+        for(const page of data.pages){
+          const detail=document.createElement('details'),summary=document.createElement('summary');
+          if(data.kind==='docx')ui.set(summary,'Word text in document order (pagination unavailable)');else ui.set(summary,'Source page '+page.number+' · '+page.method);
+          detail.append(summary);
+          if(page.reconciliation==='discrepant'){const warning=document.createElement('p');ui.set(warning,'Native text and OCR differ. Human reconciliation required; analysis is blocked.');detail.append(warning);}
+          const views=Array.isArray(page.representations)?page.representations:[{method:page.method,text:page.text}];
+          for(const view of views){const label=document.createElement('p'),pre=document.createElement('pre');ui.set(label,view.method==='ocr'?'OCR-derived text (not original bytes)':'Native extracted text (not original bytes)');ui.source(pre,view.text);detail.append(label,pre);}
+          box.append(detail);
+        }
       }
-      if(current===epoch&&version===sourceVersion){$('report').value=text;ui.set($('result'), 'New source loaded. No review yet.');status(importedDocument&&!importedDocument.text_review_allowed?'DICOM preview only. Non-text or incomplete content cannot enter text analysis.':'New source loaded. Check completeness before reviewing.');}
+      if(current===epoch&&version===sourceVersion){$('report').value=text;ui.set($('result'), 'New source loaded. No review yet.');status(importedDocument&&!importedDocument.text_review_allowed?'Preview only. Conflicting, incomplete or unverified source evidence cannot enter text analysis.':'New source loaded. Check completeness before reviewing.');}
     }
     catch(_){if(current===epoch&&version===sourceVersion){$('report').value='';importedDocument=null;ui.set($('result'), 'No review yet.');status('File import failed. Use complete UTF-8 text or your updated personal gateway for PDF, DOCX, photos and DICOM. Check file limits, gateway access and local-processing consent. Complex Word documents need a complete PDF export. No partial source was loaded.');}}
     finally{if(current===epoch&&version===sourceVersion){loading=false;sync();}}
@@ -178,7 +204,7 @@
   if($('load-file'))$('load-file').addEventListener('click',loadSelectedFile);
   function sourceChanged(){sourceVersion++;$('complete-confirm').checked=false;ui.set($('result'), 'Source changed. Review again.');status('Source or model changed. Review again.');sync();}
   $('complete-confirm').addEventListener('change',sync);
-  $('report').addEventListener('input',sourceChanged);$('report-type').addEventListener('change',sourceChanged);$('model').addEventListener('change',sourceChanged);
+  $('report').addEventListener('input',()=>{if(importedDocument){importedDocument={...importedDocument,text_review_allowed:false};if(fileImporter)fileImporter.clear();}sourceChanged();});$('report-type').addEventListener('change',sourceChanged);$('model').addEventListener('change',sourceChanged);
   $('sample').addEventListener('click',()=>{
     sourceVersion++;importedDocument=null;if($('file-preview'))$('file-preview').replaceChildren();$('report-type').value='radiology-text';$('complete-confirm').checked=false;ui.set($('result'), 'No review yet.');
     $('report').value='SYNTHETIC REPORT — fictional adult. CT chest: A 6 mm pulmonary nodule is present. No pleural effusion. Recommend comparison with prior imaging. No comparison study is supplied. No follow-up interval is specified.';

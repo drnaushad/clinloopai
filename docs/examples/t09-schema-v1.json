@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "activation": "none; copied synthetic research database only",
+  "statements": [
+    "CREATE TABLE t09_meta(singleton INTEGER PRIMARY KEY CHECK(singleton=1),version INTEGER NOT NULL,namespace TEXT NOT NULL,institution TEXT NOT NULL,source TEXT NOT NULL,preimage TEXT NOT NULL,preimage_hash TEXT NOT NULL)",
+    "CREATE TABLE t09_objects(partition TEXT NOT NULL,digest TEXT NOT NULL,payload TEXT NOT NULL,PRIMARY KEY(partition,digest))",
+    "CREATE TABLE t09_snapshots(seq INTEGER PRIMARY KEY AUTOINCREMENT,partition TEXT NOT NULL,snapshot_id TEXT NOT NULL,as_of TEXT NOT NULL,parent_id TEXT,root TEXT NOT NULL,UNIQUE(partition,snapshot_id),FOREIGN KEY(partition,root) REFERENCES t09_objects(partition,digest))",
+    "CREATE TABLE t09_heads(partition TEXT PRIMARY KEY,patient_id TEXT NOT NULL,snapshot_id TEXT NOT NULL,FOREIGN KEY(partition,snapshot_id) REFERENCES t09_snapshots(partition,snapshot_id))",
+    "CREATE TABLE t09_instances(partition TEXT NOT NULL,obligation_id TEXT NOT NULL,rule_id TEXT NOT NULL,milestone TEXT NOT NULL,definition TEXT NOT NULL,PRIMARY KEY(partition,obligation_id),FOREIGN KEY(partition,definition) REFERENCES t09_objects(partition,digest))",
+    "CREATE INDEX t09_instance_rule ON t09_instances(partition,rule_id,obligation_id)",
+    "CREATE TABLE t09_assessments(partition TEXT NOT NULL,snapshot_id TEXT NOT NULL,obligation_id TEXT NOT NULL,status TEXT NOT NULL,payload TEXT NOT NULL,PRIMARY KEY(partition,snapshot_id,obligation_id),FOREIGN KEY(partition,snapshot_id) REFERENCES t09_snapshots(partition,snapshot_id),FOREIGN KEY(partition,obligation_id) REFERENCES t09_instances(partition,obligation_id),FOREIGN KEY(partition,payload) REFERENCES t09_objects(partition,digest))",
+    "CREATE TABLE t09_workflow(partition TEXT NOT NULL,obligation_id TEXT NOT NULL,state TEXT NOT NULL,version INTEGER NOT NULL,actor TEXT NOT NULL,reason TEXT NOT NULL,PRIMARY KEY(partition,obligation_id),FOREIGN KEY(partition,obligation_id) REFERENCES t09_instances(partition,obligation_id))",
+    "CREATE TABLE t09_revisions(partition TEXT NOT NULL,snapshot_id TEXT NOT NULL,document TEXT NOT NULL,revision_id TEXT NOT NULL,PRIMARY KEY(partition,snapshot_id,document,revision_id),FOREIGN KEY(partition,snapshot_id) REFERENCES t09_snapshots(partition,snapshot_id))",
+    "CREATE INDEX t09_revision_lookup ON t09_revisions(partition,document,revision_id)",
+    "CREATE TABLE t09_records(partition TEXT NOT NULL,record_id TEXT NOT NULL,payload TEXT NOT NULL,PRIMARY KEY(partition,record_id),FOREIGN KEY(partition,payload) REFERENCES t09_objects(partition,digest))",
+    "CREATE TABLE t09_resources(reference TEXT NOT NULL,version TEXT NOT NULL,digest TEXT NOT NULL,PRIMARY KEY(reference,version))",
+    "CREATE TABLE t09_owners(reference TEXT PRIMARY KEY,patient_id TEXT NOT NULL)",
+    "CREATE TABLE t09_relations(partition TEXT NOT NULL,relation_id TEXT NOT NULL,old_id TEXT NOT NULL,new_id TEXT NOT NULL,kind TEXT NOT NULL,evidence_ref TEXT NOT NULL,actor TEXT NOT NULL,status TEXT NOT NULL,PRIMARY KEY(partition,relation_id),FOREIGN KEY(partition,old_id) REFERENCES t09_instances(partition,obligation_id),FOREIGN KEY(partition,new_id) REFERENCES t09_instances(partition,obligation_id))",
+    "CREATE TABLE t09_legacy_links(legacy_key TEXT PRIMARY KEY,patient_id TEXT,obligation_id TEXT,status TEXT NOT NULL)"
+  ],
+  "sha256": "16a032116dc7176961af5e8dee67f6a0bee626a186ea70ee3d9c90c24cb56a0d"
+}

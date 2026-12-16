@@ -1,0 +1,20 @@
+{
+  "T13": "bounded synthetic engineering complete",
+  "implementation": "8bc27fa3596d462b184859733bdc26a59532aa36",
+  "roadmap": {
+    "plan.md": {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/plan.md",
+      "before_sha256": "e5d1421ae4a6c3368d5e03f55e985211a463b75160db6ab4467fe4ad37501d47",
+      "sha256": "fc8ba50da9749f295f7e40548315fdc62403a94ccb54beee77531236572905ba",
+      "change": "Prepended T13 checkpoint; T13 three acceptance checkboxes plus status note only in todo; prior content preserved elsewhere."
+    },
+    "todo.md": {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/todo.md",
+      "before_sha256": "9829969060f9e51d9f8b48b073c43b5c7d4d331f3968d7947e27ad8f3ef5f37f",
+      "sha256": "b7bb0d62a0c4d38dc7ff3a7d195f5fdff8f375e4373b69045682d1bd9a435a0f",
+      "change": "Prepended T13 checkpoint; T13 three acceptance checkboxes plus status note only in todo; prior content preserved elsewhere."
+    }
+  },
+  "next_task": "T14 requires separate approval",
+  "clinical_use_authorized": false
+}

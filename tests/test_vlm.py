@@ -45,9 +45,9 @@ class StandInModel(BaseHTTPRequestHandler):
         body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
         StandInModel.requests.append((self.path, body))
         if self.path == "/api/chat":
-            out = {"message": {"role": "assistant", "content": StandInModel.answer}}
+            out = {"model": body["model"], "done": True, "done_reason": "stop", "message": {"role": "assistant", "content": StandInModel.answer}}
         elif self.path == "/v1/chat/completions":
-            out = {"choices": [{"message": {"role": "assistant", "content": StandInModel.answer}}]}
+            out = {"model": body["model"], "choices": [{"finish_reason": "stop", "message": {"role": "assistant", "content": StandInModel.answer}}]}
         else:
             self.send_response(404)
             self.end_headers()

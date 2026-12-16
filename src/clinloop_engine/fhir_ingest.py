@@ -193,8 +193,11 @@ def _ref_id(reference: Optional[Dict], resource_type: str = "Patient") -> Option
     prefix = f"{resource_type}/"
     if ref.startswith(prefix):
         return ref[len(prefix):].split("/_history/")[0]
-    m = re.search(rf"/{resource_type}/([A-Za-z0-9\-.]{{1,64}})(?:/_history/[^/]+)?$", ref)   # absolute URL
-    return m.group(1) if m else None
+    from .source_identity import absolute_identity
+    absolute = absolute_identity(ref)
+    if absolute and absolute[1].startswith(prefix):
+        return absolute[1][len(prefix):].split('/_history/')[0]
+    return None
 
 
 def _patient_id(resource: Dict) -> Optional[str]:
@@ -971,6 +974,20 @@ _DIALYSIS = re.compile(r"dialysis|haemodialysis|hemodialysis|haemofiltration|hem
 def _map_procedure(r: Dict) -> List[Tuple[str, str, Dict]]:
     ts = _first(r.get("performedDateTime"), (r.get("performedPeriod") or {}).get("end"))
     text = _concept_text(r.get("code")).lower()
+    # T14 lexical recognition only. Subtypes are retained, never equated for
+    # target coverage; the active R018 closure barrier remains authoritative.
+    from .breast_semantics import concept_action, completion_veto, breast_procedure_scope, procedure_notes_veto
+    from .report_text import NormalizedView
+    anatomy = NormalizedView(text + " " + " ".join(_concept_text(b) for b in r.get("bodySite", []))).text
+    if breast_procedure_scope(r):
+        action, state = concept_action(r.get("code"))
+        if state != 'known' or action == 'specialist_review' or completion_veto(text) or procedure_notes_veto(r):
+            return []
+        return [(EventType.BREAST_BIOPSY.value, ts, {
+            "procedure": _concept_text(r.get("code")), "sampling_action": action,
+            "body_regions": biopsy_regions(anatomy),
+            "mapping": ["Procedure(bounded EN/KO breast sampling; method retained)→breast_biopsy"],
+            "semantic_profile": "breast-semantics-draft.v1"})]
     if "colonoscopy" in text or "대장내시경" in text:
         etype = EventType.COLONOSCOPY.value
     elif _EUS.search(text):
@@ -1160,13 +1177,15 @@ def _full_url_map(bundle_or_resources: Any) -> Dict[str, str]:
     return full_urls
 
 
-def resolved_resources(bundle_or_resources: Any) -> List[Dict]:
+def resolved_resources(bundle_or_resources: Any, source_identity=None) -> List[Dict]:
     """Independent resources with Bundle fullUrl references canonicalised.
 
     Validate before snapshots or loop-store mutation. Errors contain no input values.
     This does not infer identities for unresolved urns or identifier-only references.
     """
     import copy
+    from .source_identity import validate_source_scope, canonical_reference
+    validate_source_scope(bundle_or_resources, source_identity)
     full_urls = _full_url_map(bundle_or_resources)
     if isinstance(bundle_or_resources, dict):
         resources = list(_resources(bundle_or_resources))
@@ -1184,8 +1203,8 @@ def resolved_resources(bundle_or_resources: Any) -> List[Dict]:
     def resolve(node):
         if isinstance(node, dict):
             ref = node.get("reference")
-            if isinstance(ref, str) and ref in full_urls:
-                node["reference"] = full_urls[ref]
+            if isinstance(ref, str):
+                node["reference"] = canonical_reference(ref, full_urls)
             for value in node.values():
                 resolve(value)
         elif isinstance(node, list):
@@ -1204,11 +1223,24 @@ def _with_full_urls(bundle_or_resources: Any, fn):
         _FULL_URLS.reset(token)
 
 
-def bundle_to_events(bundle_or_resources: Any, evaluation_time: Any = None) -> Tuple[Dict[str, List[Dict]], List[str]]:
+def bundle_to_events(bundle_or_resources: Any, evaluation_time: Any = None, source_identity=None) -> Tuple[Dict[str, List[Dict]], List[str]]:
     # Mappers, context, and version handling make multiple passes over resources.
     if not isinstance(bundle_or_resources, (dict, list, tuple)):
         bundle_or_resources = list(bundle_or_resources)
-    return _with_full_urls(bundle_or_resources, lambda: _bundle_to_events(bundle_or_resources, evaluation_time))
+    from .source_identity import validate_source_scope
+    validate_source_scope(bundle_or_resources, source_identity)
+    events, warnings = _with_full_urls(bundle_or_resources, lambda: _bundle_to_events(bundle_or_resources, evaluation_time))
+    if source_identity is not None:
+        provenance = {str(r.get('resourceType')) + '/' + str(r.get('id')):
+                      {'resource_type': r.get('resourceType'), 'logical_id': r.get('id'),
+                       'version_id': (r.get('meta') or {}).get('versionId')}
+                      for r in _resources(bundle_or_resources)}
+        for trajectory in events.values():
+            for event in trajectory:
+                event['source_namespace'] = source_identity.key
+                event['details']['source_identity'] = source_identity.descriptor()
+                event['details']['source_resource'] = provenance.get(event.get('source'))
+    return events, warnings
 
 
 # ── report versions ──────────────────────────────────────────────────────────
@@ -1328,6 +1360,7 @@ def _bundle_to_events(bundle_or_resources: Any, evaluation_time: Any = None) -> 
     by_patient: Dict[str, List[Dict]] = defaultdict(list)
     warnings: List[str] = []
     uncertain_status_count = 0
+    incomplete_patients = set()
     patients = _patient_context(bundle_or_resources, warnings)
     resources = list(_resources(bundle_or_resources))
     token = _CURRENT_RESOURCES.set(resources)
@@ -1356,7 +1389,16 @@ def _bundle_to_events(bundle_or_resources: Any, evaluation_time: Any = None) -> 
             mapped = mapper(r) if mapper else []
         except Exception as e:      # one malformed resource must not stop every other patient's monitoring
             warnings.append(f"FHIR resource: could not be read ({type(e).__name__}); skipped")
+            incomplete_patients.add(pid)
             continue
+        if rtype == 'Procedure' and not mapped:
+            from .breast_semantics import breast_procedure_scope
+            if breast_procedure_scope(r):
+                incomplete_patients.add(pid)
+                message = "Breast sampling semantics require human review; no completion mapped"
+                if message not in warnings: warnings.append(message)
+                # An explicit coarse event category cannot override a semantic veto.
+                continue
         if explicit:
             ts = mapped[0][1] if mapped else _first(
                 r.get("effectiveDateTime"), r.get("issued"), r.get("authoredOn"), r.get("sent"),
@@ -1368,18 +1410,24 @@ def _bundle_to_events(bundle_or_resources: Any, evaluation_time: Any = None) -> 
             uncertain_status_count += 1
         for etype, ts, details in mapped:
             if not ts:
+                incomplete_patients.add(pid)
                 if "FHIR resource: no timestamp; skipped" not in warnings:
                     warnings.append("FHIR resource: no timestamp; skipped")
                 continue
             try:
                 normalize_timestamp(ts)
             except (ValueError, TypeError):   # "10/01/2026": skipped with a warning, the rest of the feed goes on
+                incomplete_patients.add(pid)
                 if "FHIR resource: unreadable date; skipped" not in warnings:
                     warnings.append("FHIR resource: unreadable date; skipped")
                 continue
             # Deterministic id: the same resource yields the same loop key on
             # every ingest, whatever order the bundle lists resources in.
             suffix = details.pop("event_suffix", None)   # several plans from one note
+            from .closure_scope import resource_scope
+            scope = resource_scope(r, norm_ref)
+            if scope:
+                details["closure_scope"] = scope
             by_patient[pid].append({
                 "event_id": f"{rtype}/{rid}:{etype}" + (f":{suffix}" if suffix else ""),
                 "patient_id": pid,
@@ -1434,6 +1482,14 @@ def _bundle_to_events(bundle_or_resources: Any, evaluation_time: Any = None) -> 
         # Patterns that depend on "now" (age reached by today) use the evaluation time, not the wall clock
         apply_patterns(events, {**patients.get(pid, {}), "evaluation_time": evaluation_time})
         apply_ai_review(events)
+        if pid in incomplete_patients:
+            # Feed incompleteness is a real review reason, independent of how
+            # many unrelated events happen to exist. Do not invent skipped facts.
+            for event in events:
+                details = event["details"]
+                note = "Some source resources could not be mapped; reconcile the complete record with a human reviewer"
+                previous = details.get("review_note_all")
+                details["review_note_all"] = (str(previous) + "; " + note) if previous else note
     return dict(by_patient), warnings
 
 

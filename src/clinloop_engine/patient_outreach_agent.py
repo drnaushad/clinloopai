@@ -77,7 +77,7 @@ def generate_dynamic_outreach(request: OutreachRequest) -> OutreachDraft:
         try:
             validate_agent_output("OutreachAgent", message_text)
         except CapabilityViolationError as exc:
-            logger.warning(str(exc))
+            logger.warning("Outreach draft rejected by output guard")
             unsupported.append(message_text)
             safety_flags.append("unsupported_claim_blocked_fallback_used")
             message_text = fallback

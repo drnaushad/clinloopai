@@ -112,3 +112,33 @@ def previous_sentence(text: str, start: int) -> str:
     if left <= 0:
         return ""
     return sentence(text, max(0, left - 1), max(0, left - 1))
+
+
+class NormalizedView:
+    """Search-only NFKC view with reversible original codepoint intervals.
+
+    Evidence and identifiers must use original text, never normalized spelling.
+    Combining marks and Hangul V/T jamo stay attached to their source cluster.
+    """
+    def __init__(self, original: str):
+        import unicodedata
+        self.original = original
+        clusters = []
+        for i, char in enumerate(original):
+            attached = unicodedata.category(char).startswith('M') or '\u1160' <= char <= '\u11ff'
+            if attached and clusters:
+                clusters[-1][1] = i + 1
+            else:
+                clusters.append([i, i + 1])
+        chars, starts, ends = [], [], []
+        for a, b in clusters:
+            value = unicodedata.normalize('NFKC', original[a:b])
+            value = value.translate(str.maketrans({'‐':'-', '‑':'-', '–':'-', '—':'-'}))
+            chars.append(value); starts.extend([a] * len(value)); ends.extend([b] * len(value))
+        self.text = ''.join(chars)
+        self.starts, self.ends = starts, ends
+
+    def interval(self, start: int, end: int):
+        if not 0 <= start < end <= len(self.text):
+            raise ValueError('Clinical text interval requires review')
+        return self.starts[start], self.ends[end - 1]

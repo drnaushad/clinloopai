@@ -12,7 +12,7 @@ import pytest
 from tests.test_clinical_api import _h
 from tests.test_cds_hooks import _key_pair, EHR, URL
 from src.clinloop_engine import clinical_api, cds_hooks
-from src.clinloop_engine.api import app
+from tests.legacy_api_fixture import app
 from src.clinloop_engine.loop_store import LoopStore
 from fastapi.testclient import TestClient
 

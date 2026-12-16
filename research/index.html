@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research worklist · ClinLoop AI</title>
+<link rel="stylesheet" href="/research/worklist.css">
+<script defer src="/research/worklist.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-copy="skip">Skip to worklist</a>
+<header>
+<strong>ClinLoop AI <span data-copy="research">Research</span>
+</strong>
+<nav aria-label="Language">
+<button id="en" lang="en" aria-pressed="true">English</button>
+<button id="ko" lang="ko" aria-pressed="false">한국어</button>
+</nav>
+</header>
+<main id="main">
+<h1 data-copy="title">Instance research worklist</h1>
+<aside>
+<strong data-copy="warning">SYNTHETIC DATA · RESEARCH ONLY</strong>
+<p data-copy="disclaimer">Not authorized for clinical use. Backend coverage is evidence, not clinical completion. Administrative changes never close an obligation.</p>
+</aside>
+<section class="toolbar">
+<label for="patient" data-copy="patient">Source-bound synthetic patient</label>
+<select id="patient">
+<option value="">—</option>
+</select>
+<button id="refresh" data-copy="refresh">Refresh view</button>
+</section>
+<p id="status" role="status" aria-live="polite">
+</p>
+<section aria-labelledby="list-title">
+<h2 id="list-title" data-copy="instances">Obligation instances</h2>
+<p data-copy="uncertainty">Historical IDs remain visible. Source assertions do not establish biological identity or transfer administrative state.</p>
+<p id="count">
+</p>
+<div id="items">
+</div>
+<button id="next" hidden data-copy="next">Next page</button>
+</section>
+<section id="details" hidden aria-labelledby="detail-title">
+<h2 id="detail-title" data-copy="versions">Accepted evidence versions</h2>
+<div id="history">
+</div>
+<button id="history-next" hidden data-copy="next">Next page</button>
+<h3 data-copy="original">Original source evidence · unchanged</h3>
+<p data-copy="originalHint">Verified complete versioned snapshot. Original source language and machine codes are preserved here.</p>
+<pre id="evidence" tabindex="0">
+</pre>
+</section>
+</main>
+<footer data-copy="footer">Isolated synthetic engineering preview · no clinical approval</footer>
+</body>
+</html>

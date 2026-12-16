@@ -86,8 +86,8 @@ class BulkFHIRClient(FHIRClient):
                  resource_types: Optional[List[str]] = None, output_format: Optional[str] = "application/fhir+ndjson",
                  download_origins: Optional[List[str]] = None, max_files: int = 1000,
                  max_resources: int = 1_000_000, max_bytes: int = 512 * 1024 * 1024,
-                 max_line_bytes: int = 8 * 1024 * 1024):
-        super().__init__(base_url, token=token, timeout=timeout, session=session, auth=auth)
+                 max_line_bytes: int = 8 * 1024 * 1024, source_identity=None):
+        super().__init__(base_url, token=token, timeout=timeout, session=session, auth=auth, source_identity=source_identity)
         self.group_id = group_id
         if group_id is not None and (not isinstance(group_id, str) or not re.fullmatch(r"[A-Za-z0-9.-]{1,64}", group_id)):
             raise FHIRSyncError("Invalid bulk Group identifier")
@@ -121,6 +121,7 @@ class BulkFHIRClient(FHIRClient):
 
     def bind(self, store) -> "BulkFHIRClient":
         """The loop store whose local copy of the records this client fills and reads."""
+        store.assert_source(self.source_identity)
         self.store = store
         return self
 
@@ -133,6 +134,8 @@ class BulkFHIRClient(FHIRClient):
         """A request with the session's login, logging in again once on a 401 (as FHIRClient._get)."""
         from .smart_auth import SMARTAuthError
         try:
+            if self.source_identity is not None:
+                self.source_identity.require_request_url(url)
             target, origin = urlsplit(url), urlsplit(self.base)
             same = (target.scheme, target.hostname, target.port or (443 if target.scheme == "https" else 80)) == (
                 origin.scheme, origin.hostname, origin.port or (443 if origin.scheme == "https" else 80))
@@ -339,6 +342,7 @@ class BulkFHIRClient(FHIRClient):
             try:
                 with tempfile.SpooledTemporaryFile(max_size=8 * 1024 * 1024, mode="w+b") as staged:
                     for resource in self.download(manifest):
+                        self.store.validate_resources([resource])
                         rtype = resource["resourceType"]
                         try:
                             pid = resource["id"] if rtype == "Patient" else _patient_id(resource)
@@ -372,9 +376,9 @@ class BulkFHIRClient(FHIRClient):
         return self.store.mirror_history(patient_id)
 
 
-def bulk_client_from_env(base: str, token: Optional[str], auth) -> BulkFHIRClient:
+def bulk_client_from_env(base: str, token: Optional[str], auth, source_identity=None) -> BulkFHIRClient:
     minutes = float(os.environ.get("CLINLOOP_FHIR_BULK_TIMEOUT_MINUTES", "60"))
-    return BulkFHIRClient(base, token=token, auth=auth, group_id=os.environ.get("CLINLOOP_FHIR_GROUP_ID") or None,
+    return BulkFHIRClient(base, token=token, auth=auth, source_identity=source_identity, group_id=os.environ.get("CLINLOOP_FHIR_GROUP_ID") or None,
                           max_wait_seconds=minutes * 60,
                           download_origins=[url.strip() for url in os.environ.get(
                               "CLINLOOP_FHIR_BULK_DOWNLOAD_ORIGINS", "").split(",") if url.strip()],

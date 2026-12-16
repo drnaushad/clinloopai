@@ -119,9 +119,12 @@ class FHIRClient:
     """Minimal read-only FHIR R4 REST client with Bundle paging."""
 
     def __init__(self, base_url: str, token: Optional[str] = None, timeout: float = 30.0,
-                 session: Optional[requests.Session] = None, auth=None, max_resources: int = 100000):
+                 session: Optional[requests.Session] = None, auth=None, max_resources: int = 100000, source_identity=None):
         """``auth``: a SMARTBackendAuth (or any requests auth) that supplies and renews the token."""
         self.base = base_url.rstrip("/")
+        self.source_identity = source_identity
+        if source_identity is not None:
+            source_identity.require_endpoint(self.base)
         try:
             origin(self.base)
         except ValueError:
@@ -142,6 +145,8 @@ class FHIRClient:
 
     def _get(self, url: str) -> requests.Response:
         try:
+            if self.source_identity is not None:
+                self.source_identity.require_request_url(url)
             if origin(url) != origin(self.base):
                 raise ValueError()
         except ValueError:
@@ -182,6 +187,8 @@ class FHIRClient:
                     count += 1
                     if count > self.max_resources:
                         raise FHIRSyncError("FHIR search exceeded the resource-count budget")
+                    from .source_identity import validate_source_scope
+                    validate_source_scope({'resourceType': 'Bundle', 'entry': [entry]}, self.source_identity)
                     yield entry["resource"]
             url = next((l["url"] for l in bundle.get("link", []) if l.get("relation") == "next"), None)
             if not url:
@@ -262,12 +269,20 @@ def patient_record(patient_id: str, store: LoopStore, client: Optional["FHIRClie
     the imaging studies in the PACS.
     """
     from .pacs_client import PACSError, imaging_studies_for
+    if client is not None:
+        store.assert_source(getattr(client, 'source_identity', None))
     warnings: List[str] = []
     if client is not None and hasattr(client, "bind"):      # Bulk FHIR: history from the local copy
         client.bind(store)
     if resources is None:
         resources = client.patient_history(patient_id) if client else store.snapshot(patient_id)
     resources = resources + store.external_resources(patient_id)
+    store.validate_resources(resources, patient_id)
+    if pacs is not None and store.source_identity is not None:
+        # PACS identifier issuer/crosswalk qualification is a separate integration
+        # task; a matching bare DICOM PatientID is insufficient source linkage.
+        warnings.append('PACS source linkage is unverified; human reconciliation required')
+        pacs = None
     if pacs is not None:
         patient = next((r for r in resources if r.get("resourceType") == "Patient" and r.get("id") == patient_id), None)
         try:
@@ -282,12 +297,14 @@ def sync_once(store: LoopStore, client: FHIRClient, source: str = "fhir-sync",
               now: Optional[datetime] = None, initial_days: int = 365, pacs=None) -> Dict:
     """One sync run. Never raises: failures are recorded for the feed monitor."""
     now = normalize_timestamp(now) if now is not None else utc_now()
-    original_cursor = store.get_cursor(source)
+    cursor_key = store.source_identity.key + ':' + source if store.source_identity else source
+    original_cursor = store.get_cursor(cursor_key)
     original_state = store.staging_token()
     since = original_cursor or (now - timedelta(days=initial_days)).isoformat() + "Z"
-    if hasattr(client, "bind"):
-        client.bind(store)
     try:
+        store.assert_source(getattr(client, 'source_identity', None))
+        if hasattr(client, "bind"):
+            client.bind(store)
         with ExitStack() as staging:
             staged_export = None
             guarded_staging = True
@@ -307,7 +324,7 @@ def sync_once(store: LoopStore, client: FHIRClient, source: str = "fhir-sync",
             for pid in sorted(patients):
                 overlay = staged_export.patient_history(pid) if staged_export is not None else None
                 history, record_warnings = patient_record(pid, store, client, pacs, resources=overlay)
-                events_by_patient, warnings = bundle_to_events(history, evaluation_time=now)
+                events_by_patient, warnings = bundle_to_events(history, evaluation_time=now, source_identity=store.source_identity)
                 if set(events_by_patient) - {pid}:
                     raise ValueError("FHIR patient history contains another patient identity")
                 detections = [d for p, events in events_by_patient.items()
@@ -316,7 +333,7 @@ def sync_once(store: LoopStore, client: FHIRClient, source: str = "fhir-sync",
             # Downloads, scoped FHIR/PACS reads, deterministic mapping and initial
             # detection are complete before taking the built-in clients' write lock.
             with store.atomic():
-                if store.get_cursor(source) != original_cursor:
+                if store.get_cursor(cursor_key) != original_cursor:
                     raise FHIRSyncError("FHIR sync cursor changed during staging; retry required")
                 if guarded_staging and store.staging_token() != original_state:
                     raise FHIRSyncError("FHIR local state changed during staging; retry required")
@@ -328,6 +345,8 @@ def sync_once(store: LoopStore, client: FHIRClient, source: str = "fhir-sync",
                 from . import second_reader
                 budget = {"left": int(os.environ.get("CLINLOOP_SECOND_READER_MAX", "20"))}
                 for pid, history, record_warnings, events_by_patient, warnings, detections in prepared:
+                    if store.source_identity is not None:
+                        store.record_source_resources(history)
                     if second_reader.running():
                         try:
                             # Model requests are read-only externally. Its local
@@ -337,7 +356,7 @@ def sync_once(store: LoopStore, client: FHIRClient, source: str = "fhir-sync",
                                 additions = second_reader.second_read_patient(store, pid, history, budget=budget, now=now)
                                 if additions:
                                     enriched_history = history + additions
-                                    enriched_events, enriched_warnings = bundle_to_events(enriched_history, evaluation_time=now)
+                                    enriched_events, enriched_warnings = bundle_to_events(enriched_history, evaluation_time=now, source_identity=store.source_identity)
                                     if set(enriched_events) - {pid}:
                                         raise ValueError("Second reader patient identity mismatch")
                                     enriched_detections = [d for p, events in enriched_events.items()
@@ -358,7 +377,7 @@ def sync_once(store: LoopStore, client: FHIRClient, source: str = "fhir-sync",
                 store.record_ingest(source, source, ok=True, patients=len(patients), events=n_events,
                                     warnings=n_warnings, now=now, coverage=coverage)
                 if newest:
-                    store.set_cursor(source, newest)
+                    store.set_cursor(cursor_key, newest)
                 return {"ok": True, "since": since, "patients": len(patients), "events": n_events,
                         "warnings": n_warnings, "coverage": coverage, "loops": counts, "cursor": newest or since}
     except Exception as e:
@@ -458,6 +477,12 @@ def client_from_env() -> Optional[FHIRClient]:
     base = os.environ.get("CLINLOOP_FHIR_BASE")
     if not base:
         return None
+    from .source_identity import source_from_env
+    try:
+        identity = source_from_env(required=True)
+        identity.require_endpoint(base)
+    except ValueError:
+        raise FHIRSyncError('Configured FHIR source identity is unresolved or mismatched') from None
     try:
         auth = auth_from_env(base, CLINICAL_TYPES + OPTIONAL_TYPES)
     except SMARTAuthError as e:          # a bad key must stop the sync loudly, not fall back to no login
@@ -466,10 +491,10 @@ def client_from_env() -> Optional[FHIRClient]:
     mode = (os.environ.get("CLINLOOP_FHIR_MODE") or "search").strip().lower()
     if mode == "bulk":
         from .bulk_fhir import bulk_client_from_env
-        return bulk_client_from_env(base, token, auth)
+        return bulk_client_from_env(base, token, auth, source_identity=identity)
     if mode != "search":
         raise FHIRSyncError("CLINLOOP_FHIR_MODE must be 'search' or 'bulk'")
-    return FHIRClient(base, token=token, auth=auth)
+    return FHIRClient(base, token=token, auth=auth, source_identity=identity)
 
 
 async def sync_loop(get_store, interval_minutes: Optional[float] = None):

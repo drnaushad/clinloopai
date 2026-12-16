@@ -1,0 +1,224 @@
+{
+  "scope": "S03 inactive bounded synthetic target intelligence; no diagnostic or clinical validation claim",
+  "authorship": "independently authored before target_intelligence implementation; source labels and episodes manually specified, no legacy output used",
+  "cases": [
+    {
+      "id": "dev_en_competing",
+      "split": "development",
+      "text": "Left breast mass A measures 12 mm. Right breast mass B measures 8 mm. Core needle biopsy of mass A is recommended, Encounter/alpha.",
+      "findings": {
+        "A": "Left breast mass A measures 12 mm",
+        "B": "Right breast mass B measures 8 mm"
+      },
+      "actions": [
+        {
+          "quote": "Core needle biopsy of mass A is recommended",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": [
+            "A"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "target": "A",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/alpha"
+        }
+      ],
+      "unresolved_obligations": 0
+    },
+    {
+      "id": "dev_ko_two",
+      "split": "development",
+      "text": "좌측 유방 병변 가 12 mm. 우측 유방 병변 나 9 mm. 병변 가 총생검 권고, Encounter/ga. 병변 나 총생검 권고, EpisodeOfCare/na.",
+      "findings": {
+        "가": "좌측 유방 병변 가 12 mm",
+        "나": "우측 유방 병변 나 9 mm"
+      },
+      "actions": [
+        {
+          "quote": "병변 가 총생검 권고",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": [
+            "가"
+          ]
+        },
+        {
+          "quote": "병변 나 총생검 권고",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": [
+            "나"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "target": "가",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/ga"
+        },
+        {
+          "target": "나",
+          "action": "core_needle_biopsy",
+          "episode": "EpisodeOfCare/na"
+        }
+      ],
+      "unresolved_obligations": 0
+    },
+    {
+      "id": "dev_en_adjacency",
+      "split": "development",
+      "text": "Left breast mass measures 10 mm. Core needle biopsy is recommended.",
+      "findings": {
+        "unlabelled": "Left breast mass measures 10 mm"
+      },
+      "actions": [
+        {
+          "quote": "Core needle biopsy is recommended",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": []
+        }
+      ],
+      "obligations": [],
+      "unresolved_obligations": 1
+    },
+    {
+      "id": "dev_ko_negation",
+      "split": "development",
+      "text": "좌측 유방 병변 가 11 mm. 우측 유방 병변 나 7 mm. 병변 가 총생검 권고하지 않음. 병변 나 총생검 권고.",
+      "findings": {
+        "가": "좌측 유방 병변 가 11 mm",
+        "나": "우측 유방 병변 나 7 mm"
+      },
+      "actions": [
+        {
+          "quote": "병변 가 총생검 권고하지 않음",
+          "action": "core_needle_biopsy",
+          "assertion": "negated",
+          "targets": [
+            "가"
+          ]
+        },
+        {
+          "quote": "병변 나 총생검 권고",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": [
+            "나"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "target": "나",
+          "action": "core_needle_biopsy",
+          "episode": null
+        }
+      ],
+      "unresolved_obligations": 0
+    },
+    {
+      "id": "eval_en_repeated",
+      "split": "evaluation",
+      "text": "Left breast mass A measures 13 mm. Right breast mass A measures 6 mm. Core needle biopsy of mass A is recommended.",
+      "findings": {
+        "leftA": "Left breast mass A measures 13 mm",
+        "rightA": "Right breast mass A measures 6 mm"
+      },
+      "actions": [
+        {
+          "quote": "Core needle biopsy of mass A is recommended",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": []
+        }
+      ],
+      "obligations": [],
+      "unresolved_obligations": 1
+    },
+    {
+      "id": "eval_ko_wrong_episode",
+      "split": "evaluation",
+      "text": "좌측 유방 병변 가 14 mm. 우측 유방 병변 나 5 mm. 병변 가 총생검 권고. 병변 나: Encounter/other.",
+      "findings": {
+        "가": "좌측 유방 병변 가 14 mm",
+        "나": "우측 유방 병변 나 5 mm"
+      },
+      "actions": [
+        {
+          "quote": "병변 가 총생검 권고",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": [
+            "가"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "target": "가",
+          "action": "core_needle_biopsy",
+          "episode": null
+        }
+      ],
+      "unresolved_obligations": 0
+    },
+    {
+      "id": "eval_en_contradiction",
+      "split": "evaluation",
+      "text": "Left breast mass A measures 15 mm. Right breast mass B measures 4 mm. Right breast core needle biopsy of mass A is recommended. Mass B: Encounter/beta.",
+      "findings": {
+        "A": "Left breast mass A measures 15 mm",
+        "B": "Right breast mass B measures 4 mm"
+      },
+      "actions": [
+        {
+          "quote": "Right breast core needle biopsy of mass A is recommended",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": []
+        }
+      ],
+      "obligations": [],
+      "unresolved_obligations": 1
+    },
+    {
+      "id": "eval_en_split",
+      "split": "evaluation",
+      "text": "Left breast mass C measures 16 mm. Right breast mass D measures 3 mm. Core needle biopsy of mass C and mass D is recommended, Encounter/shared.",
+      "findings": {
+        "C": "Left breast mass C measures 16 mm",
+        "D": "Right breast mass D measures 3 mm"
+      },
+      "actions": [
+        {
+          "quote": "Core needle biopsy of mass C and mass D is recommended",
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "targets": [
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "target": "C",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/shared"
+        },
+        {
+          "target": "D",
+          "action": "core_needle_biopsy",
+          "episode": "Encounter/shared"
+        }
+      ],
+      "unresolved_obligations": 0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# T13 synthetic reference integrity, version 1
+
+Status: inactive research engineering. No clinical activation, authenticated clinician labels, actual model inference, independent external accuracy or hospital approval. T12 scoring and historical rule scoring remain unchanged. This module validates supplied declarations; it cannot establish their clinical truth.
+
+## Packet and reproducible commitments
+
+`src/validation/reference_integrity.py` is authoritative for exact version-1 fields. A packet contains dataset/version, synthetic-only flag, development or sealed_simulation purpose, partition axes, pending governance, immutable original document text/version/hash, cases, per-instance source anchors, two synthetic independent annotation declarations and a distinct synthetic adjudicator. References reuse T12 instance identity (source, patient, finding, rule, action, episode, milestone and qualifiers); they do not introduce another clinical matching engine.
+
+Source anchors use Unicode code-point offsets and exact nonempty quotations. An instance's source/patient must match its own evidence document. Documents retain site/source/patient namespaces and lineage. Cases cannot mix owners or remap one patient group across owners. Language is validated against source metadata, not inferred from script. Mixed documents remain mixed. Negative references require complete documents; known positives from incomplete sources remain eligible without pretending the report is complete.
+
+Canonical SHA-256 commitments bind the complete packet, reference labels, eligible frame, documents, partition declarations and exact scorer/integrity source bytes. Prediction commitments bind every arm, status, instance and supplied evidence to that manifest. Re-freezing changed data creates another commitment; hashes do not authenticate a person, chronology, independence or unseen evaluation. An operator able to rewrite all files can re-sign them. External custody, access logs and prospective preregistration remain required.
+
+Mandatory patient and document partition checks inspect the entire packet before selected-cohort scoring. Site/template isolation applies when declared; it must be declared for site/template holdout claims. Normalized NFKC/casefold/whitespace duplicate documents, duplicate cases/IDs, orphan documents, absent reference/evidence and cross-partition lineage are refused. This detects exact/normalized duplication, not semantic paraphrases or unrecorded template ancestry. Temporal cutoffs and near-duplicate similarity require independent dataset curation; the current runtime makes no automatic temporal/semantic leakage certification.
+
+Selected pending or conflicting adjudications block all selected-cohort metrics, rather than dropping difficult cases. Missing predictions remain unrun in the full eligible denominator. Unselected outputs are refused. Grounded accepted predictions require their own exact transcription witness; a valid quotation is not proof that an interpretation follows from it. Evaluation requires explicit sealed_simulation purpose and always reports genuine_sealing_established=false. All included fixtures are exposed engineering references, never genuinely held-out clinical evidence.
+
+## Offline staged interface
+
+Use `python3 -B scripts/reference_study.py prepare --packet PACKET --output NEW_DIRECTORY`, then `commit --study DIRECTORY --arms ARMS --output NEW_COMMITMENT`, then `score --study DIRECTORY --predictions COMMITMENT --output NEW_RESULT --reps 200 --seed 42`. Inputs use the existing strict 512,000-byte reader. Output files and study directories are exclusive and never overwrite prior evidence. No service, network, production endpoint, worklist or clinical store imports this path. CLI limits are intentionally bounded; split prospective datasets into independently frozen cohorts rather than raising the reader limit or silently truncating evidence.
+
+## Annotation and adjudication contract
+
+Before any future clinical study: a qualified clinical lead defines eligible report types, clinical obligation ontology, identity/linkage and completeness criteria, severity rubric and time horizon. Two qualified reviewers independently inspect complete original sources, masked to model outputs and each other's labels. Record qualifications/conflicts/training and per-instance evidence, patient/source/target/action/episode/milestone, deadlines, coverage and uncertainty. Explicitly distinguish absent, unknown, not applicable and unresolved. Preserve every revision and disagreement; a separate qualified adjudicator supplies rationale without deleting earlier labels. Unresolved or contradictory labels block confirmatory scoring. Engineering reviewer strings are simulated declarations only and must never be converted into human approval.
+
+## Source-grounded error ledger
+
+Every measured FN, FP, duplicate, ambiguous match, wrong linkage, ungrounded output, false or unsupported closure, abstention, deadline/coverage/workflow error and between-arm raw prediction change receives a source-bound event. Evidence-only changes also count. Events retain exact source/version/hash, reference and prediction commitments, IDs, processing status for miss/abstention events, observational category, engineering severity and pending disposition. A case-context anchor for an unsupported output is explicitly not its evidentiary support. Ungrounded output is not automatically adjudicated hallucination. A chain detects modification relative to a retained checkpoint but is not externally authenticated audit custody.
+
+Root-cause codes are observed error axes, not fabricated causal findings. Reviewers must separately establish extraction, normalization, target/linkage, grounding, temporal, coverage, workflow, missing-processing, source-quality or reference-error mechanisms. Clinical severity and causal disposition remain pending independent review; no numerical severity is claimed to be validated clinical risk. Never fix an observed miss by silently changing held-out labels, merging lesions, removing a case or altering the metric denominator. Corrections create a new version and show old/new results explicitly.
+
+## T12 audit and metric interpretation
+
+Independent hand counterexamples verify one-to-one ambiguity handling, duplicates, missing denominators, exact linkage, UTC deadlines, nonaccepted closed proposals and patient-clustered uncertainty. No scorer change was warranted. False closure counts awarded open-reference pairs; unsupported closure also detects unmatched or nonaccepted unsupported claims and may overlap. Report both with their distinct denominators. State/deadline errors are conditional on assessed pairs; unassessed counts remain visible. A zero observed count cannot establish safety. Undefined metrics and invalid cluster intervals remain unavailable. Known fixture rates are scorer demonstrations, not medical accuracy.
+
+## Evidence and limitations
+
+See `T13_CHECKPOINT.md` and the external verification receipt for frozen RED tests, GREEN tests, independent exact-source reviews, mutation kills, staged raw metrics, historical preservation and final suite counts. Required clinical, statistical, privacy, hospital and regulatory reviews remain pending. E03 engineering gates are complete only within declared synthetic metadata; real reference independence and genuine sealing remain external prerequisites.
+
+## Engineering decisions
+
+T13 ADR: retain the frozen T12 scorer as the only assignment/metric authority; place reference/commitment validation before scoring and observational ledger creation after it. Use strict additive version-1 Python contracts and the existing bounded JSON reader instead of modifying legacy CJS study scoring or adding dependencies. SHA-256 commits exact JSON types and UTF-8 source, rather than Python's permissive boolean/integer equality. Compact bounded serialization keeps prepared packets re-readable; overflow fails before output creation. No silent truncation, clinical interpretation, access-control substitution or automatic label repair is permitted. Future schema changes require an explicit version and new commitments; previous evidence remains immutable.

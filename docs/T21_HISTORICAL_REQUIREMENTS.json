@@ -1,0 +1,181 @@
+{
+  "schema": "clinloop.t21.historical-requirements.v1",
+  "tasks": [
+    {
+      "task": "T01",
+      "subject": "preservation/dispositions",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T02",
+      "subject": "R018 containment",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T03",
+      "subject": "document extraction",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T04",
+      "subject": "source/patient identity",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T05",
+      "subject": "instance definitions",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T06",
+      "subject": "target-specific extraction",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T07",
+      "subject": "verified target/milestone coverage",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T08",
+      "subject": "research graph",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T09",
+      "subject": "reversible persistence",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T10",
+      "subject": "research worklist/API/UI",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T11",
+      "subject": "multi-finding second reader",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T12",
+      "subject": "instance scoring",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T13",
+      "subject": "reference integrity",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T14",
+      "subject": "bilingual semantics",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T15",
+      "subject": "source envelopes",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T16",
+      "subject": "long-document processing",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T17",
+      "subject": "Epic lifecycle integration",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Epic acquisition, strict IDs, source versions and bulk-file retrieval remain unqualified; authentication success alone is insufficient.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T18",
+      "subject": "patient/care-team policy",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Clinical/independent/site validation and accountable exact-source review remain pending; synthetic engineering evidence is not clinical acceptance.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T19",
+      "subject": "end-to-end authorization",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Eleven release scope/exclusion proposals pending; full T19 release acceptance not established.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T20",
+      "subject": "release integrity",
+      "engineering_state": "historical bounded evidence preserved; limitations retained",
+      "remaining_requirement": "Eight T20 human source reviews, fresh dependency/origin checks, SSO, external anchors, encryption/retention and clinical release blocked.",
+      "clinical_acceptance": false
+    },
+    {
+      "task": "T21",
+      "subject": "independent validation preparation",
+      "engineering_state": "bounded preparation only",
+      "remaining_requirement": "Real enrollment, true externally controlled seal, human qualification/adjudication, actual four-arm qualified comparison and hospital P01/P02 acceptance unavailable.",
+      "clinical_acceptance": false
+    }
+  ],
+  "legacy_study_defects": [
+    "Detected/overdue-loop sampling cannot estimate all-eligible instance recall",
+    "Old 20% double-review feasibility default insufficient for complete independent reference standard",
+    "Draft percentages/thresholds/durations not measured current performance or approved go-live rules",
+    "T13 agreement-only hashes cannot substitute for preserving divergent raw annotations",
+    "Declared patient-cluster bootstrap not site generalization or rare correlated harm assurance"
+  ],
+  "t21_repairs": [
+    "Authoritative all-eligible protocol/SAP/site records supersede old recommendations while preserving original text",
+    "Two original submissions and third-reader unresolved form; strict blinding keys and source anchors",
+    "Time/site/patient/document/template checks and original commitment verification; missing arms remain unrun",
+    "Exact rare-event bound with explicit independence requirement; default unavailable for unknown dependence",
+    "No-data ASGI/channel denial rehearsal and permanent real-study gate refusal"
+  ],
+  "pending_exclusions": [
+    "XP01",
+    "XP02",
+    "XP03",
+    "XP04",
+    "XP05",
+    "XP06",
+    "XP07",
+    "XP08",
+    "XP09",
+    "XP10",
+    "XP11"
+  ],
+  "no_hospital_or_human_approval_fabricated": true,
+  "clinical_release_eligible": false
+}

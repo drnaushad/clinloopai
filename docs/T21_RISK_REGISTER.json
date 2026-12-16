@@ -1,0 +1,73 @@
+{
+  "schema": "clinloop.t21.risks.v1",
+  "real_enrollment_authorized": false,
+  "clinical_metrics_authorized": false,
+  "risk_acceptance_approved": false,
+  "inherited_risk_register": "T20_RISK_REGISTER.json",
+  "risks": [
+    {
+      "id": "T21-R01",
+      "severity": "high",
+      "risk": "False independent labels or external-seal claims",
+      "control": "No real enrollment/clinical metrics; qualify identity/independence and actual external custody separately",
+      "owner": "PI/custodian",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R02",
+      "severity": "high",
+      "risk": "Reference/prediction leakage through labels, templates, dates or shared patients",
+      "control": "Strict blind forms, exact label keys, mandatory split gates, custodian-only coordinator bundle; original IDs and site metadata still require external leakage audit",
+      "owner": "Independent reference lead",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R03",
+      "severity": "high",
+      "risk": "Overstated safety from clustered small samples or zero events",
+      "control": "Null undefined metrics, independent-unit exact bounds only, prospective cluster/site SAP and sentinel review",
+      "owner": "Independent statistician/safety officer",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R04",
+      "severity": "high",
+      "risk": "Mock comparison or historical incompatible metrics relabelled actual inference",
+      "control": "Actual-arm refusal, recorded local-model failures and immutable output/cohort/version commitments",
+      "owner": "ML lead",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R05",
+      "severity": "high",
+      "risk": "Silent harness mistaken for configured hospital silence",
+      "control": "No-data rehearsal explicitly separate; actual site route/job/card/cache/restore/contact qualification remains blocked",
+      "owner": "Site IT/security/clinical lead",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R06",
+      "severity": "high",
+      "risk": "Authentication success mistaken for complete Epic acquisition",
+      "control": "Historical73invalid IDs, unknown versions and unverified bulk files retained; no sync activation",
+      "owner": "FHIR/site integration lead",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R07",
+      "severity": "high",
+      "risk": "Synthetic clinical utility/workload assumptions treated as observed outcomes",
+      "control": "Human review time and clinical utility null; prespecify independent exposure/observation collection",
+      "owner": "PI/statistician",
+      "status": "pending_independent_human_review"
+    },
+    {
+      "id": "T21-R08",
+      "severity": "high",
+      "risk": "Original reviewer disagreement erased during gold derivation",
+      "control": "Immutable submissions and explicit third-reader unresolved form; any future derived scoring packet needs provenance review",
+      "owner": "Reference/adjudication lead",
+      "status": "pending_independent_human_review"
+    }
+  ]
+}

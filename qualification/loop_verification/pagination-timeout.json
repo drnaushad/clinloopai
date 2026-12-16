@@ -1,0 +1,12 @@
+{
+  "status": "running",
+  "application_qualification": false,
+  "clinical_use_authorized": false,
+  "generation": "a24fa1b8e2350fb2a6c90ae0ef069ca8eb591872ced582b0b677e3e87693b093",
+  "restart_verify_seconds": 1.5107926100026816,
+  "pages_completed": 55,
+  "items_completed": 5500,
+  "max_wire_bytes": 123580,
+  "pagination_elapsed_seconds": 157.1102638229495,
+  "peak_rss_KiB": 79000
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "synthetic_only": true,
+  "mode": "mocked",
+  "reference_scope": "exposed hand-computable synthetic demonstration; no clinical truth claim",
+  "eligible_case_ids": [
+    "E01_two_expected_one_prediction"
+  ],
+  "reference_cases": [
+    {
+      "id": "E01_two_expected_one_prediction",
+      "patient_group": null,
+      "language": "en",
+      "instances": [
+        {
+          "id": "r1",
+          "rule": "R_SYN",
+          "source": "source-A",
+          "patient": "patient-A",
+          "finding": "target-A",
+          "action": "sampling",
+          "episode": "episode-A",
+          "milestone": "performed",
+          "grounded": true,
+          "coverage": "supported",
+          "closed": false,
+          "deadline": "2026-12-03T00:00:00+00:00",
+          "workflow": "open"
+        },
+        {
+          "id": "r2",
+          "rule": "R_SYN",
+          "source": "source-A",
+          "patient": "patient-A",
+          "finding": "target-B",
+          "action": "sampling",
+          "episode": "episode-A",
+          "milestone": "performed",
+          "grounded": true,
+          "coverage": "supported",
+          "closed": false,
+          "deadline": "2026-12-03T00:00:00+00:00",
+          "workflow": "open"
+        }
+      ]
+    }
+  ],
+  "arms": {
+    "rules_only": {
+      "E01_two_expected_one_prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      }
+    },
+    "llm_only": {},
+    "hybrid": {
+      "E01_two_expected_one_prediction": {
+        "status": "accepted",
+        "instances": [
+          {
+            "id": "p1",
+            "rule": "R_SYN",
+            "source": "source-A",
+            "patient": "patient-A",
+            "finding": "target-A",
+            "action": "sampling",
+            "episode": "episode-A",
+            "milestone": "performed",
+            "grounded": true,
+            "coverage": "supported",
+            "closed": false,
+            "deadline": "2026-12-03T00:00:00+00:00",
+            "workflow": "open"
+          }
+        ]
+      }
+    }
+  }
+}

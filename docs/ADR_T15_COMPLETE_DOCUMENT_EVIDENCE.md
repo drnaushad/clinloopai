@@ -1,0 +1,27 @@
+# T15 — Complete-document evidence, synthetic research boundary
+
+Status: bounded engineering candidate; accountable clinical/privacy review pending. T03 acceptance receipt precedes this implementation. No production caller, shared database, clinical graph or T16 inference is activated.
+
+## Decision and contracts
+
+`SourceEnvelope.from_extraction` validates T03 extraction metadata and stores an immutable canonical manifest with content-addressed exact original bytes and independent native/OCR representations. Original bytes are not extracted text. Source compartment identity is supplied by trusted configuration, never parsed from report content. Patient identity is absent unless an explicit T04/T05 patient from the same source is supplied. Unknown source completeness remains unknown; extraction success cannot establish that the originating report contains every clinical page.
+
+Each representation records page/frame/document-order unit, method, configured OCR language (not inferred linguistic truth), extractor profile, confidence when supplied, blob digest and representation ID. Unicode spans use Python Unicode code-point indexes, without normalization. These are text coordinates, not PDF glyph bounding boxes. `translation` and `normalization` create derived versions with explicit parent IDs; they never replace original text or reconcile conflicts. Up to 20 derived versions retain previous canonical manifests as addressable artifacts. Every version retains original bytes and all prior text artifacts. Hashes establish consistency, not source authenticity or medical correctness.
+
+`project_provenance` adds a read-only, separately versioned overlay to an actual validated T08 ResearchSnapshot. It requires exact T05 revision membership, patient/source identity and full representation equality before constructing an actual EvidenceSpan. It leaves T08 nodes, assessments and validation unchanged. No document is attached by string similarity or patient number alone. Gateway imports remain unassigned; the gateway does not invent a FHIR document or patient mapping.
+
+## API and retention
+
+The opt-in personal gateway `/review/files/import` still uses the bounded isolated worker with a credential-free environment. Its additive `source_envelope` contains envelope ID, manifest, exact canonical `manifest_json` and retention notice. Canonical JSON is included because Python numeric serialization and JavaScript JSON serialization can differ; the browser checks its digest and equality to the supplied parsed manifest. Import responses exceeding the existing 600,000-byte boundary are refused completely.
+
+`POST /review/files/evidence` accepts only `{envelope_id, artifact_sha256, offset, limit, synthetic_only:true}`. IDs are 64 lowercase hex digits, offsets are strict nonnegative integers and limits are 1–65,536 bytes. It shares setup opt-in, loopback peer, local Host, exact Origin, bearer authentication, no-store and no-credential-forwarding safeguards. It resolves artifacts inside the requested envelope only. Missing/evicted/restarted evidence returns 410 requiring reimport; invalid artifact/range returns 422. Response contains IDs, offset, total, base64 chunk, chunk SHA-256 and explicit completion. No inference occurs.
+
+Retention is at most eight envelopes and 16 MiB in this personal process, oldest-entry eviction under a lock. No disk/database persistence, cookies, browser local storage or shared worklist migration is introduced. Restart intentionally destroys this cache. Original retention for PHI requires institutional policy and T18/T19 authorization; a synthetic checkbox is a declaration, not a PHI detector or authorization system.
+
+The browser fetches only the operator-selected loopback gateway with redirects/cookies disabled. It validates bounded chunks, source and artifact membership, sequence, consistent size, completion, chunk hashes and aggregate artifact hash. Epoch checks reject late reads after source/session changes. Original download is user-triggered and named generically; source text uses literal source rendering. Legacy imports without a versioned envelope are preview-only. Editing imported text retains the original preview and blocks inherited completeness until reimport. English/Korean interface labels are translated independently of clinical evidence.
+
+## Limits and excluded scope
+
+Existing 5 MiB research import, 20 page/frame, 120,000 extracted UTF-8 bytes, 12 million pixels/frame, aggregate pixel limits, meaningful DOCX formatting refusals and parser restrictions remain. Model review remains a separately confirmed complete input of at most 6,000 UTF-8 bytes. T10's 512,000-byte worklist reader is unchanged. Source retrieval uses 65,536-byte chunks and a 100,000-byte browser chunk-response reader. No long-report chunking, model-provider call, automatic translation, clinical decision engine or T16 implementation is added.
+
+The supplied extraction attestation is explicitly not authentication. DICOM outer original bytes are retained; embedded payloads remain reconstructable from those bytes rather than being advertised as separate authenticated originals. DOCX/SR order does not imply physical pagination or complete non-text semantics. Missing physical pages without page labels or an independent source manifest cannot be detected reliably. Exact raw disagreement conservatively blocks analysis, including benign formatting differences. These limits require human review, not an inferred clean result.

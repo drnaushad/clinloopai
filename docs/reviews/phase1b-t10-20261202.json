@@ -1,0 +1,99 @@
+{
+  "format_version": 2,
+  "base_commit": "2f1f19e74d4eae2b4dc4cf3c444675f4b117f3da",
+  "files": [
+    {
+      "file": "research/worklist.js",
+      "sha256": "8b48d600d7b2025e3b3aefe832662d0bb45805d177ab09c48dc3ebb8f90dccf8",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "scripts/clinical_review_packet.py",
+      "sha256": "4880b81e2281b1169e1793f28e4280f69c25d99753419c8b3e70a4331457fc06",
+      "changed_hunks": [
+        "@@ -22 +22,2 @@ CLINICAL = {'clinical_ontology.py', 'radiology.py', 'fhir_ingest.py', 'motifs.py",
+        "@@ -49 +50 @@ def build(root: Path, base: str) -> Dict[str, Any]:"
+      ],
+      "requires_clinician": false,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "scripts/safety_release_check.py",
+      "sha256": "852f18de7b70c97bc4101cba0d74ca5a84c15aa0a743803900d8b3f0deefa34e",
+      "changed_hunks": [
+        "@@ -18 +18 @@ def source_digest(root: Path) -> str:"
+      ],
+      "requires_clinician": false,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "sha256": "1fff54f5667f1a5fe19d6fc41df10d14d1e367fe05508e3f6b151d67868f6fe0",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/research_worklist.py",
+      "sha256": "930a5ea63c763ffe5c2b6dd1a8be49941131c3f7517c48e0164a892ee8fda39e",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    }
+  ],
+  "software_tests_do_not_approve_clinical_use": true,
+  "runtime_rule_signoffs_created": false
+}

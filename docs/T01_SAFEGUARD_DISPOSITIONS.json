@@ -1,0 +1,1430 @@
+{
+  "schema": "clinloop.t01.reconciliation.v1",
+  "historical_commit": "bbb75e0ab3e89f0ccb2a3def3a19505dec7945e3",
+  "comparison_sha256": "06ccb92daa4c01606a84b3309461870ee2fb38bccb98cf3f59948541a4504b4e",
+  "paths": [
+    {
+      "path": "Dockerfile",
+      "candidate_status": "diverged",
+      "october_sha256": "cb1ce8513e6e79f7ab18ce7f0fa0a1423c5ee0e04d255d4151d32f2dfe31a1ad",
+      "candidate_sha256": "5187ff4e610b83881ccf04ecc87d4a01cfc9193324787f030c98b5b0bcd299e5",
+      "current_sha256": "c4e5e2428d4371394b877da3c2d304441ba8d62c6db60fc1fbb79a35b681241e",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "README.md",
+      "candidate_status": "diverged",
+      "october_sha256": "17931a7be83a7b6b0ebcb5284c88b81d952f26d55cd7cd46c3c79779d6421ee7",
+      "candidate_sha256": "917b8465f6977b2f3a35f83d6b9ad558c5dc4724cd4740b0085b02d698030c20",
+      "current_sha256": "93dbc45c4d224d9c6160a0d0ba417a4cde956bd1a36ab655412c2fdcccca9c7d",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "analyse.html",
+      "candidate_status": "diverged",
+      "october_sha256": "63ef01339fb4fb2080e11ba350c682ff00c654d6f3aeebfad2e1b015aa4331ed",
+      "candidate_sha256": "08f99129fea5b2ecc6348c47cf51cc808a0cdca3418285afc74675fb8bf440cf",
+      "current_sha256": "08f99129fea5b2ecc6348c47cf51cc808a0cdca3418285afc74675fb8bf440cf",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "data/demo_reports.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "294b396aeac8c48f261a521e04bd3323e424a338211aca7d3a88a41722dce246",
+      "candidate_sha256": "aedd4f5fc44cb4e1bdf41a8f4a1f3f139b5ff5494b66b6afd1a13231cdef9bed",
+      "current_sha256": "aedd4f5fc44cb4e1bdf41a8f4a1f3f139b5ff5494b66b6afd1a13231cdef9bed",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "data/safety_review.json",
+      "candidate_status": "missing",
+      "october_sha256": "dd1a333fce2c6531f6f2891b0303d60a9c3a32fd2c55505651ea230519c44a3f",
+      "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "disposition": "superseded_without_approval_transfer",
+      "current_evidence": [
+        "scripts/clinical_review_packet.py",
+        "tests/test_clinical_review_packet.py"
+      ],
+      "meaning": "Historical approval metadata deliberately not restored."
+    },
+    {
+      "path": "demo/api/05d362b3.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "826102c502fcbc26a29fc0ca288bbde272f966d5aad6b7fb4d0cb949ff68dfcc",
+      "candidate_sha256": "db1d8c6f13722fe1f9c0e9ced9d8733953f8773847ef3f902538b7f7d02978cb",
+      "current_sha256": "db1d8c6f13722fe1f9c0e9ced9d8733953f8773847ef3f902538b7f7d02978cb",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/06d125af.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "25518f15425f5cfc5b3d569639d927475dd3f9bbbab9c05b30d85e72f4655ab6",
+      "candidate_sha256": "bd693f07d926b9e078b31cd557fc4c830f9a0e2f3c833e73e7bf5cbc1faa6c86",
+      "current_sha256": "bd693f07d926b9e078b31cd557fc4c830f9a0e2f3c833e73e7bf5cbc1faa6c86",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/54333230.json",
+      "candidate_status": "diverged",
+      "october_sha256": "e8734edb6101ff0221b7e1437a03565b0eaf8f0d37056d2c20b170ea452ed131",
+      "candidate_sha256": "da358c0ef620d26bd26a397156e649d16bcc9e37f70078f0fdf0c621786827b1",
+      "current_sha256": "da358c0ef620d26bd26a397156e649d16bcc9e37f70078f0fdf0c621786827b1",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/5530f52c.json",
+      "candidate_status": "diverged",
+      "october_sha256": "b938510c09852bfceeb31e14656a92226e3300eb77160d0ddefae8c9f6daa406",
+      "candidate_sha256": "e31d18f6920638bcbb44c21f2746d1c59a577b896798729b138128ddff18f8e2",
+      "current_sha256": "e31d18f6920638bcbb44c21f2746d1c59a577b896798729b138128ddff18f8e2",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/59448330.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "d2edf82be87f9ad8f0e08b32c8246fb92951430a558cea60def7362f8f360032",
+      "candidate_sha256": "fc4235de20d0fc9fcb75ca4333a421fb04c1070f9033e48e1952fbf21acd2b4e",
+      "current_sha256": "fc4235de20d0fc9fcb75ca4333a421fb04c1070f9033e48e1952fbf21acd2b4e",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/664497a7.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "b4c46f7cfde6e7c9a789fd2a10ac1430630caadd0d3070a6f30ca64de22af475",
+      "candidate_sha256": "2cbe08319a091b521cf5d9e968d0e45ce606f3d887bcfcff180b6427b04f98b4",
+      "current_sha256": "2cbe08319a091b521cf5d9e968d0e45ce606f3d887bcfcff180b6427b04f98b4",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/6946daf7.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "3d63d18f3c2c22fd644999f4b02034c3ebf8ca9f2b2e4a59fbad2a03a1f76579",
+      "candidate_sha256": "2840f2b14fe3f835450c2efd58706658406e559fa36474cbe0b45b1ac1c0e399",
+      "current_sha256": "2840f2b14fe3f835450c2efd58706658406e559fa36474cbe0b45b1ac1c0e399",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/6a46dc8a.json",
+      "candidate_status": "diverged",
+      "october_sha256": "a94abdfda2cef952b9cd7ed1c1a04522cfa94a7558d21c02cafc42676b2fa1b0",
+      "candidate_sha256": "feaf5dc53b727002fcb90d96bbc16b255bf3b911f7173065c8cf834d37eadd23",
+      "current_sha256": "feaf5dc53b727002fcb90d96bbc16b255bf3b911f7173065c8cf834d37eadd23",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/6a53a87d.json",
+      "candidate_status": "diverged",
+      "october_sha256": "0198846c6f302f1436cadc2d086354a31124cf0278a2450dedaf0e4528ac788b",
+      "candidate_sha256": "c526ebd453c5bb437ee6cd4d849ba8c5b513c72cd77e1eff53319d83d22f8b9c",
+      "current_sha256": "c526ebd453c5bb437ee6cd4d849ba8c5b513c72cd77e1eff53319d83d22f8b9c",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/6b46de1d.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "02d6633e8e37c6d58874682ed261da36ce55cdf1a597f5ea92db900d0deb0d6b",
+      "candidate_sha256": "207008ed5d8551a7dd0268e67c54ccfec14dd54051cb5797ec7a4f096d1889e9",
+      "current_sha256": "207008ed5d8551a7dd0268e67c54ccfec14dd54051cb5797ec7a4f096d1889e9",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/97cbf9c4.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "ee28ae6345ef6d5d8d849e17b39c092f2c5aec9e6a3b2672f2d866230d6687cf",
+      "candidate_sha256": "535366610255690a7bcb2458dbaf44ca4c73dbea82dc925c43ff71d958d5e5ce",
+      "current_sha256": "535366610255690a7bcb2458dbaf44ca4c73dbea82dc925c43ff71d958d5e5ce",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/98cbfb57.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "0edf54af61ae48de802d5a9d6823fcbd83ade117607cfa43887f8f4539d511f5",
+      "candidate_sha256": "b40a7d77cd0f41c4a52d64eb514beafb6fb850505c9bc775cb7ccd712e7d4a02",
+      "current_sha256": "b40a7d77cd0f41c4a52d64eb514beafb6fb850505c9bc775cb7ccd712e7d4a02",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "demo/api/e649de55.json",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "fe7ef75137a5aea3055c18e2c8f5a575919e418265a83c28e2a8e499bd96eabb",
+      "candidate_sha256": "e58631886915fd79461d743d9fd430494a5518845944b251dc3897644041b9eb",
+      "current_sha256": "e58631886915fd79461d743d9fd430494a5518845944b251dc3897644041b9eb",
+      "disposition": "retained_historical_synthetic_artifact",
+      "current_evidence": [
+        "tests/test_demo_reader.py",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Source/evidence hashes preserved as historical synthetic fixtures, never human review or present model validation."
+    },
+    {
+      "path": "deployment.html",
+      "candidate_status": "diverged",
+      "october_sha256": "be226cca7b48148033b752dcedef739d33826b9c0e7c74002c25b8c9d6fa8b7a",
+      "candidate_sha256": "ba29e1658a1b5b2678327437e9728e06dfd2f8d72802fc10d0a1c086235fbb7f",
+      "current_sha256": "ba29e1658a1b5b2678327437e9728e06dfd2f8d72802fc10d0a1c086235fbb7f",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "docs/CLINICAL_REVIEW.md",
+      "candidate_status": "diverged",
+      "october_sha256": "0e1cebda717cbac0f384c397f7f31fb5f79b2ae11e67eaaa59fb3a80b4a9e5b7",
+      "candidate_sha256": "fc96e6e0cb51f2400942724798508d21cee95c54f26d842a90487ac83b5e8892",
+      "current_sha256": "fc96e6e0cb51f2400942724798508d21cee95c54f26d842a90487ac83b5e8892",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "docs/PRODUCTION_READINESS.md",
+      "candidate_status": "diverged",
+      "october_sha256": "65873d89f7dceb1b1d925867838c123b073de51c6ee33882ab96b90b2d4403ae",
+      "candidate_sha256": "9dfc919b02ea975a99b37e20b9cc97439e9a0fbc79a29e738a1cb81bfd15dd83",
+      "current_sha256": "9dfc919b02ea975a99b37e20b9cc97439e9a0fbc79a29e738a1cb81bfd15dd83",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "docs/SECOND_READER.md",
+      "candidate_status": "diverged",
+      "october_sha256": "68a63681c4b357e9e7b96613870e4fd07a7714a6660de34f2c32ca40852d4011",
+      "candidate_sha256": "c4c12f93b5d30e9ad3eecded82583956cfd9e017f72d5688c1ae2968ec4e44bb",
+      "current_sha256": "c4c12f93b5d30e9ad3eecded82583956cfd9e017f72d5688c1ae2968ec4e44bb",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "docs/regulatory/TRACEABILITY.md",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "8bf8eac87e7c0b5ff81a6f62fa6792679972759ade07629f5a9044cd2f4d8ed6",
+      "candidate_sha256": "d17e3086efd3629a11c81cb9df756ee3c3a0f83bf1ecb7a36a0cb2f2481d1a56",
+      "current_sha256": "e5f1684d5e8ac895dc359a5823d9dcda1a313d1265ef77cb241c039f5a660153",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "governance.html",
+      "candidate_status": "diverged",
+      "october_sha256": "5d1ab489111158a06db5da344ac66cbb0c97df33b8ef14a24c47e4d4d5809599",
+      "candidate_sha256": "6dca822e7fbeb0eba15232b1c5f6a1951c1a9522b97468b130343eaf48e69f44",
+      "current_sha256": "6dca822e7fbeb0eba15232b1c5f6a1951c1a9522b97468b130343eaf48e69f44",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "imaging.html",
+      "candidate_status": "diverged",
+      "october_sha256": "04b69c2a989dbbc405c70e3557460ff9a5abbbd42c377e4325207d8321920363",
+      "candidate_sha256": "8e47c4df6f8e0d6bcee7af7166bc89f07d3a01b232070fc73af0b2525c65fcf6",
+      "current_sha256": "8e47c4df6f8e0d6bcee7af7166bc89f07d3a01b232070fc73af0b2525c65fcf6",
+      "disposition": "release_excluded_pending_scope_decision",
+      "current_evidence": [
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_independent.py",
+        "tests/test_t19b_runtime.py"
+      ],
+      "meaning": "XP04/XP09 pending; defensive VLM repairs do not qualify imaging/OCR or providers."
+    },
+    {
+      "path": "index.html",
+      "candidate_status": "diverged",
+      "october_sha256": "30dbf3a4576a82ed85be2a2a38780844dbce04590e3a86b9c7b0ec281fa0f0af",
+      "candidate_sha256": "0eb58a82d25ce3ea275a54feff159bed529ff66f21f4be410ae8505db9999e2e",
+      "current_sha256": "0eb58a82d25ce3ea275a54feff159bed529ff66f21f4be410ae8505db9999e2e",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "js/appnav.js",
+      "candidate_status": "diverged",
+      "october_sha256": "5aa9edf1d094773b904fc5406fb3f2abed09f9cebdad781f88c11b78604c890c",
+      "candidate_sha256": "3ec0051eef52b16ec1b2a1b98d6d9d775b6fa854cd3578ca46b4e7297604ac3d",
+      "current_sha256": "3ec0051eef52b16ec1b2a1b98d6d9d775b6fa854cd3578ca46b4e7297604ac3d",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "patient.html",
+      "candidate_status": "diverged",
+      "october_sha256": "c284e445e3fd4c47c667e9dd0402f6ebef58daa3522fd8c5a78b306f44b3d0be",
+      "candidate_sha256": "e4b9819447aced4052e0e4a6d8526da81a5e2a549ae00b131f63b2ca6a2c04cf",
+      "current_sha256": "e4b9819447aced4052e0e4a6d8526da81a5e2a549ae00b131f63b2ca6a2c04cf",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "pilot.html",
+      "candidate_status": "diverged",
+      "october_sha256": "de26883fba1507015e874907d9c92403f0c0977bab31b3b6d82a70cc502ff342",
+      "candidate_sha256": "2d010bedaaf1a24bdc64b818fc3562b7fdf3fe4dc3b2ad025ba1c3c51eb51d87",
+      "current_sha256": "2d010bedaaf1a24bdc64b818fc3562b7fdf3fe4dc3b2ad025ba1c3c51eb51d87",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "quality.html",
+      "candidate_status": "diverged",
+      "october_sha256": "e43a6e1a4fbd6b1278db3907f631e5b5282dad1170c3eb851a37608433f4a7c0",
+      "candidate_sha256": "9bfb63d3fdf2362ddb2a35e13a8d1ea33ee61f7740962081f29125bbbf6de275",
+      "current_sha256": "9bfb63d3fdf2362ddb2a35e13a8d1ea33ee61f7740962081f29125bbbf6de275",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "reports.html",
+      "candidate_status": "diverged",
+      "october_sha256": "4d55f12598c7dfa37a828c40fc47f2d4b111d65b59efc9ecad702e83e286826c",
+      "candidate_sha256": "266c21a6a866c681c16d2bd2d4b3a957c6d708ed61ce12beeb826118bbb6cf65",
+      "current_sha256": "266c21a6a866c681c16d2bd2d4b3a957c6d708ed61ce12beeb826118bbb6cf65",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "src/clinloop_engine/api.py",
+      "candidate_status": "diverged",
+      "october_sha256": "9149a9bfe95c4266dc4651c04e6f61ed99f7dfc79f2d0395fb91858514659493",
+      "candidate_sha256": "5013c2fa578c6bf680b9d74280f8c95ab00ddffcbe485dd6bf39cf28f0147409",
+      "current_sha256": "99992b6babe386a0eb12558f7bc7df3a310bf41b41ee00ffa5cb83a167ca3277",
+      "disposition": "superseded_or_release_excluded",
+      "current_evidence": [
+        "src/clinloop_engine/api.py",
+        "tests/test_t19b_runtime.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json"
+      ],
+      "meaning": "Default-deny app has no old agent routes, jobs or prototype guideline substitution. Frozen legacy handler is test-only; XP01/02/03/07 pending."
+    },
+    {
+      "path": "src/clinloop_engine/clinical_ontology.py",
+      "candidate_status": "diverged",
+      "october_sha256": "db41c57f2dbca86524c4f678e84f399ad28ce9907472968fdb6e3d345d4dd653",
+      "candidate_sha256": "d601d7755bf766da48d60faade42d2313710a1881b3144b034a4d0e04389978c",
+      "current_sha256": "d601d7755bf766da48d60faade42d2313710a1881b3144b034a4d0e04389978c",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_r018_containment.py",
+        "tests/test_t11_independent.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "T04\u2013T19 identity, instance multiplicity, conservative coverage, original evidence and audit protections retained; clinical sign-off pending."
+    },
+    {
+      "path": "src/clinloop_engine/demo_reader.py",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "37b022270d6672fe8e3c3b002b13f35cf15be20d778dba55c34a865afbf91701",
+      "candidate_sha256": "8be3c534d7ace681e5073fb7bf9506051bc1508688fdaecf6f501e09bdfbf0a3",
+      "current_sha256": "f70134cf6cd0c41220fc33ee87c4b95e9e093af7c74a54c0f69d52cdf072636d",
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py"
+      ],
+      "meaning": "Exact quote/assertion and archived-incompleteness recheck; no inference/clinical claims. Separate public gateway pending XP07; no old approvals copied."
+    },
+    {
+      "path": "src/clinloop_engine/document_reader.py",
+      "candidate_status": "diverged",
+      "october_sha256": "73111129001abe80b3247b7f364f52d810ff5248d06dc12507088fcfa5459cb6",
+      "candidate_sha256": "4ceb75662770f67c59554daf352754ead479e606cff395441f0e9ebf2b38f0e4",
+      "current_sha256": "84a3950a312d80ec76d5863402b44fc01bc2a3cc3ba37b8be1520c0fb57723bb",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_t15_source_envelope.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "meaning": "Native/OCR distinct, complete source envelopes, strict date/input and resource boundaries; unsupported clinical formats remain excluded."
+    },
+    {
+      "path": "src/clinloop_engine/evidence_agent.py",
+      "candidate_status": "diverged",
+      "october_sha256": "4a88eccd2ff26a30b5dcbfef8d306312316a33956ba9918aef3fac9b0c1805e6",
+      "candidate_sha256": "3eaf87f9aa7a322a5b139759bf4f80adce74f161cfd8f3d03846d3a7faa6a8b3",
+      "current_sha256": "3eaf87f9aa7a322a5b139759bf4f80adce74f161cfd8f3d03846d3a7faa6a8b3",
+      "disposition": "superseded_or_release_excluded",
+      "current_evidence": [
+        "src/clinloop_engine/api.py",
+        "tests/test_t19b_runtime.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json"
+      ],
+      "meaning": "Default-deny app has no old agent routes, jobs or prototype guideline substitution. Frozen legacy handler is test-only; XP01/02/03/07 pending."
+    },
+    {
+      "path": "src/clinloop_engine/governance.py",
+      "candidate_status": "diverged",
+      "october_sha256": "a6254cfb7a9954192a3a25143db5992f376c5df340f75b8552e5dde16e9a0f68",
+      "candidate_sha256": "e1942a9710a7792e133a7be62af6a618bed216af29742504d941560e41c23dfc",
+      "current_sha256": "b7aa195b4f4f88b210c535738aa8ab5676b457c7dc16949144139e84304dc2cc",
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle1.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_release_integrity.py"
+      ],
+      "meaning": "Source/config identity, model stop/uncertainty, saved completeness and fail-closed clinical manifest. Old provider inspection not declared equivalent; XP04 remains off."
+    },
+    {
+      "path": "src/clinloop_engine/imaging_ai.py",
+      "candidate_status": "diverged",
+      "october_sha256": "6be64995be984742a833ceb28b1b33c1c3070119b1b50f21adfddc517e385dd5",
+      "candidate_sha256": "1597637e6eb5cf0ebb19959aa0a3bdc0e40fc130770b919679a6a044505f23dc",
+      "current_sha256": "d0e70ccb3add6edaae8d06322661d72ebe15b7d13ea14d013645af8d07cecd93",
+      "disposition": "release_excluded_pending_scope_decision",
+      "current_evidence": [
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_independent.py",
+        "tests/test_t19b_runtime.py"
+      ],
+      "meaning": "XP04/XP09 pending; defensive VLM repairs do not qualify imaging/OCR or providers."
+    },
+    {
+      "path": "src/clinloop_engine/imaging_api.py",
+      "candidate_status": "diverged",
+      "october_sha256": "db898ff3fbcc77f07c77577c339d65e2b7acc8c9355d64aafcb5ab0fadb766b4",
+      "candidate_sha256": "3e46306b03a5bddbdbe272d399de8f075fbb79853218a6de23b3622cce2a124c",
+      "current_sha256": "8f5ffbb3d2379c1d174c15001b95415bc8bef26d158f344df3c0005e8d00fc1a",
+      "disposition": "release_excluded_pending_scope_decision",
+      "current_evidence": [
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_independent.py",
+        "tests/test_t19b_runtime.py"
+      ],
+      "meaning": "XP04/XP09 pending; defensive VLM repairs do not qualify imaging/OCR or providers."
+    },
+    {
+      "path": "src/clinloop_engine/imaging_scanner.py",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "71dd0bc2c7e021bcfe886736620747c47d39f6029e70a0dac630fa4ba83f2e6a",
+      "candidate_sha256": "fcd6f3c4ab99dd0eb1936ffdb9479465435ae73cba77c440f57cb6ad85beda85",
+      "current_sha256": "c3bf672b046f041cb6b24abe9e2a999a75419bb8bdc166be009815d1d01d54ce",
+      "disposition": "release_excluded_pending_scope_decision",
+      "current_evidence": [
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_independent.py",
+        "tests/test_t19b_runtime.py"
+      ],
+      "meaning": "XP04/XP09 pending; defensive VLM repairs do not qualify imaging/OCR or providers."
+    },
+    {
+      "path": "src/clinloop_engine/local_llm_engine.py",
+      "candidate_status": "diverged",
+      "october_sha256": "67099637926e034be92013cd38faea41e6a6924e6b07e0923b39c3dd59b115c6",
+      "candidate_sha256": "9187bf0bc33774f33908cf06ec82ea3704cd75e3a50fc424f2f8f2addb951753",
+      "current_sha256": "9187bf0bc33774f33908cf06ec82ea3704cd75e3a50fc424f2f8f2addb951753",
+      "disposition": "retained_or_stricter_in_excluded_research",
+      "current_evidence": [
+        "tests/test_local_llm_guards.py",
+        "tests/test_medgemma.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json"
+      ],
+      "meaning": "Existing private endpoint/bounded/no-proxy/redirect and checkpoint defenses retained. No inference enabled; installed weights/provider locality not certified."
+    },
+    {
+      "path": "src/clinloop_engine/loop_store.py",
+      "candidate_status": "diverged",
+      "october_sha256": "f85c94bb1eabdc02cf1b00a483a2fbcf469bb836e9f3da658c32b4b293515881",
+      "candidate_sha256": "7f0218ce3cdb4e0e868269c97dedadd185dac2f083fbd5046afcaaf48648649d",
+      "current_sha256": "f97b2bc6108c912eb9e69ee3f8536fc728683239b6fb8ab3dc45247f3ac09d92",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_r018_containment.py",
+        "tests/test_t11_independent.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "T04\u2013T19 identity, instance multiplicity, conservative coverage, original evidence and audit protections retained; clinical sign-off pending."
+    },
+    {
+      "path": "src/clinloop_engine/note_reader.py",
+      "candidate_status": "diverged",
+      "october_sha256": "9ee94601899797389085b2d24fa2a100f1ab6c69dc2b1d9a95564c682254a39d",
+      "candidate_sha256": "d151e88ef8a68315f26254c5806887999fca56d78e4a9c1b9a1b4686d171b9de",
+      "current_sha256": "d151e88ef8a68315f26254c5806887999fca56d78e4a9c1b9a1b4686d171b9de",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_t15_source_envelope.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "meaning": "Native/OCR distinct, complete source envelopes, strict date/input and resource boundaries; unsupported clinical formats remain excluded."
+    },
+    {
+      "path": "src/clinloop_engine/public_model_gateway.py",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "aed0d2b7144a65f2c6957b7c7393a98932e3a094a4dfb90b84e0b3536fe1ccb4",
+      "candidate_sha256": "dd10867381bb783f6f50857fc954a9d10da57de752db8db431fe91a7e990822f",
+      "current_sha256": "ed555d664f9e32d9f5dc56255d559c4fd36c1a3549cf4cbc8a9a02627674f6b5",
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py"
+      ],
+      "meaning": "Exact quote/assertion and archived-incompleteness recheck; no inference/clinical claims. Separate public gateway pending XP07; no old approvals copied."
+    },
+    {
+      "path": "src/clinloop_engine/second_reader.py",
+      "candidate_status": "diverged",
+      "october_sha256": "d8c847d58d9ccc17dc507aa90f858ff3d7806b01c1802d69756ca8ee74243580",
+      "candidate_sha256": "22b87a6b4c61d64999bd1b4b5aa87a4d7a111f379d1bba274f18dbccc054da79",
+      "current_sha256": "552504f29a8ec2a775a75fe2a8513fdec011be08295b0c5a46bbef3a1774d146",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t16_independent_long_document.py"
+      ],
+      "meaning": "T11/T16 source-instance/quote anchoring replaces category identity; legacy rule-level scoring stays historical/excluded. No model clinical approval."
+    },
+    {
+      "path": "src/clinloop_engine/temporal_hypergraph.py",
+      "candidate_status": "diverged",
+      "october_sha256": "8afb1cd13a20e6d22a32734fbc979f87a9f71dc42e126f290322fb47c95c4a0c",
+      "candidate_sha256": "651ec65ba684c319e1b35ab64be241ea69b11a071a9fd65caf1bb6d664fb2db8",
+      "current_sha256": "e6c0f47e800cf1f17f6825f9a426d9d3cc5bae62ab6d61a6ee10734fc54880a4",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_r018_containment.py",
+        "tests/test_t11_independent.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "T04\u2013T19 identity, instance multiplicity, conservative coverage, original evidence and audit protections retained; clinical sign-off pending."
+    },
+    {
+      "path": "tests/test_biomcp_and_llm.py",
+      "candidate_status": "diverged",
+      "october_sha256": "50765d487b00a5a925b61d0f88481dbfce7e13322775ac5e09e8110bee05222d",
+      "candidate_sha256": "3e9f1d5d87e70dbb41138ab47606a435ff03c95a09969b1126fd151263c66e1b",
+      "current_sha256": "3e9f1d5d87e70dbb41138ab47606a435ff03c95a09969b1126fd151263c66e1b",
+      "disposition": "retained_or_stricter_in_excluded_research",
+      "current_evidence": [
+        "tests/test_local_llm_guards.py",
+        "tests/test_medgemma.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json"
+      ],
+      "meaning": "Existing private endpoint/bounded/no-proxy/redirect and checkpoint defenses retained. No inference enabled; installed weights/provider locality not certified."
+    },
+    {
+      "path": "tests/test_clinloop.py",
+      "candidate_status": "diverged",
+      "october_sha256": "45e6304ae59fd3dbf0baef497d55cd74051b12f527ebac1a401169dd43caebcc",
+      "candidate_sha256": "5499f14c60aafc6038209692cfb877278def897233a59bda38d3e3fc7d47b7fb",
+      "current_sha256": "5499f14c60aafc6038209692cfb877278def897233a59bda38d3e3fc7d47b7fb",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_r018_containment.py",
+        "tests/test_t11_independent.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "T04\u2013T19 identity, instance multiplicity, conservative coverage, original evidence and audit protections retained; clinical sign-off pending."
+    },
+    {
+      "path": "tests/test_demo_reader.py",
+      "candidate_status": "unchanged_from_october_base",
+      "october_sha256": "637801bc132d1de077517ac3df3a7f30a93685acbe5f647980aacb1260bf502b",
+      "candidate_sha256": "0c6085430f5feb80a63a833ef1fc8c7f3afeaa62eb0f619504a484a778cccedb",
+      "current_sha256": "3bc9838f5b8f58c300fc1db63bc844170286bf3dc8effc3deb8d7e9117f2c8b7",
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py"
+      ],
+      "meaning": "Exact quote/assertion and archived-incompleteness recheck; no inference/clinical claims. Separate public gateway pending XP07; no old approvals copied."
+    },
+    {
+      "path": "tests/test_document_ingestion_safety.py",
+      "candidate_status": "missing",
+      "october_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_t15_source_envelope.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "meaning": "Native/OCR distinct, complete source envelopes, strict date/input and resource boundaries; unsupported clinical formats remain excluded."
+    },
+    {
+      "path": "tests/test_governance.py",
+      "candidate_status": "diverged",
+      "october_sha256": "6a6c8a8231fe8c70f8533bb93a548dae51a1fc07d76a232e30b16942d79fce91",
+      "candidate_sha256": "481820ec5f3b568bb7701c4c24b117a930e4341fca2f59dc792c70ea9c1df3d5",
+      "current_sha256": "2ca1113d6ffa9eec1cd61aac2ecbe13282708a980fccae21df282fdd4a9d16f9",
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle1.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_release_integrity.py"
+      ],
+      "meaning": "Source/config identity, model stop/uncertainty, saved completeness and fail-closed clinical manifest. Old provider inspection not declared equivalent; XP04 remains off."
+    },
+    {
+      "path": "tests/test_medgemma.py",
+      "candidate_status": "diverged",
+      "october_sha256": "83c468ae5df79f0dc97e8754e2238bbca4ee08d79a98f3b4c1126c4c4e6cfc21",
+      "candidate_sha256": "48448c3bb4490a02a1195b13fc0338afee5751b7f274b8bce982363dc5a2e3d7",
+      "current_sha256": "48448c3bb4490a02a1195b13fc0338afee5751b7f274b8bce982363dc5a2e3d7",
+      "disposition": "retained_or_stricter_in_excluded_research",
+      "current_evidence": [
+        "tests/test_local_llm_guards.py",
+        "tests/test_medgemma.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json"
+      ],
+      "meaning": "Existing private endpoint/bounded/no-proxy/redirect and checkpoint defenses retained. No inference enabled; installed weights/provider locality not certified."
+    },
+    {
+      "path": "tests/test_model_transport_safety.py",
+      "candidate_status": "missing",
+      "october_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle1.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_release_integrity.py"
+      ],
+      "meaning": "Source/config identity, model stop/uncertainty, saved completeness and fail-closed clinical manifest. Old provider inspection not declared equivalent; XP04 remains off."
+    },
+    {
+      "path": "tests/test_note_suggestion_safety.py",
+      "candidate_status": "identical",
+      "october_sha256": "20d40269bdb583e3856820b43bcc24a6926ba97b1866aaa3fe8c84734f344b57",
+      "candidate_sha256": "20d40269bdb583e3856820b43bcc24a6926ba97b1866aaa3fe8c84734f344b57",
+      "current_sha256": "20d40269bdb583e3856820b43bcc24a6926ba97b1866aaa3fe8c84734f344b57",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "tests/test_report_page_races.py",
+      "candidate_status": "missing",
+      "october_sha256": "b61afd98da6783ae2436ccfe948a211e2bd82a5cbece54288ca3ef014c3b053a",
+      "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "tests/test_report_safety_review.py",
+      "candidate_status": "missing",
+      "october_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "disposition": "superseded_with_bounded_proof",
+      "current_evidence": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle1.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_release_integrity.py"
+      ],
+      "meaning": "Source/config identity, model stop/uncertainty, saved completeness and fail-closed clinical manifest. Old provider inspection not declared equivalent; XP04 remains off."
+    },
+    {
+      "path": "tests/test_request_error_privacy.py",
+      "candidate_status": "diverged",
+      "october_sha256": "b47c43509aaf885d524afe13450c9943fdb29aa7a2df6d75af0bec7a1e2a3140",
+      "candidate_sha256": "847e8b6bd9cd69d342de2e03633194768d59653bc518eb943e82738777f5b68d",
+      "current_sha256": "ca49ee48d586daa186f33d4e48ec11dc1816e3883c46e7bf54cf37a1beac03a6",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "tests/test_second_reader.py",
+      "candidate_status": "diverged",
+      "october_sha256": "3dbca68ea0e721ea80c7087a9a491fc8d02e24fcc827e1b87e33a498625b6560",
+      "candidate_sha256": "fbeb6a6cacfae5008f90143b7a4ffb3af25ecc7bbd481e04cdd81ab08bfc3ecb",
+      "current_sha256": "fbeb6a6cacfae5008f90143b7a4ffb3af25ecc7bbd481e04cdd81ab08bfc3ecb",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t16_independent_long_document.py"
+      ],
+      "meaning": "T11/T16 source-instance/quote anchoring replaces category identity; legacy rule-level scoring stays historical/excluded. No model clinical approval."
+    },
+    {
+      "path": "tests/test_second_reader_silent.py",
+      "candidate_status": "diverged",
+      "october_sha256": "77c63a67cd5aa3d890114effd0361664d57049ebe1221617bf0394be4a8d4666",
+      "candidate_sha256": "0c7ac184636773023842214e15fca685dad98c73e9639bb84dac0b8c22e64abb",
+      "current_sha256": "2ef5eb254d4452c2d4c9676ad5f113a5e942f10f9a3b617c4ea015b2ab4184c9",
+      "disposition": "superseded_with_research_proof",
+      "current_evidence": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t16_independent_long_document.py"
+      ],
+      "meaning": "T11/T16 source-instance/quote anchoring replaces category identity; legacy rule-level scoring stays historical/excluded. No model clinical approval."
+    },
+    {
+      "path": "tests/test_vlm.py",
+      "candidate_status": "diverged",
+      "october_sha256": "7c4d04559aaf6e60b3c0e992f759717a6f36ec7607c4e4f08b8356893c210740",
+      "candidate_sha256": "93e270e63642b6a965e32c3056a09a015aa9b955788ec7d47353730539592b0e",
+      "current_sha256": "b26ccf6f01f39470018a46600d5233c899c9ca314fc1824102a546c8f9fe37ad",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "validation.html",
+      "candidate_status": "diverged",
+      "october_sha256": "7b1f1bd0c106518fcd727dee2579958eff67ec52fafc3a07221b1178e2c1eef2",
+      "candidate_sha256": "db1ad833ba0934cd9eab28a6a31b7b1c1886f1a33027c7e2e5e5ad05fc886af7",
+      "current_sha256": "db1ad833ba0934cd9eab28a6a31b7b1c1886f1a33027c7e2e5e5ad05fc886af7",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    },
+    {
+      "path": "version.json",
+      "candidate_status": "diverged",
+      "october_sha256": "f63e0d9476c95226ec7db64a9515c07453192c016b087eee1cb1baf9756a9765",
+      "candidate_sha256": "d12f1cc855f136ee1be75fcec5795ac443c6714ea125a48a6509eff62dae9ac2",
+      "current_sha256": "d12f1cc855f136ee1be75fcec5795ac443c6714ea125a48a6509eff62dae9ac2",
+      "disposition": "retained_provenance_not_release_authority",
+      "current_evidence": [
+        "docs/T20_TRACEABILITY.md",
+        "src/clinloop_engine/release_integrity.py"
+      ],
+      "meaning": "Documentation/build/review/test history retained with exact bytes; no stale approval/sign-off restored. Current manifests explicitly block clinical release."
+    },
+    {
+      "path": "worklist.html",
+      "candidate_status": "diverged",
+      "october_sha256": "57df310301bd863d5b08c67ef3ff6a73f0588503f45298668d1d5b74433f9d72",
+      "candidate_sha256": "3c36a343a1f47388e2b3cccb4444dba0da1b2aff140fa45acb59973caf6e07da",
+      "current_sha256": "3c36a343a1f47388e2b3cccb4444dba0da1b2aff140fa45acb59973caf6e07da",
+      "disposition": "retained_static_or_superseded_research_ui",
+      "current_evidence": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "tests/test_t19b_independent.py"
+      ],
+      "meaning": "Existing static UI remains historical demo; new instance UI/race/evidence controls in T10/T11/T15/T19B. Legacy clinical composition excluded, not claimed all-pages clinical approval."
+    }
+  ],
+  "historical_behaviors": [
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_pdf_over_page_limit_is_refused_before_extracting_a_partial_report",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_scanned_page_is_not_dropped_when_other_pages_have_text",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_scanned_page_without_ocr_is_explicitly_unavailable",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_selectable_header_does_not_hide_a_large_scanned_body",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_unreadable_ocr_page_is_not_a_successful_empty_page",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_report_text_after_4000_characters_is_preserved",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_repeated_impressions_and_recommendations_are_not_silently_lost",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_findings_are_preserved_even_when_impression_is_short",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_unusually_long_document_is_refused_instead_of_truncated",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_large_pdf_raster_is_refused_before_rendering",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_multipage_image_is_refused_instead_of_reading_first_frame_only",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_ocr_has_a_timeout_for_both_text_and_confidence",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_ocr_upscaling_cannot_allocate_unbounded_pixels",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_duplicate_sections_cannot_be_marked_confirmed_without_retaining_review_warning",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_leap_day_does_not_crash_date_finding",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_parser_refusals_are_controlled_422_responses_without_patient_text",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_calendar_invalid_report_date_is_rejected_before_storing",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_document_ingestion_safety.py::test_calendar_invalid_note_date_is_rejected_before_storing",
+      "historical_source_sha256": "d63c223de694c4f55c98490d64267e5c9d19b2f01ffd4a75f2b2c1eb50c57be0",
+      "disposition": "superseded_with_research_proof",
+      "verification_paths": [
+        "tests/test_t03_document_preservation.py",
+        "tests/test_t03_page_accounting.py",
+        "tests/test_document_completeness.py",
+        "tests/test_t15_source_envelope.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_cloud_name_is_rejected_without_any_request",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "legacy_provider_excluded_current_guards_retained",
+      "verification_paths": [
+        "tests/test_local_llm_guards.py",
+        "docs/ADR_T20_RELEASE_INTEGRITY.md"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_inspection_sends_only_model_name_and_never_follows_a_redirect",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "legacy_provider_excluded_current_guards_retained",
+      "verification_paths": [
+        "tests/test_local_llm_guards.py",
+        "docs/ADR_T20_RELEASE_INTEGRITY.md"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_unavailable_malformed_remote_and_wrong_capability_metadata_are_rejected",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_failed_inspection_sends_neither_report_context_nor_an_image",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "legacy_provider_excluded_current_guards_retained",
+      "verification_paths": [
+        "tests/test_local_llm_guards.py",
+        "docs/ADR_T20_RELEASE_INTEGRITY.md"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_inspection_failures_do_not_echo_private_exception_text",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "legacy_provider_excluded_current_guards_retained",
+      "verification_paths": [
+        "tests/test_local_llm_guards.py",
+        "docs/ADR_T20_RELEASE_INTEGRITY.md"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_generation_remains_available_after_valid_local_inspection",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "legacy_provider_excluded_current_guards_retained",
+      "verification_paths": [
+        "tests/test_local_llm_guards.py",
+        "docs/ADR_T20_RELEASE_INTEGRITY.md"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_prompt_preserves_uncertainty_instead_of_asking_for_a_negative",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_unfinished_wrong_model_and_truncated_ollama_results_are_unavailable",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_model_transport_safety.py::test_openai_compatible_output_needs_a_completed_response",
+      "historical_source_sha256": "1ef50b2bedbb758aeb1d68da7eef73ca1d247ce686b08c7b3e68329b0c271922",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_long_or_empty_report_is_not_silently_read_as_normal",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_unverifiable_answers_abstain_instead_of_becoming_clean_reads",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_model_errors_are_generic_and_do_not_echo_private_exception_text",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_an_unfinished_model_answer_cannot_be_a_successful_read",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_partial_read_preserves_verified_items_and_exposes_incompleteness",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_two_distinct_findings_survive_the_same_category",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_instance_research_proof",
+      "verification_paths": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t11_store_independent.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_empty_valid_model_array_is_distinct_from_verification_failure",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_json_braces_and_escaped_quotes_inside_strings_are_not_structural",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_saved_output_is_reverified_without_claiming_a_new_model_read",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_silent_review_stores_two_items_and_deduplicates_repeated_reads",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_instance_research_proof",
+      "verification_paths": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t11_store_independent.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_previous_policy_cache_does_not_bypass_new_verification",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_instance_research_proof",
+      "verification_paths": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t11_store_independent.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_rejected_partial_answer_remains_retryable",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_instance_research_proof",
+      "verification_paths": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t11_store_independent.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_unrelated_scan_does_not_close_a_model_review",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_instance_research_proof",
+      "verification_paths": [
+        "tests/test_t11_independent.py",
+        "tests/test_t11_cache_hardening.py",
+        "tests/test_t11_store_independent.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_public_endpoint_is_refused_before_sending_a_prompt",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "release_excluded_no_equivalence_claim",
+      "verification_paths": [
+        "src/clinloop_engine/api.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_security_recovery.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_redirects_are_not_followed_and_errors_do_not_echo_request_context",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_incomplete_or_different_model_responses_cannot_be_success",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "superseded_with_bounded_proof",
+      "verification_paths": [
+        "tests/test_t20_independent.py",
+        "tests/test_t20_independent_cycle2.py",
+        "tests/test_t20_security_recovery.py",
+        "tests/test_t16_processing_safety.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_status_never_claims_air_gap_or_measured_zero_egress",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "release_excluded_no_equivalence_claim",
+      "verification_paths": [
+        "src/clinloop_engine/api.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_security_recovery.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_prototype_evidence_is_explicitly_unavailable",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "release_excluded_no_equivalence_claim",
+      "verification_paths": [
+        "src/clinloop_engine/api.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_security_recovery.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_safety_review.py::test_agent_errors_never_echo_or_log_private_exception_text",
+      "historical_source_sha256": "aa11489c968151c47f1a3476f136aeb28ee099ff4c49ac1ba1a20bbdd41cb4cd",
+      "disposition": "release_excluded_no_equivalence_claim",
+      "verification_paths": [
+        "src/clinloop_engine/api.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json",
+        "tests/test_t20_security_recovery.py"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    },
+    {
+      "historical_test": "tests/test_report_page_races.py::test_late_responses_and_failed_loads_cannot_leave_stale_report_context",
+      "historical_source_sha256": "b61afd98da6783ae2436ccfe948a211e2bd82a5cbece54288ca3ef014c3b053a",
+      "disposition": "legacy_page_excluded_instance_ui_successor",
+      "verification_paths": [
+        "tests/test_t11_review_ui.py",
+        "tests/test_t15_javascript.py",
+        "docs/T19B_AUTHORIZATION_MATRIX.json"
+      ],
+      "clinical_or_external_equivalence_claim": false
+    }
+  ],
+  "pending_exclusions": [
+    "XP01",
+    "XP02",
+    "XP03",
+    "XP04",
+    "XP05",
+    "XP06",
+    "XP07",
+    "XP08",
+    "XP09",
+    "XP10",
+    "XP11"
+  ],
+  "exclusions_approved": false,
+  "clinical_use_authorized": false,
+  "limitation": "Explicit disposition/traceability, not wholesale proof of equivalence of older unqualified interfaces or copied medical approval."
+}

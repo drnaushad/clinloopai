@@ -1,0 +1,129 @@
+{
+  "schema": "clinloop.t16.engineering-acceptance.v1",
+  "recorded_at": "2026-12-03T07:08:44.736762+00:00",
+  "baseline": "e67130d06348099bb19cb6d6c0f996b2565f8a50",
+  "implementation_commit": "15231863b582f964fa1b14bf1b2be9ab2764a824",
+  "workspace": "$WORKSPACE/clinloopai-phase1b-t16-20261203",
+  "branch": "feature/phase1b-t16-long-document-20261203",
+  "tested_source_sha256": "1c921476945821e0acbee9c97921af5a610686e656d1964b03233753e716227a",
+  "bounded_engineering_acceptance": true,
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "authorizes_closure": false,
+  "t17_started": false,
+  "verification": {
+    "locked_container": {
+      "passed": 2597,
+      "skipped": 117,
+      "warnings": 3,
+      "subtests_passed": 334,
+      "log": "locked-accepted-run.txt",
+      "junit": "full-suite.xml",
+      "locked_versions_verified": 102,
+      "image": "sha256:7ec614f9248949fc6d3ff7f87db429a7db1a13df4dee7d3c15234cf458cb348d"
+    },
+    "exact_host_complement": {
+      "passed": 116,
+      "log": "host-run.txt",
+      "junit": "host-supplement.xml"
+    },
+    "combined_passed": 2713,
+    "new_t16_tests": 72,
+    "optional_unavailable": [
+      "torchxrayvision"
+    ],
+    "historical_benchmark": {
+      "exit": 0,
+      "samples": 93,
+      "split": {
+        "seed": 42,
+        "requested_test_group_fraction": 0.3,
+        "train_examples": 207,
+        "test_examples": 93,
+        "train_patients": 207,
+        "test_patients": 93,
+        "train_connected_groups": 202,
+        "test_connected_groups": 87,
+        "patient_overlap": 0,
+        "exact_predictor_overlap": 0,
+        "limits": "Exact predictor grouping does not establish template, site, language or external-cohort independence"
+      },
+      "result": "final-historical-benchmark-results/benchmark_results.json"
+    },
+    "independent_final_review": "t16-independent-session-final-review.json",
+    "independent_focused_passed": 54,
+    "mutations": {
+      "assertion_killed": 6,
+      "assertion_failures": 15,
+      "errors": 0,
+      "receipt": "t16-independent-session-mutation-results.json"
+    }
+  },
+  "scientific_results": {
+    "cohort": "10 synthetic development cases:6 independently frozen,4 root-authored wrapped-action RED references",
+    "actual_deterministic_extraction": true,
+    "actual_llm_inference": false,
+    "action_fact_baseline_tp_fp_fn": [
+      6,
+      4,
+      4
+    ],
+    "action_fact_candidate_tp_fp_fn": [
+      10,
+      0,
+      0
+    ],
+    "strict_documentary_baseline_tp_fp_fn": [
+      3,
+      2,
+      4
+    ],
+    "strict_documentary_candidate_tp_fp_fn": [
+      5,
+      2,
+      2
+    ],
+    "two_ambiguous_target_cases_uncredited": true,
+    "closure_evaluation_denominator": 0,
+    "patient_clusters": 1,
+    "cluster_intervals": "unavailable",
+    "results": "scientific-summary.json",
+    "reference_integrity": "final-reference-integrity.json",
+    "source_grounded_error_ledgers": [
+      "action_assertion_facts/evaluation.json",
+      "strict_documentary_obligations/evaluation.json"
+    ]
+  },
+  "workloads": "bounded-workload-measurements.json",
+  "traceability": "requirement-test-traceability.json",
+  "preservation": {
+    "protected_workspaces": 18,
+    "tracked_fingerprints": 11733,
+    "prior_evidence_checked": 8079,
+    "existing_tests_fixture_files_unchanged": 259,
+    "errors": []
+  },
+  "human_review_packet": "exact-source-human-review-packet.json",
+  "human_review_status": "exact-source-human-review-status.json",
+  "limits_and_pending_reviews": [
+    "Research-only offline deterministic breast extraction; no generic all-report medical interpretation.",
+    "Whole source <=120000 UTF8 bytes,<=20 units,<=128 chunks; per chunk<=6000 bytes and conservative model budget.",
+    "No enabled long-document LLM/tokenizer configuration; actual inference/tokenizer fidelity and model qualification pending. Mock transport tests do not qualify a model.",
+    "Gateway exposes authenticated local planning only; public/provider UI6000-byte refusal remains.",
+    "Source document completeness remains unknown even when processing coverage is complete.",
+    "Conflicting native/OCR, incomplete source, privacy markers or ambiguous identity abstain/refuse rather than invent evidence.",
+    "Synthetic development metrics do not establish clinical accuracy, benefit or hospital readiness.",
+    "Independent bilingual clinician, privacy/security, statistical/institutional validation and T18/T19 authorization pending.",
+    "One optional unavailable imaging package and three pre-existing deprecation warnings; no downloads."
+  ],
+  "failed_attempts_preserved": [
+    "pre-spawn-acceptance/",
+    "pre-session-acceptance/",
+    "t16-measure-attempt1.log"
+  ],
+  "restrictions_observed": [
+    "No real records, credentials, paid calls, downloads, push, merge, deployment, shared migration/restart or clinical activation.",
+    "No old tests, fixtures, reference expectations or resource limits weakened."
+  ],
+  "evidence_root": "$WORKSPACE/phase1b-t16-20261203-evidence"
+}

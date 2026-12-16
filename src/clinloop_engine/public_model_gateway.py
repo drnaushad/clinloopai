@@ -101,7 +101,8 @@ def reports():
 def report(case_id: str):
     c = _case(case_id)
     rules = reader.rules_for(c)
-    saved = dict(c["saved_reading"], items=reader.compare(rules, c["saved_reading"]["items"]))
+    verified = reader.verified_saved_reading(c)
+    saved = dict(verified, items=reader.compare(rules, verified["items"]))
     return {**{k: c[k] for k in ("id", "title", "date", "language", "patient", "text", "teaches")},
             "rules": rules, "model_reading": saved, "model": reader.catalog()["model"]}
 
@@ -123,6 +124,8 @@ async def live(case_id: str, request: Request, model: str = "medgemma:27b"):
         out = await run_in_threadpool(reader.live_read, c, visitor, model=selected)
     except reader.Busy:
         raise HTTPException(429, "The model is busy or your demo quota is reached. Try later.")
+    except Exception:
+        raise HTTPException(503, "The local model is temporarily unavailable. Use the saved reading.") from None
     if not out.get("available"):
         raise HTTPException(503, "The local model is temporarily unavailable. Use the saved reading.")
     out["items"] = reader.compare(reader.rules_for(c), out["items"])

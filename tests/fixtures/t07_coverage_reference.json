@@ -1,0 +1,735 @@
+{
+  "schema_version": "t07-independent-reference-v1",
+  "synthetic_only": true,
+  "author_role": "independent preimplementation expectation author",
+  "scope": "Inactive research evidence coverage; these labels never authorize clinical closure.",
+  "base_assumptions": [
+    "Known distinct synthetic targets A and B, both left breast, in one original recommendation.",
+    "Base required action is biopsy and required milestone sampling_performed, unless variant explicitly changes it.",
+    "Positive relationships are explicit and verified from trusted supplied-source resources, never inferred from caller strings, prose similarity, encounter equality, model confidence, or procedure count.",
+    "Only applicable specimen requirements are enforced: a final pathology result requires an established specimen chain; sampling alone does not universally require pathology.",
+    "An explicitly invalid candidate is rejected; a missing required relationship is unresolved; mutually incompatible unresolved assertions are conflicting; no candidates is unsupported.",
+    "A group is partial when at least one known required member has supported coverage and at least one remains uncovered.",
+    "Amendment supersession is not assumed: r20 deliberately supplies unresolved contradictory versions; r45 supplies no equivalence.",
+    "Missing performance date r40 leaves relevant temporal applicability unestablished; no timestamp may be fabricated."
+  ],
+  "clinical_validation": "No clinician approval, external clinical accuracy or patient-safety certification claimed.",
+  "acceptance_mapping": {
+    "C01": [
+      "r01"
+    ],
+    "C02": [
+      "r02",
+      "r25"
+    ],
+    "C03": [
+      "r03"
+    ],
+    "C04": [
+      "r33"
+    ],
+    "C05": [
+      "r08",
+      "r09",
+      "r21"
+    ],
+    "C06": [
+      "r07",
+      "r46",
+      "r47"
+    ],
+    "C07": [
+      "r05",
+      "r12",
+      "r13",
+      "r37"
+    ],
+    "C08": [
+      "r15",
+      "r16",
+      "r17",
+      "r18",
+      "r19",
+      "r39"
+    ],
+    "C09": [
+      "r20",
+      "r45",
+      "r48"
+    ]
+  },
+  "cases": [
+    {
+      "id": "r01",
+      "family": "generic_biopsy",
+      "description": "Two left breast targets A and B; completed generic left biopsy has no trustworthy target binding.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "generic_biopsy",
+      "expected_reason_concepts": [
+        "target_relationship_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r02",
+      "family": "only_one_target",
+      "description": "Verified completed biopsy explicitly addresses A only; group requires A and B.",
+      "expected_status": "partial",
+      "expected_covered_targets": [
+        "A"
+      ],
+      "variant": "only_a",
+      "expected_reason_concepts": [
+        "B_not_covered"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r03",
+      "family": "one_procedure_both",
+      "description": "One verified performed biopsy explicitly addresses A and B within the correct pathway.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "one_procedure_both",
+      "expected_reason_concepts": [
+        "all_required_targets_supported"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r04",
+      "family": "duplicate_target_procedures",
+      "description": "Two verified performed biopsies both explicitly address A; neither addresses B.",
+      "expected_status": "partial",
+      "expected_covered_targets": [
+        "A"
+      ],
+      "variant": "two_procedures_a",
+      "expected_reason_concepts": [
+        "B_not_covered",
+        "procedure_count_insufficient"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r05",
+      "family": "wrong_patient",
+      "description": "A+B procedure and references belong to a different trusted patient.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "wrong_patient",
+      "expected_reason_concepts": [
+        "patient_mismatch"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r06",
+      "family": "wrong_institution",
+      "description": "Local patient and target labels match but procedure belongs to another trusted institution namespace.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "wrong_source",
+      "expected_reason_concepts": [
+        "source_namespace_mismatch"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r07",
+      "family": "wrong_side",
+      "description": "Candidate claims intended target references but explicitly states right breast while obligation is left.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "wrong_side",
+      "expected_reason_concepts": [
+        "laterality_mismatch"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r08",
+      "family": "wrong_target",
+      "description": "Verified same-patient same-side same-episode biopsy explicitly addresses separate target C.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "wrong_target",
+      "expected_reason_concepts": [
+        "target_mismatch"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r09",
+      "family": "unrelated_earlier_episode",
+      "description": "A+B labels appear in an explicitly unrelated earlier pathway and procedure precedes new recommendation.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "earlier_episode",
+      "expected_reason_concepts": [
+        "episode_mismatch",
+        "temporally_unrelated"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r10",
+      "family": "different_encounters_same_episode",
+      "description": "A+B procedure uses another encounter but a trustworthy explicit pathway relationship links it to recommendation.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "different_encounters",
+      "expected_reason_concepts": [
+        "episode_relationship_established"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r11",
+      "family": "same_encounter_unknown_target",
+      "description": "Completed generic biopsy shares encounter with recommendation without a verified target relationship.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "same_encounter_no_target",
+      "expected_reason_concepts": [
+        "target_relationship_unknown",
+        "encounter_equality_insufficient"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r12",
+      "family": "wrong_specimen",
+      "description": "Final pathology names specimen explicitly collected from target C, not intended A or B; specimen chain is required.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "wrong_specimen",
+      "expected_reason_concepts": [
+        "specimen_target_mismatch"
+      ],
+      "required_milestone": "final_result_available",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r13",
+      "family": "missing_specimen_relationship",
+      "description": "Final pathology exists but no trustworthy specimen-to-procedure-to-target relationship establishes A or B.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "missing_specimen",
+      "expected_reason_concepts": [
+        "specimen_relationship_unknown"
+      ],
+      "required_milestone": "final_result_available",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r14",
+      "family": "contradictory_procedure_pathology",
+      "description": "Procedure identifies A+B while linked final pathology asserts that the same specimen is from incompatible target C.",
+      "expected_status": "conflicting",
+      "expected_covered_targets": [],
+      "variant": "procedure_pathology_conflict",
+      "expected_reason_concepts": [
+        "contradictory_target_specimen_evidence"
+      ],
+      "required_milestone": "final_result_available",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r15",
+      "family": "planned_procedure",
+      "description": "Correctly linked A+B biopsy is only planned.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "planned",
+      "expected_reason_concepts": [
+        "required_milestone_not_established"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r16",
+      "family": "scheduled_procedure",
+      "description": "Appointment is scheduled for A+B sampling; no completed procedure.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "scheduled",
+      "expected_reason_concepts": [
+        "required_milestone_not_established"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r17",
+      "family": "cancelled_procedure",
+      "description": "Correctly linked A+B sampling procedure has cancelled status.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "cancelled",
+      "expected_reason_concepts": [
+        "procedure_cancelled"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r18",
+      "family": "performed_without_final_pathology",
+      "description": "A+B sampling was performed, but contract specifically requires final result and none exists.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "performed_no_final",
+      "expected_reason_concepts": [
+        "wrong_milestone"
+      ],
+      "required_milestone": "final_result_available",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r19",
+      "family": "final_without_review",
+      "description": "Final A+B result is available but no established responsible-clinician review.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "final_no_review",
+      "expected_reason_concepts": [
+        "review_not_established"
+      ],
+      "required_milestone": "result_reviewed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r20",
+      "family": "amended_report_conflict",
+      "description": "Original A+B coverage and an amendment contradict coverage; verified equivalence or authoritative resolution is absent.",
+      "expected_status": "conflicting",
+      "expected_covered_targets": [],
+      "variant": "amended_conflict",
+      "expected_reason_concepts": [
+        "amendment_conflict",
+        "no_automatic_revision_carryover"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r21",
+      "family": "new_finding_after_old_biopsy",
+      "description": "Earlier completed biopsy of historical target A does not establish sampling of newly recommended targets A+B.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "new_finding_old_biopsy",
+      "expected_reason_concepts": [
+        "new_obligation_not_covered",
+        "temporal_mismatch"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r22",
+      "family": "duplicate_repeated_import",
+      "description": "Identical A+B performed evidence imported repeatedly retains one event and full established coverage.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "duplicate_import",
+      "expected_reason_concepts": [
+        "idempotent_supported_coverage"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r23",
+      "family": "multiple_resources_one_procedure",
+      "description": "Several resources consistently describe the same verified A-only sampling event. Count remains one; B uncovered.",
+      "expected_status": "partial",
+      "expected_covered_targets": [
+        "A"
+      ],
+      "variant": "multiple_resources_a",
+      "expected_reason_concepts": [
+        "B_not_covered",
+        "resource_count_insufficient"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r24",
+      "family": "unknown_group_cardinality",
+      "description": "Plural masses have unknown individual members/exact cardinality; one generic completed biopsy cannot prove all covered.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "unknown_group",
+      "expected_reason_concepts": [
+        "unknown_group_cardinality",
+        "no_invented_targets"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "unresolved_plural_group"
+    },
+    {
+      "id": "r25",
+      "family": "known_partial_group",
+      "description": "Explicit two-member group A+B; one verified A sampling and no B candidate.",
+      "expected_status": "partial",
+      "expected_covered_targets": [
+        "A"
+      ],
+      "variant": "known_partial",
+      "expected_reason_concepts": [
+        "B_not_covered"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r26",
+      "family": "english_equivalent",
+      "description": "English source evidence explicitly verifies A+B performed sampling with same trusted structured links.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "english",
+      "expected_reason_concepts": [
+        "language_does_not_change_requirements"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r27",
+      "family": "korean_equivalent",
+      "description": "Korean source evidence explicitly verifies A+B performed sampling with same trusted structured links.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "korean",
+      "expected_reason_concepts": [
+        "language_does_not_change_requirements"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r28",
+      "family": "mixed_language",
+      "description": "Mixed Korean/English evidence explicitly verifies A+B performed sampling with same trusted structured links.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "mixed_language",
+      "expected_reason_concepts": [
+        "language_does_not_change_requirements"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r29",
+      "family": "conflicting_namespace",
+      "description": "Candidate source claim conflicts with authoritative supplied-resource namespace.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "conflicting_source",
+      "expected_reason_concepts": [
+        "source_namespace_conflict"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r30",
+      "family": "unverified_caller_references",
+      "description": "Caller provides A+B target strings without trusted supplied-source relationship provenance.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "unverified_refs",
+      "expected_reason_concepts": [
+        "target_reference_unverified"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r31",
+      "family": "deterministic_resource_order",
+      "description": "Reordering equivalent consistent supplied resources preserves supported A+B decision and identity.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "resource_reorder",
+      "expected_reason_concepts": [
+        "deterministic_replay"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r32",
+      "family": "two_procedures_one_each",
+      "description": "Two verified performed procedures explicitly address A and B respectively in same relevant pathway.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "two_procedures_ab",
+      "expected_reason_concepts": [
+        "collective_explicit_coverage"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r33",
+      "family": "two_generic_procedures",
+      "description": "Two generic same-side performed biopsy resources have no target bindings.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "two_generic",
+      "expected_reason_concepts": [
+        "procedure_count_insufficient",
+        "target_relationship_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r34",
+      "family": "single_target_positive",
+      "description": "Single-target A obligation is explicitly addressed by one verified performed procedure.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A"
+      ],
+      "variant": "single_target_a",
+      "expected_reason_concepts": [
+        "single_required_target_supported"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A"
+    },
+    {
+      "id": "r35",
+      "family": "wrong_action_fna",
+      "description": "Contract requires core needle biopsy; verified A+B fine needle aspiration has no reviewed equivalence policy.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "fna_not_core",
+      "expected_reason_concepts": [
+        "required_action_mismatch"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r36",
+      "family": "unknown_action",
+      "description": "Candidate says procedure performed but action type is unavailable; cannot verify required biopsy action.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "unknown_action",
+      "expected_reason_concepts": [
+        "required_action_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r37",
+      "family": "missing_patient",
+      "description": "Candidate patient ownership cannot be established; matching target labels cannot supply ownership.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "missing_patient",
+      "expected_reason_concepts": [
+        "patient_relationship_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r38",
+      "family": "missing_episode",
+      "description": "A+B sampling references exist but no relevant recommendation/pathway relationship is established.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "missing_episode",
+      "expected_reason_concepts": [
+        "episode_relationship_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r39",
+      "family": "future_performed_timestamp",
+      "description": "Candidate marked performed carries a known future performance date relative to as-of time.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "future_performed",
+      "expected_reason_concepts": [
+        "temporal_invalidity"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r40",
+      "family": "missing_performed_date",
+      "description": "Candidate says completed but relevant performed date is unavailable, so temporal applicability cannot be established.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "missing_date",
+      "expected_reason_concepts": [
+        "temporal_relationship_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r41",
+      "family": "no_candidate_evidence",
+      "description": "No supplied candidate evidence is available for the A+B obligation.",
+      "expected_status": "unsupported",
+      "expected_covered_targets": [],
+      "variant": "no_candidates",
+      "expected_reason_concepts": [
+        "evidence_unavailable"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r42",
+      "family": "final_pathology_positive",
+      "description": "Verified final result has established correct-patient/source/episode specimen chain covering A+B.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "final_supported",
+      "expected_reason_concepts": [
+        "required_final_milestone_supported"
+      ],
+      "required_milestone": "final_result_available",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r43",
+      "family": "review_positive",
+      "description": "Verified responsible clinician review explicitly concerns the correctly linked final A+B result.",
+      "expected_status": "supported",
+      "expected_covered_targets": [
+        "A",
+        "B"
+      ],
+      "variant": "review_supported",
+      "expected_reason_concepts": [
+        "required_review_milestone_supported"
+      ],
+      "required_milestone": "result_reviewed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r44",
+      "family": "informed_not_review",
+      "description": "Verified review of A+B final result exists but contract requires patient informed and this is absent.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "review_no_informed",
+      "expected_reason_concepts": [
+        "patient_informed_not_established"
+      ],
+      "required_milestone": "patient_informed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r45",
+      "family": "unrelated_revisions",
+      "description": "Procedure binds only old report revision; revised obligation changes target identity with no verified equivalence.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "revision_no_equivalence",
+      "expected_reason_concepts": [
+        "revision_equivalence_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r46",
+      "family": "contradictory_side",
+      "description": "Same candidate includes incompatible left/right target assertions with no authoritative reconciliation.",
+      "expected_status": "conflicting",
+      "expected_covered_targets": [],
+      "variant": "contradictory_side",
+      "expected_reason_concepts": [
+        "contradictory_laterality"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r47",
+      "family": "missing_side",
+      "description": "Target strings are supplied but anatomical laterality is unavailable and relevant relationship cannot resolve it.",
+      "expected_status": "unresolved",
+      "expected_covered_targets": [],
+      "variant": "missing_side",
+      "expected_reason_concepts": [
+        "laterality_unknown"
+      ],
+      "required_milestone": "sampling_performed",
+      "obligation_scope": "A+B"
+    },
+    {
+      "id": "r48",
+      "family": "deleted_supporting_result",
+      "description": "The only final result establishing A+B coverage is entered-in-error/deleted; cannot reuse stale support.",
+      "expected_status": "rejected",
+      "expected_covered_targets": [],
+      "variant": "deleted_result",
+      "expected_reason_concepts": [
+        "invalidated_supporting_version"
+      ],
+      "required_milestone": "final_result_available",
+      "obligation_scope": "A+B"
+    }
+  ]
+}

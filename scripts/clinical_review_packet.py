@@ -8,10 +8,21 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict
 
-CLINICAL = {'clinical_ontology.py', 'radiology.py', 'fhir_ingest.py', 'motifs.py',
+CLINICAL = {'span_alignment.py', 'span_selection.py', 'target_intelligence.py', 'quote_locator.py', 'clinical_study.py', 'prepare_clinical_study.py', 'imaging_ai.py', 'demo_reader.py', 'public_model_gateway.py', 'patient_outreach_agent.py', 'release_integrity.py', 'clinical_ontology.py', 'radiology.py', 'fhir_ingest.py', 'motifs.py',
             'guideline_reports.py', 'fhir_sync.py', 'note_reader.py', 'ecg.py', 'outreach.py',
             'basis.py', 'loop_detector.py', 'temporal_hypergraph.py',
-            'governance.py', 'second_reader.py'}
+            'governance.py', 'second_reader.py', 'closure_scope.py', 'risk_scorer.py',
+            'model_json.py', 'research_file_import.py', 'research_report_gateway.py',
+            'source_identity.py', 'bulk_fhir.py', 'loop_store.py', 'clinical_api.py', 'fhir_folder.py',
+            'imaging_api.py', 'imaging_scanner.py', 'patient_graph.py', 'cds_hooks.py',
+            'clinical_identity.py', 'obligation_instances.py', 'clinical_contract_codec.py',
+            'breast_extraction.py', 'breast_fhir.py', 'evaluate_t06_synthetic_extraction.py',
+            'coverage_context.py', 'clinical_coverage.py', 'evaluate_t07_coverage.py',
+            'research_graph.py', 'research_pipeline.py', 'evaluate_t08_graph.py',
+            'instance_store.py', 'instance_migration.py', 'research_worklist.py',
+            'research_preview.py', 'research_second_reader.py', 'worklist.js',
+            'instance_accuracy.py', 'evaluate_instance_accuracy.py',
+            'reference_integrity.py', 'reference_study.py', 'breast_semantics.py', 'report_text.py', 'document_sources.py', 'document_reader.py', 'source_envelope.py', 'document_provenance.py', 'long_document.py', 'safe_clinical_text.py', 'epic_profile.py', 'source_lifecycle.py', 'authorization.py', 'principal_auth.py', 'authorized_api.py', 'authorized_sources.py'}
 
 
 class ReviewError(ValueError):
@@ -38,7 +49,7 @@ def build(root: Path, base: str) -> Dict[str, Any]:
     rows = []
     for name in sorted(changed | untracked):
         path = Path(name)
-        if path.parts[0] not in {'src', 'js', 'scripts'} or path.suffix not in {'.py', '.js', '.cjs'}:
+        if path.parts[0] not in {'src', 'js', 'scripts', 'research'} or path.suffix not in {'.py', '.js', '.cjs'}:
             continue
         target = root / path
         if not target.resolve().is_relative_to(root):

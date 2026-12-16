@@ -1,0 +1,20 @@
+{
+  "T14": "bounded synthetic engineering complete",
+  "implementation": "b241267b59039c30233431ce1af6fd35b2dc7f16",
+  "roadmap": {
+    "plan.md": {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/plan.md",
+      "before_sha256": "fc8ba50da9749f295f7e40548315fdc62403a94ccb54beee77531236572905ba",
+      "sha256": "f584f96d2fdb76384fd38ffa9ff5e0ef8be49b867ceb7b2f1b1ef6c5efb546f6",
+      "change": "Prepend T14 checkpoint; mark three T14 acceptance boxes and add T14 note in todo; all other prior content preserved."
+    },
+    "todo.md": {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/todo.md",
+      "before_sha256": "b7bb0d62a0c4d38dc7ff3a7d195f5fdff8f375e4373b69045682d1bd9a435a0f",
+      "sha256": "c39bf4a4216e1e481f51d31d44a61163edda721cc1cfcdaa0b9c7ec05131aa6d",
+      "change": "Prepend T14 checkpoint; mark three T14 acceptance boxes and add T14 note in todo; all other prior content preserved."
+    }
+  },
+  "clinical_use_authorized": false,
+  "next_task": "T15 requires separate approval"
+}

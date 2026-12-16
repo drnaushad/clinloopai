@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "task": "T15 complete-document evidence bounded engineering acceptance",
+  "status": "accepted_bounded_synthetic_engineering",
+  "baseline": "c0ace097151eb4211f1036b70dfdd815f304acef",
+  "T03_gate_commit": "485e2bdd3389748f975a7be44a6cdc46d7a589d9",
+  "T03_gate_receipt_sha256": "2693f12c16c8370e2aa09686073b44b239c091d69fdd589114793f0ef113eb1c",
+  "implementation_commit": "bc865cb559aa71d11db5848dad320dec8cf1b99f",
+  "branch": "feature/phase1b-t03-t15-document-evidence-20261203",
+  "tested_source_sha256": "a1ce0dacbc3f40a2bd6bcc3f7fe11defd9855ecf4a2f045e828243263b9febaa",
+  "completed_utc": "2026-12-03T06:24:56.137647+00:00",
+  "tests": {
+    "locked_passed": 2525,
+    "exact_host_complement_passed": 116,
+    "distinct_main_passed": 2641,
+    "subtests_passed": 334,
+    "T03_added_main": 59,
+    "T15_added_main": 94,
+    "node_individual_cases": 15,
+    "optional_unavailable": [
+      {
+        "classname": "tests.test_imaging.TestDicomAnalysis",
+        "name": "test_torchxrayvision_if_installed",
+        "time": "0.001"
+      }
+    ],
+    "failures": 0,
+    "locked_dependency_matches": 102
+  },
+  "mutations": {
+    "independently_designed_core_detected": 6,
+    "root_gateway_ui_detected": 3,
+    "total": 9,
+    "credited_execution_errors": 0,
+    "receipts": [
+      "t15-accepted-source-mutations.json",
+      "t15-gateway-ui-mutations.json"
+    ]
+  },
+  "actual_extraction": "t15-actual-measurements.json",
+  "browser_runtime": "t15-browser-results.json",
+  "historical_benchmark": "t15-historical-benchmark.txt",
+  "preservation": "preservation-final.json",
+  "traceability": "requirement-test-traceability.json",
+  "exact_source_review": "t15-exact-source-review.json",
+  "human_review_status": {
+    "status": "PENDING_HUMAN_REVIEW",
+    "files": 11,
+    "approved": 0,
+    "pending": 11,
+    "changes_requested": 0,
+    "clinical_use_authorized": false,
+    "runtime_rule_signoffs_created": false,
+    "qualification_check": "Attestations and reference presence checked; identity, qualifications and independence require external human verification"
+  },
+  "clinical_use_authorized": false,
+  "T16_started": false,
+  "engineering_blockers": [],
+  "limitations": [
+    "Synthetic representation/provenance engineering only, not clinical accuracy.",
+    "Actual Korean OCR quality and clinical/privacy/institutional approvals pending.",
+    "Independent core review completed; final scalar-confidence delta and gateway/UI source reviewed by root; additional independent exact-source gateway review unavailable after reviewer usage limit.",
+    "Typed/direct small UTF-8 source retains the existing manual-source workflow; no fabricated binary envelope or source authentication is claimed.",
+    "Gateway originals persist only in bounded personal process memory; eviction/restart requires reimport.",
+    "Unknown physical source completeness cannot be established without external evidence."
+  ],
+  "evidence_root": "$WORKSPACE/phase1b-t03-t15-20261203-evidence"
+}

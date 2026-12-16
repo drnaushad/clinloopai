@@ -119,6 +119,7 @@ class SMARTBackendAuth(requests.auth.AuthBase):
         self._lock = threading.Lock()
         self._token: Optional[str] = None
         self._expires_at = 0.0
+        self._granted_scopes = None
         self._config: Optional[Dict[str, Any]] = None
 
     # ── discovery ─────────────────────────────────────────────────────────────
@@ -250,6 +251,11 @@ class SMARTBackendAuth(requests.auth.AuthBase):
                         or isinstance(lifetime, bool) or not isinstance(lifetime, (int, float, str))
                         or not isinstance(token_type, str) or token_type.lower() != "bearer"):
                     raise ValueError()
+                granted = body.get("scope")
+                if granted is not None and (not isinstance(granted, str) or len(granted) > 16384
+                        or not granted.isascii() or any(ord(c) < 32 or ord(c) > 126 for c in granted)):
+                    raise ValueError()
+                granted_scopes = tuple(granted.split()) if granted is not None else None
                 lifetime = float(lifetime)
                 deadline = time.time() + lifetime
                 if lifetime <= 0 or not math.isfinite(lifetime) or not math.isfinite(deadline):
@@ -259,9 +265,15 @@ class SMARTBackendAuth(requests.auth.AuthBase):
         finally:
             r.close()
         self._token = token
+        self._granted_scopes = granted_scopes
         self._expires_at = deadline
         # Even scope/expiry fields can contain source data from a broken server.
         logger.info("FHIR access token obtained")
+
+    @property
+    def granted_scopes(self):
+        """Exact token-response grants, or unknown; never inferred from request."""
+        return self._granted_scopes
 
     def token(self) -> str:
         with self._lock:
@@ -272,6 +284,7 @@ class SMARTBackendAuth(requests.auth.AuthBase):
     def invalidate(self) -> None:
         with self._lock:
             self._token = None
+            self._granted_scopes = None
 
     def __call__(self, r):
         r.headers["Authorization"] = f"Bearer {self.token()}"

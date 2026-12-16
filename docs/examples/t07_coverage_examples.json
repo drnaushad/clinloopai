@@ -1,0 +1,983 @@
+{
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "examples": [
+    {
+      "id": "r01",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-8744fb7c66b7338ab238e31073f0352580266ca5b6c5f1bfe8d53b03cee60d61",
+        "status": "unresolved",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "sampling_performed",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [],
+        "missing_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "reasons": [
+          "required_relationship_unestablished"
+        ],
+        "context_id": "ded9e62c91db8317380b2b3b09778162ded0644f072fff91d3a46829cd13395f",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-d1dcf4e853a899c4c77926e520e7ec92765f02131ea34894cf284e8238a45cb2",
+            "status": "unresolved",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "sampling_performed",
+            "candidate_reference": "Procedure/p1/_history/1",
+            "covered_mentions": [],
+            "reasons": [
+              "target_relationship_unknown"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-d22329ad8f3c3e2914289ab674ff047c574c73f2056bc8869a0cf7290fbc280e",
+                "document": "DiagnosticReport/notep1",
+                "version": "1",
+                "start": 0,
+                "end": 25,
+                "quote": "Source sampling evidence."
+              }
+            ],
+            "relationships": [
+              "explicit_shared_episode"
+            ],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/notep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Source sampling evidence.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"notep1\",\"issued\":\"2026-11-10T12:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ef5bcd8a6095eae36bc94bba044606ecf7f84ea2bf112a292155d365782105de"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              },
+              {
+                "reference": "Procedure/p1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"p1\",\"meta\":{\"versionId\":\"1\"},\"performedDateTime\":\"2026-11-10T12:00:00Z\",\"report\":[{\"reference\":\"DiagnosticReport/notep1\"}],\"resourceType\":\"Procedure\",\"status\":\"completed\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "aa8638c06be12d8982f1f72c9bfaa2e0698dc6b4433fd5456a179f3dcd347e7d"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    },
+    {
+      "id": "r02",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-8744fb7c66b7338ab238e31073f0352580266ca5b6c5f1bfe8d53b03cee60d61",
+        "status": "partial",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "sampling_performed",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb"
+        ],
+        "missing_mentions": [
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "reasons": [
+          "known_group_partially_covered"
+        ],
+        "context_id": "2a40d552a437824baf419d92865539af944bc3b5b685266be2817f5fe91c6216",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-d1dcf4e853a899c4c77926e520e7ec92765f02131ea34894cf284e8238a45cb2",
+            "status": "partial",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "sampling_performed",
+            "candidate_reference": "Procedure/p1/_history/1",
+            "covered_mentions": [
+              "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb"
+            ],
+            "reasons": [
+              "known_group_partially_covered"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-d22329ad8f3c3e2914289ab674ff047c574c73f2056bc8869a0cf7290fbc280e",
+                "document": "DiagnosticReport/notep1",
+                "version": "1",
+                "start": 0,
+                "end": 25,
+                "quote": "Source sampling evidence."
+              }
+            ],
+            "relationships": [
+              "explicit_shared_episode"
+            ],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/notep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Source sampling evidence.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"notep1\",\"issued\":\"2026-11-10T12:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7b64660acf3369ffd668bd089c00ac5c374be20f2611530a2135da3cb1b86ac0"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "Encounter/e0/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e0\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "fc0c9a5e1596492c0c78e6aedb94f804466c157b9479617b8d5b8a19fc958e41"
+              },
+              {
+                "reference": "Encounter/e1/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e1\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "6168ba176ba12365bf2045e44857df133e81989a157ea8d41ed19133d3b6fe65"
+              },
+              {
+                "reference": "EpisodeOfCare/ep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"id\":\"ep1\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"EpisodeOfCare\",\"status\":\"active\"}",
+                "resource_sha256": "92bdd7bb721db7231ff8d03eb4d1de1c49523ce802f279dcc4b5de07cddafdda"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              },
+              {
+                "reference": "Procedure/p1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"p1\",\"meta\":{\"versionId\":\"1\"},\"performedDateTime\":\"2026-11-10T12:00:00Z\",\"report\":[{\"reference\":\"DiagnosticReport/notep1\"}],\"resourceType\":\"Procedure\",\"status\":\"completed\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "46fbdb126ca718d97278f98bfb5b4e7b4c1241043a58f21569e4baa41897290f"
+              },
+              {
+                "reference": "ServiceRequest/o0/_history/1",
+                "pointer": "",
+                "value_json": "{\"authoredOn\":\"2026-11-01T00:00:00Z\",\"id\":\"o0\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "bd1a2fbf6d0801b63670c1993807da0fe00e3ed80f28b8b96a0404715ef83045"
+              },
+              {
+                "reference": "ServiceRequest/o1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"id\":\"o1\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "da56a90bc886d069220358bd8d70d5ef35eec8efc7dc66ee59ddc6709430f2d7"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    },
+    {
+      "id": "r03",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-8744fb7c66b7338ab238e31073f0352580266ca5b6c5f1bfe8d53b03cee60d61",
+        "status": "supported",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "sampling_performed",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "missing_mentions": [],
+        "reasons": [
+          "all_required_targets_supported"
+        ],
+        "context_id": "f71ad7be21bd72006006b23b88881e16e1a9a53b80621b3648f660909d17adf3",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-d1dcf4e853a899c4c77926e520e7ec92765f02131ea34894cf284e8238a45cb2",
+            "status": "supported",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "sampling_performed",
+            "candidate_reference": "Procedure/p1/_history/1",
+            "covered_mentions": [
+              "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+              "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+            ],
+            "reasons": [
+              "all_required_targets_supported"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-d22329ad8f3c3e2914289ab674ff047c574c73f2056bc8869a0cf7290fbc280e",
+                "document": "DiagnosticReport/notep1",
+                "version": "1",
+                "start": 0,
+                "end": 25,
+                "quote": "Source sampling evidence."
+              }
+            ],
+            "relationships": [
+              "explicit_shared_episode"
+            ],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/notep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Source sampling evidence.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"notep1\",\"issued\":\"2026-11-10T12:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ef5bcd8a6095eae36bc94bba044606ecf7f84ea2bf112a292155d365782105de"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "Encounter/e0/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e0\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "fc0c9a5e1596492c0c78e6aedb94f804466c157b9479617b8d5b8a19fc958e41"
+              },
+              {
+                "reference": "Encounter/e1/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e1\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "6168ba176ba12365bf2045e44857df133e81989a157ea8d41ed19133d3b6fe65"
+              },
+              {
+                "reference": "EpisodeOfCare/ep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"id\":\"ep1\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"EpisodeOfCare\",\"status\":\"active\"}",
+                "resource_sha256": "92bdd7bb721db7231ff8d03eb4d1de1c49523ce802f279dcc4b5de07cddafdda"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              },
+              {
+                "reference": "Procedure/p1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"p1\",\"meta\":{\"versionId\":\"1\"},\"performedDateTime\":\"2026-11-10T12:00:00Z\",\"report\":[{\"reference\":\"DiagnosticReport/notep1\"}],\"resourceType\":\"Procedure\",\"status\":\"completed\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "d32c802c45e08a5889d40f7deeb6823b5c7a55bc0a1d459c1d71a5827caa8f78"
+              },
+              {
+                "reference": "ServiceRequest/o0/_history/1",
+                "pointer": "",
+                "value_json": "{\"authoredOn\":\"2026-11-01T00:00:00Z\",\"id\":\"o0\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "bd1a2fbf6d0801b63670c1993807da0fe00e3ed80f28b8b96a0404715ef83045"
+              },
+              {
+                "reference": "ServiceRequest/o1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"id\":\"o1\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "da56a90bc886d069220358bd8d70d5ef35eec8efc7dc66ee59ddc6709430f2d7"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    },
+    {
+      "id": "r18",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-9315dfb39edbcc7547e882c7ed6f1ffebf391c2e892547903ff2352c4ce21e7c",
+        "status": "rejected",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "final_result_available",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [],
+        "missing_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "reasons": [
+          "no_qualifying_candidate"
+        ],
+        "context_id": "f71ad7be21bd72006006b23b88881e16e1a9a53b80621b3648f660909d17adf3",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-d1dcf4e853a899c4c77926e520e7ec92765f02131ea34894cf284e8238a45cb2",
+            "status": "rejected",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "final_result_available",
+            "candidate_reference": "Procedure/p1/_history/1",
+            "covered_mentions": [],
+            "reasons": [
+              "wrong_milestone"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-d22329ad8f3c3e2914289ab674ff047c574c73f2056bc8869a0cf7290fbc280e",
+                "document": "DiagnosticReport/notep1",
+                "version": "1",
+                "start": 0,
+                "end": 25,
+                "quote": "Source sampling evidence."
+              }
+            ],
+            "relationships": [],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/notep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Source sampling evidence.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"notep1\",\"issued\":\"2026-11-10T12:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ef5bcd8a6095eae36bc94bba044606ecf7f84ea2bf112a292155d365782105de"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              },
+              {
+                "reference": "Procedure/p1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"p1\",\"meta\":{\"versionId\":\"1\"},\"performedDateTime\":\"2026-11-10T12:00:00Z\",\"report\":[{\"reference\":\"DiagnosticReport/notep1\"}],\"resourceType\":\"Procedure\",\"status\":\"completed\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "d32c802c45e08a5889d40f7deeb6823b5c7a55bc0a1d459c1d71a5827caa8f78"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    },
+    {
+      "id": "r19",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-4b786e1b0eb23f1e9fd7f04d7a595a47051296ef1e69f02c90230a4acb284f0a",
+        "status": "rejected",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "result_reviewed",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [],
+        "missing_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "reasons": [
+          "no_qualifying_candidate"
+        ],
+        "context_id": "511154d1f32a848f4ca1b66f8a668c5e1c8aa671dd2d76fe3d030168d8556c00",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-53737761111dbd450a871951ff286450c1d868eaf4855ac061a0a16837527a84",
+            "status": "rejected",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "result_reviewed",
+            "candidate_reference": "DiagnosticReport/pathology/_history/1",
+            "covered_mentions": [],
+            "reasons": [
+              "wrong_milestone"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-40a37623bb18e00c0175eb10d3a95868e2a3526d771ec770ea84ad9104b716e5",
+                "document": "DiagnosticReport/pathology",
+                "version": "1",
+                "start": 0,
+                "end": 33,
+                "quote": "Final synthetic pathology source."
+              }
+            ],
+            "relationships": [],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "DiagnosticReport/pathology/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Final synthetic pathology source.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"},{\"url\":\"urn:clinloop:research:t07:milestone\",\"valueCode\":\"final_result_available\"}],\"id\":\"pathology\",\"issued\":\"2026-11-12T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"specimen\":[{\"reference\":\"Specimen/sA\"},{\"reference\":\"Specimen/sB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "01b442f5bd48da32ad9c7cb6d47b1978d3bf41067dce23eaea9a412b7c3f1a5d"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    },
+    {
+      "id": "r42",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-9315dfb39edbcc7547e882c7ed6f1ffebf391c2e892547903ff2352c4ce21e7c",
+        "status": "supported",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "final_result_available",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "missing_mentions": [],
+        "reasons": [
+          "all_required_targets_supported"
+        ],
+        "context_id": "511154d1f32a848f4ca1b66f8a668c5e1c8aa671dd2d76fe3d030168d8556c00",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-53737761111dbd450a871951ff286450c1d868eaf4855ac061a0a16837527a84",
+            "status": "supported",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "final_result_available",
+            "candidate_reference": "DiagnosticReport/pathology/_history/1",
+            "covered_mentions": [
+              "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+              "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+            ],
+            "reasons": [
+              "all_required_targets_supported"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-40a37623bb18e00c0175eb10d3a95868e2a3526d771ec770ea84ad9104b716e5",
+                "document": "DiagnosticReport/pathology",
+                "version": "1",
+                "start": 0,
+                "end": 33,
+                "quote": "Final synthetic pathology source."
+              }
+            ],
+            "relationships": [
+              "explicit_shared_episode"
+            ],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "DiagnosticReport/pathology/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Final synthetic pathology source.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"},{\"url\":\"urn:clinloop:research:t07:milestone\",\"valueCode\":\"final_result_available\"}],\"id\":\"pathology\",\"issued\":\"2026-11-12T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"specimen\":[{\"reference\":\"Specimen/sA\"},{\"reference\":\"Specimen/sB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "01b442f5bd48da32ad9c7cb6d47b1978d3bf41067dce23eaea9a412b7c3f1a5d"
+              },
+              {
+                "reference": "Encounter/e0/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e0\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "fc0c9a5e1596492c0c78e6aedb94f804466c157b9479617b8d5b8a19fc958e41"
+              },
+              {
+                "reference": "Encounter/e1/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e1\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "6168ba176ba12365bf2045e44857df133e81989a157ea8d41ed19133d3b6fe65"
+              },
+              {
+                "reference": "EpisodeOfCare/ep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"id\":\"ep1\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"EpisodeOfCare\",\"status\":\"active\"}",
+                "resource_sha256": "92bdd7bb721db7231ff8d03eb4d1de1c49523ce802f279dcc4b5de07cddafdda"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              },
+              {
+                "reference": "Procedure/p1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"p1\",\"meta\":{\"versionId\":\"1\"},\"performedDateTime\":\"2026-11-10T12:00:00Z\",\"report\":[{\"reference\":\"DiagnosticReport/notep1\"},{\"reference\":\"DiagnosticReport/pathology\"}],\"resourceType\":\"Procedure\",\"status\":\"completed\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "9ec67843bd47994d779f34fbca3486d79e1911076d4cd5b228a286ee05b536b4"
+              },
+              {
+                "reference": "ServiceRequest/o0/_history/1",
+                "pointer": "",
+                "value_json": "{\"authoredOn\":\"2026-11-01T00:00:00Z\",\"id\":\"o0\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "bd1a2fbf6d0801b63670c1993807da0fe00e3ed80f28b8b96a0404715ef83045"
+              },
+              {
+                "reference": "ServiceRequest/o1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"id\":\"o1\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "da56a90bc886d069220358bd8d70d5ef35eec8efc7dc66ee59ddc6709430f2d7"
+              },
+              {
+                "reference": "Specimen/sA/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}}],\"id\":\"sA\",\"meta\":{\"versionId\":\"1\"},\"request\":[{\"reference\":\"ServiceRequest/o1\"}],\"resourceType\":\"Specimen\",\"status\":\"available\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "6f22d70fde8da5d86ffee1191ca37614e91f8e4700700fd05040a8f524c4c473"
+              },
+              {
+                "reference": "Specimen/sB/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}}],\"id\":\"sB\",\"meta\":{\"versionId\":\"1\"},\"request\":[{\"reference\":\"ServiceRequest/o1\"}],\"resourceType\":\"Specimen\",\"status\":\"available\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "9e4c4e86fbc9032749b63ed547e6b9f8ec10d720989de14fff09e6abb6adce0e"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    },
+    {
+      "id": "r43",
+      "decision": {
+        "schema": "clinloop.research.coverage.v1",
+        "obligation_id": "ObligationInstance-v1-4b786e1b0eb23f1e9fd7f04d7a595a47051296ef1e69f02c90230a4acb284f0a",
+        "status": "supported",
+        "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+        "patient_id": "p",
+        "required_action": "biopsy_unspecified",
+        "required_milestone": "result_reviewed",
+        "recommendation": {
+          "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+          "document": "DiagnosticReport/original",
+          "version": "1",
+          "start": 97,
+          "end": 133,
+          "quote": "Biopsy of both masses is recommended"
+        },
+        "deadline": null,
+        "deadline_basis": "unresolved",
+        "covered_mentions": [
+          "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+          "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+        ],
+        "missing_mentions": [],
+        "reasons": [
+          "all_required_targets_supported"
+        ],
+        "context_id": "4ba1a34ceeb94f4a6ac30291f3123db02f5df044841baf0282a98a49586abbac",
+        "as_of": "2026-12-02T00:00:00+00:00",
+        "decisions": [
+          {
+            "candidate_id": "CompletionEvidence-v1-7d66614204565e1646e01767b3fe039ea0747e157a0b5bb50aaba046f1f54319",
+            "status": "supported",
+            "source_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "patient_id": "p",
+            "candidate_namespace": "c52cc5cd12d3403250ae3633bd8941a4206a22df6c50699e8802406cda3e9ef4",
+            "candidate_patient_id": "p",
+            "required_action": "biopsy_unspecified",
+            "required_milestone": "result_reviewed",
+            "candidate_reference": "Task/review/_history/1",
+            "covered_mentions": [
+              "FindingMention-v1-1224ebced39296980cc81e14d899df28655fa5ddfd26c75ad112cb9504359ddb",
+              "FindingMention-v1-db2a5e01882aabc29bf316454618dc6a11377515a18673392f77c08ac09ccdd1"
+            ],
+            "reasons": [
+              "all_required_targets_supported"
+            ],
+            "supporting_evidence": [
+              {
+                "revision_id": "DocumentRevision-v1-7cca2db1e9002f513c8a03694028f44a18b441366102ab1f21ac65b6c3057cbf",
+                "document": "DiagnosticReport/original",
+                "version": "1",
+                "start": 97,
+                "end": 133,
+                "quote": "Biopsy of both masses is recommended"
+              },
+              {
+                "revision_id": "DocumentRevision-v1-40a37623bb18e00c0175eb10d3a95868e2a3526d771ec770ea84ad9104b716e5",
+                "document": "DiagnosticReport/pathology",
+                "version": "1",
+                "start": 0,
+                "end": 33,
+                "quote": "Final synthetic pathology source."
+              }
+            ],
+            "relationships": [
+              "explicit_shared_episode"
+            ],
+            "facts": [
+              {
+                "reference": "BodyStructure/A/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"A\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "dda5c39fcb2add54de8b54c1ddb37511ce7e0e1f2dd4c23032fb38a15f6ba985"
+              },
+              {
+                "reference": "BodyStructure/B/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"B\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"BodyStructure\"}",
+                "resource_sha256": "b6769392aed5eb5fa214ae0eb949d881925d88bba663782bf8fe71ba44363d0a"
+              },
+              {
+                "reference": "DiagnosticReport/original/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"conclusion\":\"Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.\",\"encounter\":{\"reference\":\"Encounter/e0\"},\"id\":\"original\",\"issued\":\"2026-11-01T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"result\":[{\"reference\":\"Observation/bindA\"},{\"reference\":\"Observation/bindB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "ed752b0269339b2f6975cf001f4df44d15e0cfa9bf42594bf47e706c7870d8ac"
+              },
+              {
+                "reference": "DiagnosticReport/pathology/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"conclusion\":\"Final synthetic pathology source.\",\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"},{\"url\":\"urn:clinloop:research:t07:milestone\",\"valueCode\":\"final_result_available\"}],\"id\":\"pathology\",\"issued\":\"2026-11-12T00:00:00Z\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"DiagnosticReport\",\"specimen\":[{\"reference\":\"Specimen/sA\"},{\"reference\":\"Specimen/sB\"}],\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "01b442f5bd48da32ad9c7cb6d47b1978d3bf41067dce23eaea9a412b7c3f1a5d"
+              },
+              {
+                "reference": "Encounter/e0/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e0\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "fc0c9a5e1596492c0c78e6aedb94f804466c157b9479617b8d5b8a19fc958e41"
+              },
+              {
+                "reference": "Encounter/e1/_history/1",
+                "pointer": "",
+                "value_json": "{\"episodeOfCare\":[{\"reference\":\"EpisodeOfCare/ep1\"}],\"id\":\"e1\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Encounter\",\"status\":\"finished\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "6168ba176ba12365bf2045e44857df133e81989a157ea8d41ed19133d3b6fe65"
+              },
+              {
+                "reference": "EpisodeOfCare/ep1/_history/1",
+                "pointer": "",
+                "value_json": "{\"id\":\"ep1\",\"meta\":{\"versionId\":\"1\"},\"patient\":{\"reference\":\"Patient/p\"},\"resourceType\":\"EpisodeOfCare\",\"status\":\"active\"}",
+                "resource_sha256": "92bdd7bb721db7231ff8d03eb4d1de1c49523ce802f279dcc4b5de07cddafdda"
+              },
+              {
+                "reference": "Observation/bindA/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":0},{\"url\":\"end\",\"valueInteger\":47},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/A\"}],\"id\":\"bindA\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "07007cf287099c33179543a552ca60ea78a7e05f7f576a0aa63b79cf20306448"
+              },
+              {
+                "reference": "Observation/bindB/_history/1",
+                "pointer": "",
+                "value_json": "{\"derivedFrom\":[{\"reference\":\"DiagnosticReport/original/_history/1\"}],\"extension\":[{\"extension\":[{\"url\":\"start\",\"valueInteger\":49},{\"url\":\"end\",\"valueInteger\":95},{\"url\":\"text-sha256\",\"valueString\":\"d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd\"}],\"url\":\"urn:clinloop:research:t07:mention\"}],\"focus\":[{\"reference\":\"BodyStructure/B\"}],\"id\":\"bindB\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"Observation\",\"status\":\"final\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "7fb9e2dd920357c66fa663e2c47746ca77e6ef3a7a161d0a6d126f127f8114a2"
+              },
+              {
+                "reference": "PractitionerRole/lead/_history/1",
+                "pointer": "",
+                "value_json": "{\"id\":\"lead\",\"meta\":{\"versionId\":\"1\"},\"resourceType\":\"PractitionerRole\"}",
+                "resource_sha256": "e5def15fc1cf57b221dfecb20fb9a46984c5be5188f6560cda3344e87db00c87"
+              },
+              {
+                "reference": "Procedure/p1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"}],\"id\":\"p1\",\"meta\":{\"versionId\":\"1\"},\"performedDateTime\":\"2026-11-10T12:00:00Z\",\"report\":[{\"reference\":\"DiagnosticReport/notep1\"},{\"reference\":\"DiagnosticReport/pathology\"}],\"resourceType\":\"Procedure\",\"status\":\"completed\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "9ec67843bd47994d779f34fbca3486d79e1911076d4cd5b228a286ee05b536b4"
+              },
+              {
+                "reference": "ServiceRequest/o0/_history/1",
+                "pointer": "",
+                "value_json": "{\"authoredOn\":\"2026-11-01T00:00:00Z\",\"id\":\"o0\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "bd1a2fbf6d0801b63670c1993807da0fe00e3ed80f28b8b96a0404715ef83045"
+              },
+              {
+                "reference": "ServiceRequest/o1/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o0\"}],\"id\":\"o1\",\"intent\":\"order\",\"meta\":{\"versionId\":\"1\"},\"requester\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"ServiceRequest\",\"status\":\"active\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "da56a90bc886d069220358bd8d70d5ef35eec8efc7dc66ee59ddc6709430f2d7"
+              },
+              {
+                "reference": "Specimen/sA/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}}],\"id\":\"sA\",\"meta\":{\"versionId\":\"1\"},\"request\":[{\"reference\":\"ServiceRequest/o1\"}],\"resourceType\":\"Specimen\",\"status\":\"available\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "6f22d70fde8da5d86ffee1191ca37614e91f8e4700700fd05040a8f524c4c473"
+              },
+              {
+                "reference": "Specimen/sB/_history/1",
+                "pointer": "",
+                "value_json": "{\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}}],\"id\":\"sB\",\"meta\":{\"versionId\":\"1\"},\"request\":[{\"reference\":\"ServiceRequest/o1\"}],\"resourceType\":\"Specimen\",\"status\":\"available\",\"subject\":{\"reference\":\"Patient/p\"}}",
+                "resource_sha256": "9e4c4e86fbc9032749b63ed547e6b9f8ec10d720989de14fff09e6abb6adce0e"
+              },
+              {
+                "reference": "Task/review/_history/1",
+                "pointer": "",
+                "value_json": "{\"basedOn\":[{\"reference\":\"ServiceRequest/o1\"}],\"encounter\":{\"reference\":\"Encounter/e1\"},\"executionPeriod\":{\"end\":\"2026-11-13T00:00:00Z\"},\"extension\":[{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/A\"}},{\"url\":\"urn:clinloop:research:t07:target\",\"valueReference\":{\"reference\":\"BodyStructure/B\"}},{\"url\":\"urn:clinloop:research:t07:action\",\"valueCode\":\"biopsy_unspecified\"},{\"url\":\"urn:clinloop:research:t07:laterality\",\"valueCode\":\"left\"},{\"url\":\"urn:clinloop:research:t07:milestone\",\"valueCode\":\"result_reviewed\"}],\"focus\":{\"reference\":\"DiagnosticReport/pathology\"},\"for\":{\"reference\":\"Patient/p\"},\"id\":\"review\",\"meta\":{\"versionId\":\"1\"},\"owner\":{\"reference\":\"PractitionerRole/lead\"},\"resourceType\":\"Task\",\"status\":\"completed\"}",
+                "resource_sha256": "734e55f52606a0019e27c24d0648befea2dfffb37fd4db0a2e726e2a913fae39"
+              }
+            ]
+          }
+        ],
+        "clinical_use_authorized": false,
+        "authorizes_closure": false,
+        "whole_care_pathway_complete": false
+      }
+    }
+  ]
+}

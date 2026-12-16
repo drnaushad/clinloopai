@@ -133,7 +133,7 @@ class TestLiterature(unittest.TestCase):
 try:
     from fastapi.testclient import TestClient
     os.environ.setdefault("CLINLOOP_API_TOKENS", "lit-test-admin-token-0123:t:admin")
-    from src.clinloop_engine.api import app
+    from tests.legacy_api_fixture import app
     HAVE_API = True
 except ImportError:
     HAVE_API = False

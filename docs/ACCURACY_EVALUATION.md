@@ -543,3 +543,10 @@ The stand-in model was the smallest hosted model available, not a hospital's loc
 ## Candidate evidence review, 29 October 2026
 
 See [the source-bound evaluation and release plan](reviews/EVIDENCE_REVIEW_20261029.md). Passing software tests, successful FHIR connections, synthetic holdout results and source quote matching are different endpoints; none establishes patient benefit. The report-sheet scorer now rejects duplicate report IDs, labels its reference limitations and states the independence assumption behind Wilson intervals. The chart-review scorer rejects duplicate/mismatched keys, nonfinite weights and ambiguous prediction classes, and exposes review coverage and exclusion assumptions. Its current bootstrap remains loop-stratified, **not patient-clustered**; end-to-end detection sensitivity is still unmeasured. Offline exports use private file creation and refuse to overwrite an existing output. No clinical thresholds changed in this review.
+
+
+## T12 instance-level evaluation (2026-12-02; inactive synthetic engineering)
+
+A separate schema-v2 evaluator now retains distinct same-rule instances and all-eligible denominators. It uses forced one-to-one source/patient/finding/action/episode/milestone matching, reports ambiguity and duplicates, separates adjudicated false closure from unsupported closure, and preserves unrun/failed/review cases. Macro/per-rule/language metrics and declared-patient-cluster paired intervals have explicit undefined-denominator handling.
+
+See [INSTANCE_ACCURACY_V2.md](INSTANCE_ACCURACY_V2.md) for exact definitions, input/provenance requirements, conservative matching proof and CLI. The new hand-computable synthetic packets test scorer mathematics independently of extraction. They are exposed engineering fixtures, not an independent clinical cohort or actual model inference. Historical schema-v1 definitions and frozen labels above remain unchanged; incompatible units cannot be compared as equal accuracy. T13 reference independence and all hospital/clinical gates remain pending. Pause before T13.

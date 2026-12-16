@@ -1,0 +1,25 @@
+{
+  "task": "T12",
+  "status": "bounded synthetic engineering complete",
+  "implementation_commit": "5c63305a5cab31d9656f003a44156cf73056feb1",
+  "original_roadmap_paths": [
+    "$WORKSPACE/phase1-clinical-safety-20261201/tasks/plan.md",
+    "$WORKSPACE/phase1-clinical-safety-20261201/tasks/todo.md"
+  ],
+  "before_images": "$WORKSPACE/phase1b-t12-20261202-evidence",
+  "engineering_tasks_completed": [
+    "T02",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12"
+  ],
+  "next_task": "T13 requires separate approval",
+  "E03_full_independence": "not established; external/T13",
+  "clinical_use_authorized": false
+}

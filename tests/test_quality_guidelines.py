@@ -111,7 +111,7 @@ class TestEndpoints(unittest.TestCase):
     def test_breakdowns_and_governance_payloads(self):
         from fastapi.testclient import TestClient
         from src.clinloop_engine import clinical_api
-        from src.clinloop_engine.api import app
+        from tests.legacy_api_fixture import app
         clinical_api.set_store(loaded_store())
         c = TestClient(app)
         self.assertEqual(c.get("/api/v1/metrics/breakdowns").status_code, 401)

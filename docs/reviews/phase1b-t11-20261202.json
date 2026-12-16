@@ -1,0 +1,82 @@
+{
+  "format_version": 2,
+  "base_commit": "823c885431ea3b3e50e13970a0be7acd556d0355",
+  "files": [
+    {
+      "file": "research/worklist.js",
+      "sha256": "38ec9a1014d732f7c91ea9e1898456810bc85711fa1045ef003bdca76304b335",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "scripts/clinical_review_packet.py",
+      "sha256": "3f80bd5d4b642ae49324f0c5426e200e331466d0d4cb927a1bbefb7603311340",
+      "changed_hunks": [
+        "@@ -23 +23 @@ CLINICAL = {'clinical_ontology.py', 'radiology.py', 'fhir_ingest.py', 'motifs.py"
+      ],
+      "requires_clinician": false,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "sha256": "f97b2bc6108c912eb9e69ee3f8536fc728683239b6fb8ab3dc45247f3ac09d92",
+      "changed_hunks": [
+        "@@ -1412,2 +1412,2 @@ class LoopStore:",
+        "@@ -1414,0 +1415,4 @@ class LoopStore:",
+        "@@ -1420 +1424 @@ class LoopStore:"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    },
+    {
+      "file": "src/clinloop_engine/research_second_reader.py",
+      "sha256": "e9e9164f5a194fcd0fcd03a47b1a7b477b7d76c0c186c48a2d7f4c127ec98403",
+      "changed_hunks": [
+        "new file: review every line"
+      ],
+      "requires_clinician": true,
+      "reviewer": null,
+      "reviewer_role": null,
+      "reviewed_at": null,
+      "review_origin": "unassigned",
+      "human_review_attested": false,
+      "independence_attested": false,
+      "identity_verification_reference": null,
+      "decision": "pending",
+      "line_by_line_review_complete": false,
+      "notes": []
+    }
+  ],
+  "software_tests_do_not_approve_clinical_use": true,
+  "runtime_rule_signoffs_created": false
+}

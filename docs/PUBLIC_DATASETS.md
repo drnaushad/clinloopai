@@ -160,12 +160,12 @@ are task-specific. Neither is automatically a reference for completed follow-up 
 
 ```bash
 python -m src.validation.dataset_evaluation prepare-openi \
-  --xml /home/alam/clinloop-data/openi/ecgen-radiology \
-  --out /home/alam/clinloop-data/evaluation/new-study --sample 100 --seed 42
+  --xml $HOME/clinloop-data/openi/ecgen-radiology \
+  --out $HOME/clinloop-data/evaluation/new-study --sample 100 --seed 42
 python -m src.validation.dataset_evaluation predict \
-  --out /home/alam/clinloop-data/evaluation/new-study
+  --out $HOME/clinloop-data/evaluation/new-study
 python -m src.validation.dataset_evaluation score \
-  --out /home/alam/clinloop-data/evaluation/new-study
+  --out $HOME/clinloop-data/evaluation/new-study
 ```
 
 The outputs stay outside the repository. Separate `reviewer_1.csv` and `reviewer_2.csv` contain no

@@ -1,0 +1,18 @@
+{
+  "schema": "clinloop.s02.independent-synthetic-freeze.v1",
+  "packet": "independent-packet.json",
+  "sha256": "0652862a8501d7ee9465cbe2cdfc77dc66c1236736ac54452239193d498863c0",
+  "case_count": 8,
+  "development_case_count": 2,
+  "evaluation_case_count": 6,
+  "partition_axes": [
+    "site",
+    "patient",
+    "document_id",
+    "template_family"
+  ],
+  "partition_values_disjoint": true,
+  "clinical_use_authorized": false,
+  "clinician_adjudicated": false,
+  "important_limit": "Reference labels authored by an engineering reviewer. Negative probes test refusal; they are not clinical labels. Whole-original repeated quote is refused despite two authored recommendations. Strict target/subtype capability is not supplied by localization. Long report requires full revision uniqueness and chunk adapter, not direct short-report API."
+}

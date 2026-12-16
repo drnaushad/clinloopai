@@ -1,0 +1,29 @@
+[
+  {
+    "obligations": 1,
+    "wire": "accepted",
+    "build_seconds": 0.02990714507177472,
+    "read_or_fallback_seconds": 0.008064107969403267,
+    "all_queries_seconds": 2.0417035557329655e-05,
+    "bytes": 44092,
+    "peak_process_KiB": 22016
+  },
+  {
+    "obligations": 10,
+    "wire": "accepted",
+    "build_seconds": 0.2838150169700384,
+    "read_or_fallback_seconds": 0.07667685905471444,
+    "all_queries_seconds": 0.00011032598558813334,
+    "bytes": 390862,
+    "peak_process_KiB": 26388
+  },
+  {
+    "obligations": 50,
+    "wire": "refused_over_512000",
+    "build_seconds": 1.463098778971471,
+    "read_or_fallback_seconds": 0.014682661043480039,
+    "all_queries_seconds": 0.0004302819725126028,
+    "bytes": 1932502,
+    "peak_process_KiB": 47360
+  }
+]

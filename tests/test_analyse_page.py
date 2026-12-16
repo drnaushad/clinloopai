@@ -133,7 +133,7 @@ class TestBrowserCallPath(unittest.TestCase):
         try:
             from fastapi.testclient import TestClient
             from src.clinloop_engine import clinical_api
-            from src.clinloop_engine.api import app
+            from tests.legacy_api_fixture import app
             from src.clinloop_engine.loop_store import LoopStore
         except ImportError:
             self.skipTest("API dependencies not installed")
@@ -191,7 +191,7 @@ class TestAnalysePage(unittest.TestCase):
 
     def test_page_is_registered_everywhere_pages_are_listed(self):
         self.assertIn("{ page: 'analyse', href: 'analyse', en: 'Analyse patient', ko: '환자 분석' }", read("js", "appnav.js"))
-        self.assertRegex(read("src", "clinloop_engine", "api.py"), r'for _page in \([^)]*"analyse"')
+        self.assertRegex(read("tests", "legacy_api_handlers.py"), r'for _page in \([^)]*"analyse"')
         self.assertIn("https://clinloopai.app/analyse.html", read("sitemap.xml"))
         docker = read("Dockerfile")
         self.assertIn("analyse.html", docker)

@@ -1,0 +1,178 @@
+{
+  "schema": "clinloop.t09.independent-reference.v1",
+  "baseline": "d7b2417",
+  "scope": "inactive synthetic copied SQLite only; no clinical authorization",
+  "api_contract": {
+    "store": "ResearchInstanceStore(path, source)",
+    "migration": "migrate_copy(src,dest,source), backup_copy(src,dest), rollback_copy(src,dest)",
+    "workflow_states": [
+      "new",
+      "acknowledged",
+      "deferred",
+      "needs_review"
+    ],
+    "snapshot_ingest": "actual ResearchSnapshot only, expected_head CAS, immutable snapshots",
+    "legacy": "unresolved provenance retained without guessed target/source"
+  },
+  "acceptance_mapping": {
+    "M04": [
+      "t09-08",
+      "t09-16",
+      "t09-17",
+      "t09-28"
+    ],
+    "C09": [
+      "t09-14",
+      "t09-15",
+      "t09-18"
+    ],
+    "reversible_migration": [
+      "t09-01",
+      "t09-02",
+      "t09-03",
+      "t09-22"
+    ]
+  },
+  "cases": [
+    {
+      "id": "t09-01",
+      "family": "copy_migration",
+      "expectation": "migration copies synthetic db; source bytes/tables/audit unchanged"
+    },
+    {
+      "id": "t09-02",
+      "family": "no_overwrite",
+      "expectation": "migration backup rollback refuse existing destination"
+    },
+    {
+      "id": "t09-03",
+      "family": "legacy_unbound",
+      "expectation": "unbound rows remain unresolved; source namespace never guessed"
+    },
+    {
+      "id": "t09-04",
+      "family": "two_same_rule",
+      "expectation": "two actual T06 R018 obligation IDs survive independently"
+    },
+    {
+      "id": "t09-05",
+      "family": "replay",
+      "expectation": "exact snapshot replay returns same id without history or workflow reset"
+    },
+    {
+      "id": "t09-06",
+      "family": "restart",
+      "expectation": "complete data-only T08 snapshot and separate workflow survive reopening"
+    },
+    {
+      "id": "t09-07",
+      "family": "workflow_cas",
+      "expectation": "stale expected_version rejected without mutation"
+    },
+    {
+      "id": "t09-08",
+      "family": "workflow_separation",
+      "expectation": "acknowledging target A never alters target B"
+    },
+    {
+      "id": "t09-09",
+      "family": "no_closure",
+      "expectation": "resolved/closed clinical states rejected even with evidence"
+    },
+    {
+      "id": "t09-10",
+      "family": "source_partition",
+      "expectation": "wrong source ingest rejected and cannot read another namespace"
+    },
+    {
+      "id": "t09-11",
+      "family": "patient_partition",
+      "expectation": "foreign patient obligation workflow access refused"
+    },
+    {
+      "id": "t09-12",
+      "family": "snapshot_cas",
+      "expectation": "stale expected_head rejected atomically"
+    },
+    {
+      "id": "t09-13",
+      "family": "asof_regression",
+      "expectation": "earlier as_of refused except exact replay"
+    },
+    {
+      "id": "t09-14",
+      "family": "late_support",
+      "expectation": "fresh actual T07 support updates snapshot preserving workflow"
+    },
+    {
+      "id": "t09-15",
+      "family": "C09_deleted_support",
+      "expectation": "corrected/deleted supporting fact reassessed by T07; old witness immutable"
+    },
+    {
+      "id": "t09-16",
+      "family": "M04_revision",
+      "expectation": "report text revision creates new T05 IDs; original unaffected workflow retained"
+    },
+    {
+      "id": "t09-17",
+      "family": "relationship",
+      "expectation": "explicit evidenced relation reviewable; no workflow or coverage transfer"
+    },
+    {
+      "id": "t09-18",
+      "family": "amendment_ambiguity",
+      "expectation": "amended source versions retained without latest-version winner"
+    },
+    {
+      "id": "t09-19",
+      "family": "untrusted_wire",
+      "expectation": "dict or serialized artifact cannot enter trusted typed ingest boundary"
+    },
+    {
+      "id": "t09-20",
+      "family": "immutable_load",
+      "expectation": "mutating returned nested data cannot affect persisted snapshot"
+    },
+    {
+      "id": "t09-21",
+      "family": "integrity",
+      "expectation": "tampering immutable content or audit detected"
+    },
+    {
+      "id": "t09-22",
+      "family": "backup_rollback",
+      "expectation": "online consistent backup and rollback copy preserve old legacy state/history"
+    },
+    {
+      "id": "t09-23",
+      "family": "transaction_failure",
+      "expectation": "interrupted write leaves prior complete head and workflow"
+    },
+    {
+      "id": "t09-24",
+      "family": "subtree_dedup",
+      "expectation": "repeated immutable witness stored once with complete reconstruction"
+    },
+    {
+      "id": "t09-25",
+      "family": "concurrent_writers",
+      "expectation": "two handles using same expected head/version admit one winner"
+    },
+    {
+      "id": "t09-26",
+      "family": "audit",
+      "expectation": "source mapping workflow migration and snapshot revisions retain auditable attribution"
+    },
+    {
+      "id": "t09-27",
+      "family": "T08_unchanged",
+      "expectation": "all T08 original source witnesses/assessment flags reconstruct byte-equivalent data"
+    },
+    {
+      "id": "t09-28",
+      "family": "legacy_ambiguity",
+      "expectation": "same patient rule legacy rows never map via arbitrary fetchone"
+    }
+  ]
+}

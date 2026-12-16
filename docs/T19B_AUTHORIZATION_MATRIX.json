@@ -1,0 +1,1965 @@
+{
+  "schema": "clinloop.t19b.independent-disposition-proposals.v1",
+  "baseline": "d84955b8cddc243f4db63eef9fde7b045580e05f",
+  "authority": "Independent review proposals only; no exclusion approval is fabricated",
+  "counts": {
+    "historical_routes": 119,
+    "historical_name_candidates": 36,
+    "additional_primitive_and_runtime_families": 25
+  },
+  "proposals": {
+    "XP01": {
+      "scope": "Legacy clinical HTTP contracts and alternate IDs",
+      "owner_role": "API/security engineering",
+      "missing_prerequisite": "Per-route identity/asset mapping and compatibility contract; new scoped routes are bounded alternatives, not equivalent replacements",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP02": {
+      "scope": "Clinical closure, assignment and outreach",
+      "owner_role": "Clinical safety/API/security",
+      "missing_prerequisite": "Qualified R018-preserving workflow and messaging side-effect lifecycle; queued local jobs do not authorize care actions",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP03": {
+      "scope": "External EHR/FHIR/PACS/CDS/MCP transport",
+      "owner_role": "Institution IT/security/integration",
+      "missing_prerequisite": "Provider provisioning/logout/rotation, durable external-effect audit, source identity and per-service scopes",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP04": {
+      "scope": "Inference, image processing, OCR and provider transports",
+      "owner_role": "Model/imaging/security reviewers",
+      "missing_prerequisite": "Bounded worker qualification, context authorization, provider lifecycle and result provenance; local model-context is preparation only",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP05": {
+      "scope": "Global quality, cohort and pilot processing",
+      "owner_role": "Study PI/privacy/security",
+      "missing_prerequisite": "Explicit authorized cohort policy, per-row scope, safe denominator/statistical disclosure and reviewer assignments",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP06": {
+      "scope": "Governance, global audit, credentials and administration",
+      "owner_role": "Security/governance/institution owner",
+      "missing_prerequisite": "Separate management entitlement and scoped projections; management never clinical entitlement",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP07": {
+      "scope": "Separate synthetic preview and public demo applications",
+      "owner_role": "API/product/security",
+      "missing_prerequisite": "Explicit separate synthetic-only release surface and fixed source integrity; no shared live data/service hooks",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP08": {
+      "scope": "Legacy utility/status/static/configuration contracts",
+      "owner_role": "API/security",
+      "missing_prerequisite": "Explicit public metadata and exact fixed asset allowlist; no legacy app composition or arbitrary static roots",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP09": {
+      "scope": "Other source formats and clinical filing/extraction contracts",
+      "owner_role": "Document/clinical/security",
+      "missing_prerequisite": "Native PDF/OCR/images/DICOM/DOCX require bounded parsers/workers and source-completeness review; legacy file-to-clinical mutation remains excluded",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP10": {
+      "scope": "Legacy full patient graph/timeline and evidence contracts",
+      "owner_role": "API/security/clinical",
+      "missing_prerequisite": "Explicit exact source/patient asset projection; existing relations/history/evidence are bounded subsets",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    },
+    "XP11": {
+      "scope": "Asynchronous/running job cancellation and external/background schedulers",
+      "owner_role": "Runtime/security",
+      "missing_prerequisite": "Independently qualified cooperative checkpoints, durable ownership, restart and external-effect protocol; only queued local cancellation qualified",
+      "approval_status": "pending_user_release_decision",
+      "runtime_state": "unavailable_by_default",
+      "test": "tests/test_t19_inventory.py default-deny path tests and tests/test_t19b_independent.py"
+    }
+  },
+  "routes": [
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 152,
+      "handler": "health_check",
+      "method": "GET",
+      "path_expression": "'/api/v1/health'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 161,
+      "handler": "list_cases",
+      "method": "GET",
+      "path_expression": "'/api/v1/cases'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 171,
+      "handler": "get_case",
+      "method": "GET",
+      "path_expression": "'/api/v1/cases/{scenario_id}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 179,
+      "handler": "get_case_counterfactual",
+      "method": "GET",
+      "path_expression": "'/api/v1/cases/{scenario_id}/counterfactual'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 201,
+      "handler": "close_clinical_loop",
+      "method": "POST",
+      "path_expression": "'/api/v1/cases/{scenario_id}/close-loop'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 252,
+      "handler": "biomcp_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/biomcp/call'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 265,
+      "handler": "biomcp_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/biomcp/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 270,
+      "handler": "guideline_library_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/guidelines/call'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 279,
+      "handler": "ehr_mcp_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/ehr/call'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 289,
+      "handler": "pacs_mcp_call",
+      "method": "POST",
+      "path_expression": "'/api/v1/pacs/call'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 299,
+      "handler": "list_all_mcp_tools",
+      "method": "GET",
+      "path_expression": "'/api/v1/mcp/tools'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 316,
+      "handler": "get_hippocratic_charter",
+      "method": "GET",
+      "path_expression": "'/api/v1/ethics/hippocratic-charter'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 356,
+      "handler": "get_health_economics",
+      "method": "GET",
+      "path_expression": "'/api/v1/health-economics'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 388,
+      "handler": "get_local_llm_engine_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/local-llm/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 398,
+      "handler": "get_model_registry",
+      "method": "GET",
+      "path_expression": "'/api/v1/models/registry'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 419,
+      "handler": "demo_reports",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 429,
+      "handler": "demo_report",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports/{case_id}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 439,
+      "handler": "demo_report_live",
+      "method": "POST",
+      "path_expression": "'/api/v1/demo/reports/{case_id}/live'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 452,
+      "handler": "generate_with_local_llm",
+      "method": "POST",
+      "path_expression": "'/api/v1/local-llm/generate'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 485,
+      "handler": "get_compute_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/compute/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 493,
+      "handler": "get_gpu_telemetry",
+      "method": "GET",
+      "path_expression": "'/api/v1/gpu/telemetry'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 523,
+      "handler": "get_api_key_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/config/api-keys'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 541,
+      "handler": "save_api_key_config",
+      "method": "POST",
+      "path_expression": "'/api/v1/config/api-keys'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 563,
+      "handler": "test_api_key",
+      "method": "POST",
+      "path_expression": "'/api/v1/config/test-api-key'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 575,
+      "handler": "agent_evidence_synthesis",
+      "method": "POST",
+      "path_expression": "'/api/v1/agent/evidence-synthesis'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 593,
+      "handler": "agent_safety_clock_status",
+      "method": "GET",
+      "path_expression": "'/api/v1/agent/safety-clock/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 600,
+      "handler": "agent_generate_patient_outreach",
+      "method": "POST",
+      "path_expression": "'/api/v1/agent/patient-outreach/generate'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 640,
+      "handler": "web_config",
+      "method": "GET",
+      "path_expression": "'/config.js'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 654,
+      "handler": "fhir_client_jwks",
+      "method": "GET",
+      "path_expression": "'/.well-known/jwks.json'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/cds_hooks.py",
+      "line": 174,
+      "handler": "discovery",
+      "method": "GET",
+      "path_expression": "'/cds-services'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/cds_hooks.py",
+      "line": 259,
+      "handler": "patient_view",
+      "method": "POST",
+      "path_expression": "f'/cds-services/{SERVICE_ID}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/cds_hooks.py",
+      "line": 297,
+      "handler": "feedback",
+      "method": "POST",
+      "path_expression": "f'/cds-services/{SERVICE_ID}/feedback'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 111,
+      "handler": "list_rules",
+      "method": "GET",
+      "path_expression": "'/rules'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 129,
+      "handler": "governance_summary",
+      "method": "GET",
+      "path_expression": "'/governance/summary'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 134,
+      "handler": "governance_rules",
+      "method": "GET",
+      "path_expression": "'/governance/rules'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 150,
+      "handler": "review_rule",
+      "method": "POST",
+      "path_expression": "'/governance/rules/{rule_id}/review'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 168,
+      "handler": "rule_monitor_report",
+      "method": "GET",
+      "path_expression": "'/governance/monitor'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 178,
+      "handler": "rule_monitor_run",
+      "method": "POST",
+      "path_expression": "'/governance/monitor/run'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 185,
+      "handler": "resume_rule",
+      "method": "POST",
+      "path_expression": "'/governance/rules/{rule_id}/resume'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 192,
+      "handler": "rule_check",
+      "method": "GET",
+      "path_expression": "'/governance/rule-check'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 199,
+      "handler": "critical_findings",
+      "method": "GET",
+      "path_expression": "'/governance/critical-findings'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 204,
+      "handler": "approve_critical_findings",
+      "method": "POST",
+      "path_expression": "'/governance/critical-findings/approve'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 217,
+      "handler": "connections_status",
+      "method": "GET",
+      "path_expression": "'/connections/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 264,
+      "handler": "rule_evidence",
+      "method": "GET",
+      "path_expression": "'/evidence/{rule_id}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 316,
+      "handler": "access_log",
+      "method": "GET",
+      "path_expression": "'/access-log'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 326,
+      "handler": "access_log_audit_events",
+      "method": "GET",
+      "path_expression": "'/access-log/audit-events'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 339,
+      "handler": "verify_access_log",
+      "method": "GET",
+      "path_expression": "'/access-log/verify'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 344,
+      "handler": "ingest_fhir",
+      "method": "POST",
+      "path_expression": "'/fhir/ingest'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 415,
+      "handler": "whoami",
+      "method": "GET",
+      "path_expression": "'/me'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 420,
+      "handler": "worklist",
+      "method": "GET",
+      "path_expression": "'/worklist'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 438,
+      "handler": "loop_audit",
+      "method": "GET",
+      "path_expression": "'/loops/{loop_key:path}/audit'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 445,
+      "handler": "acknowledge",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/acknowledge'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 451,
+      "handler": "defer",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/defer'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 459,
+      "handler": "close",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/close'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 465,
+      "handler": "users",
+      "method": "GET",
+      "path_expression": "'/users'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 485,
+      "handler": "assign",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/assign'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 497,
+      "handler": "list_outreach",
+      "method": "GET",
+      "path_expression": "'/loops/{loop_key:path}/outreach'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 504,
+      "handler": "draft_outreach",
+      "method": "POST",
+      "path_expression": "'/loops/{loop_key:path}/outreach'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 520,
+      "handler": "get_outreach_preference",
+      "method": "GET",
+      "path_expression": "'/patients/{patient_id}/outreach-preference'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 527,
+      "handler": "set_outreach_preference",
+      "method": "PUT",
+      "path_expression": "'/patients/{patient_id}/outreach-preference'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 536,
+      "handler": "decide_outreach",
+      "method": "POST",
+      "path_expression": "'/outreach/{message_id}/decision'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 558,
+      "handler": "open_loop_rate",
+      "method": "GET",
+      "path_expression": "'/metrics/open-loop-rate'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 564,
+      "handler": "breakdowns",
+      "method": "GET",
+      "path_expression": "'/metrics/breakdowns'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 570,
+      "handler": "quality_outcomes",
+      "method": "GET",
+      "path_expression": "'/quality/outcomes'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 578,
+      "handler": "second_reader_summary",
+      "method": "GET",
+      "path_expression": "'/quality/second-reader'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 589,
+      "handler": "second_reader_suggestions",
+      "method": "GET",
+      "path_expression": "'/quality/second-reader/suggestions'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 610,
+      "handler": "review_second_reader_suggestion",
+      "method": "POST",
+      "path_expression": "'/quality/second-reader/suggestions/{sid}/review'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 625,
+      "handler": "documentation_audit",
+      "method": "GET",
+      "path_expression": "'/quality/documentation-audit'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 661,
+      "handler": "escalate_now",
+      "method": "POST",
+      "path_expression": "'/watchdog/escalate'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 672,
+      "handler": "feed_status",
+      "method": "GET",
+      "path_expression": "'/feed/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 678,
+      "handler": "sync_now",
+      "method": "POST",
+      "path_expression": "'/fhir/sync'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 691,
+      "handler": "fhir_check",
+      "method": "GET",
+      "path_expression": "'/fhir/check'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 705,
+      "handler": "verify_audit",
+      "method": "GET",
+      "path_expression": "'/audit/verify'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 713,
+      "handler": "get_loop",
+      "method": "GET",
+      "path_expression": "'/loops/{loop_key:path}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 161,
+      "handler": "extract_outside_report",
+      "method": "POST",
+      "path_expression": "'/documents/outside-report/extract'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 187,
+      "handler": "file_outside_report",
+      "method": "POST",
+      "path_expression": "'/documents/outside-report'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 244,
+      "handler": "extract_clinical_note",
+      "method": "POST",
+      "path_expression": "'/documents/clinical-note/extract'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 260,
+      "handler": "file_clinical_note",
+      "method": "POST",
+      "path_expression": "'/documents/clinical-note'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 315,
+      "handler": "analyze_image",
+      "method": "POST",
+      "path_expression": "'/imaging/analyze'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 346,
+      "handler": "measure_ct_series",
+      "method": "POST",
+      "path_expression": "'/imaging/ct-organs'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 381,
+      "handler": "receive_ai_results",
+      "method": "POST",
+      "path_expression": "'/imaging/ai-results'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 442,
+      "handler": "imaging_models",
+      "method": "GET",
+      "path_expression": "'/imaging/models'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 463,
+      "handler": "patient_documents",
+      "method": "GET",
+      "path_expression": "'/patients/{patient_id}/documents'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 477,
+      "handler": "second_read_status",
+      "method": "GET",
+      "path_expression": "'/reports/second-read/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 484,
+      "handler": "second_read_preview",
+      "method": "POST",
+      "path_expression": "'/reports/second-read/preview'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 511,
+      "handler": "image_scan_status",
+      "method": "GET",
+      "path_expression": "'/imaging/scan/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 518,
+      "handler": "image_scan_run",
+      "method": "POST",
+      "path_expression": "'/imaging/scan/run'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 535,
+      "handler": "pacs_check",
+      "method": "POST",
+      "path_expression": "'/pacs/check'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/patient_graph.py",
+      "line": 235,
+      "handler": "patient_graph",
+      "method": "GET",
+      "path_expression": "'/patients/{patient_id}/graph'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 369,
+      "handler": "status",
+      "method": "GET",
+      "path_expression": "'/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 376,
+      "handler": "sample",
+      "method": "POST",
+      "path_expression": "'/sample'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 381,
+      "handler": "my_queue",
+      "method": "GET",
+      "path_expression": "'/queue'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 389,
+      "handler": "add_review",
+      "method": "POST",
+      "path_expression": "'/reviews'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 398,
+      "handler": "pilot_metrics",
+      "method": "GET",
+      "path_expression": "'/metrics'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 403,
+      "handler": "safety_referrals",
+      "method": "GET",
+      "path_expression": "'/safety-referrals'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 411,
+      "handler": "export",
+      "method": "GET",
+      "path_expression": "'/export.csv'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 81,
+      "handler": "health",
+      "method": "GET",
+      "path_expression": "'/health'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 86,
+      "handler": "models",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/models'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 94,
+      "handler": "reports",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 101,
+      "handler": "report",
+      "method": "GET",
+      "path_expression": "'/api/v1/demo/reports/{case_id}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/public_model_gateway.py",
+      "line": 110,
+      "handler": "live",
+      "method": "POST",
+      "path_expression": "'/api/v1/demo/reports/{case_id}/live'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 83,
+      "handler": "index",
+      "method": "GET",
+      "path_expression": "'/research/'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 85,
+      "handler": "asset",
+      "method": "GET",
+      "path_expression": "'/research/{asset}'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 89,
+      "handler": "patients",
+      "method": "GET",
+      "path_expression": "'/research/v1/patients'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 94,
+      "handler": "summary",
+      "method": "GET",
+      "path_expression": "'/research/v1/worklist'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 98,
+      "handler": "history",
+      "method": "GET",
+      "path_expression": "'/research/v1/history'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 102,
+      "handler": "relations",
+      "method": "GET",
+      "path_expression": "'/research/v1/relations'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 106,
+      "handler": "evidence",
+      "method": "GET",
+      "path_expression": "'/research/v1/evidence'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 110,
+      "handler": "action",
+      "method": "POST",
+      "path_expression": "'/research/v1/workflow'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 324,
+      "handler": "setup_page",
+      "method": "GET",
+      "path_expression": "'/setup'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 328,
+      "handler": "setup_script",
+      "method": "GET",
+      "path_expression": "'/setup.js'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 336,
+      "handler": "setup_style",
+      "method": "GET",
+      "path_expression": "'/setup.css'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 340,
+      "handler": "configure",
+      "method": "POST",
+      "path_expression": "'/review/configure'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 353,
+      "handler": "forget",
+      "method": "POST",
+      "path_expression": "'/review/forget'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP06",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 363,
+      "handler": "status",
+      "method": "GET",
+      "path_expression": "'/review/status'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 371,
+      "handler": "import_file",
+      "method": "POST",
+      "path_expression": "'/review/files/import'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 418,
+      "handler": "document_plan",
+      "method": "POST",
+      "path_expression": "'/review/files/plan'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 442,
+      "handler": "evidence",
+      "method": "POST",
+      "path_expression": "'/review/files/evidence'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 459,
+      "handler": "analyze",
+      "method": "POST",
+      "path_expression": "'/review/analyze'",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision"
+    }
+  ],
+  "background_candidates": [
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": 201,
+      "name": "close_clinical_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/biomcp_server.py",
+      "line": 158,
+      "name": "handle_call_tool",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 438,
+      "name": "loop_audit",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 558,
+      "name": "open_loop_rate",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 678,
+      "name": "sync_now",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 713,
+      "name": "get_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/clinical_api.py",
+      "line": 719,
+      "name": "escalation_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/ehr_mcp_server.py",
+      "line": 40,
+      "name": "handle_call_tool",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/fhir_sync.py",
+      "line": 296,
+      "name": "sync_once",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/fhir_sync.py",
+      "line": 500,
+      "name": "sync_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/governance.py",
+      "line": 241,
+      "name": "visible_loops",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 511,
+      "name": "image_scan_status",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_api.py",
+      "line": 518,
+      "name": "image_scan_run",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 221,
+      "name": "scan_study",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 330,
+      "name": "scan_once",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 364,
+      "name": "_scan_once",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/imaging_scanner.py",
+      "line": 510,
+      "name": "scan_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/long_document.py",
+      "line": 175,
+      "name": "_close_worker",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 338,
+      "name": "loop_key",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 821,
+      "name": "loop_audit_events",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP10",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 830,
+      "name": "first_loop_opened",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1361,
+      "name": "scan_study",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1366,
+      "name": "set_scan_study",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1495,
+      "name": "record_scan_run",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1503,
+      "name": "scan_status",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/loop_store.py",
+      "line": 1665,
+      "name": "open_loop_rate",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/outcomes.py",
+      "line": 67,
+      "name": "loop_outcomes",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/pacs_mcp_server.py",
+      "line": 27,
+      "name": "handle_call_tool",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 77,
+      "name": "may_see_loops",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/pilot.py",
+      "line": 82,
+      "name": "reviews_per_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP05",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/safety_clock.py",
+      "line": 64,
+      "name": "scan_for_violations",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/safety_clock.py",
+      "line": 122,
+      "name": "safety_clock_loop",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/temporal_hypergraph.py",
+      "line": 617,
+      "name": "detect_open_loops",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/temporal_hypergraph.py",
+      "line": 624,
+      "name": "detect_closed_loops",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP02",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/clinloop_engine/temporal_hypergraph.py",
+      "line": 631,
+      "name": "get_all_loops",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    },
+    {
+      "file": "src/model.py",
+      "line": 22,
+      "name": "detect_loops",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP01",
+      "approval_status": "pending_user_release_decision",
+      "note": "Not a purity claim; direct primitive invocation is not a remotely authorized entrypoint"
+    }
+  ],
+  "additional_primitives_and_runtime": [
+    {
+      "file": "src/clinloop_engine/research_pipeline.py",
+      "line": 119,
+      "symbol": "analyse_snapshot",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "fhir-ingest uses exact patient prevalidation, actual typed pipeline, source_complete=False",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/instance_store.py",
+      "line": 117,
+      "symbol": "ResearchInstanceStore.ingest",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "fhir-ingest under durable preaudit, exact partition and request+store CAS",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/instance_store.py",
+      "line": 109,
+      "symbol": "ResearchInstanceStore.load",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "Only patient-bound evidence/history callback paths; direct library invocation not remote authorization",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/research_worklist.py",
+      "line": 87,
+      "symbol": "ResearchWorklist.summary",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "summary/export/analytics under list+count; exact partition query before content",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/research_worklist.py",
+      "line": 149,
+      "symbol": "ResearchWorklist.action",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "workflow explicit permission and verified principal actor; no clinical closure",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/research_worklist.py",
+      "line": 124,
+      "symbol": "ResearchWorklist.evidence",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "exact patient and independent evidence permission every chunk",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/source_envelope.py",
+      "line": 30,
+      "symbol": "SourceEnvelope.from_extraction",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "document-upload service ingest, exact source/patient, explicit supported UTF8/HTML/RTF",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/source_envelope.py",
+      "line": 95,
+      "symbol": "SourceEnvelope.read",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "document-evidence fresh evidence permission and digest verified patient blob",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/authorized_sources.py",
+      "line": 114,
+      "symbol": "AuthorizedSources.context",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "model-context model+evidence; immutable source context only, no inference",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/authorized_sources.py",
+      "line": 153,
+      "symbol": "AuthorizedSources.job",
+      "disposition": "secured_local_implementation",
+      "proposal_id": null,
+      "note": "local explicit queue/run/status/cancel; exact identity/credential/policy root and CAS",
+      "approval_status": "bounded_engineering_implementation"
+    },
+    {
+      "file": "src/clinloop_engine/long_document.py",
+      "line": 231,
+      "symbol": "process_document",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "note": "Model/process inference not enabled",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/long_document.py",
+      "line": 186,
+      "symbol": "_invoke",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "note": "Child process runner not enabled",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/document_reader.py",
+      "line": 74,
+      "symbol": "extract_text",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "note": "Native/image parser not enabled",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/document_reader.py",
+      "line": 338,
+      "symbol": "outside_report_resource",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "note": "Clinical filing and inferred report patient data not enabled",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_file_import.py",
+      "line": 275,
+      "symbol": "import_document",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP09",
+      "note": "Subprocess/native OCR parser not enabled",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 176,
+      "symbol": "provider_request",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "note": "No arbitrary credential/provider transport",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/local_llm_engine.py",
+      "line": 215,
+      "symbol": "generate_clinical_text",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "note": "No local inference activation",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/research_preview.py",
+      "line": 25,
+      "symbol": "create_preview",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP07",
+      "note": "Separate old preview factory remains unavailable in secured serving app",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/research_report_gateway.py",
+      "line": 238,
+      "symbol": "create_app",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "note": "Legacy shared-token factory cannot substitute for patient authorization",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/ct_organs.py",
+      "line": 378,
+      "symbol": "analyze_ct_series",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP04",
+      "note": "Multiprocess image operation unqualified",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/fhir_folder.py",
+      "line": 201,
+      "symbol": "main",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "note": "Offline bulk/filesystem ingestion requires explicit source acquisition boundary",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/mimic_ingest.py",
+      "line": 268,
+      "symbol": "main",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "note": "Dataset/CLI ingestion not new patient-authorized HTTP feature",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/omop_ingest.py",
+      "line": 262,
+      "symbol": "main",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP03",
+      "note": "Dataset/CLI ingestion not new patient-authorized HTTP feature",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": null,
+      "symbol": "dynamic page routes and static mount",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP08",
+      "note": "Removed from supported runtime composition",
+      "approval_status": "pending_user_release_decision"
+    },
+    {
+      "file": "src/clinloop_engine/api.py",
+      "line": null,
+      "symbol": "legacy lifespan task creation",
+      "disposition": "proposed_release_exclusion",
+      "proposal_id": "XP11",
+      "note": "Removed from supported runtime; no job autostart",
+      "approval_status": "pending_user_release_decision"
+    }
+  ],
+  "limitations": [
+    "119 baseline decorator entries are not all current operation contracts",
+    "36 candidates are not a complete purity or reachability proof",
+    "Every exclusion proposal remains pending user release decision",
+    "Current static/dynamic/CLI/factory reachability must be reconciled by root runtime inventory"
+  ],
+  "enabled_t19b": [
+    {
+      "operation": "document-upload",
+      "required_actions": [
+        "ingest"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "document-evidence",
+      "required_actions": [
+        "evidence"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "model-context",
+      "required_actions": [
+        "model",
+        "evidence"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "fhir-ingest",
+      "required_actions": [
+        "ingest"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "analytics",
+      "required_actions": [
+        "list",
+        "count"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "job-enqueue",
+      "required_actions": [
+        "ingest"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "job-status",
+      "required_actions": [
+        "ingest"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "job-run",
+      "required_actions": [
+        "ingest"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    },
+    {
+      "operation": "job-cancel",
+      "required_actions": [
+        "ingest"
+      ],
+      "tests": [
+        "tests/test_t19b_independent.py",
+        "tests/test_t19b_source_roundtrip.py",
+        "tests/test_t19b_job_failure.py"
+      ],
+      "implementation": "src/clinloop_engine/authorized_sources.py"
+    }
+  ],
+  "original_t19_matrix": "T19_AUTHORIZATION_MATRIX.json",
+  "clinical_use_authorized": false
+}

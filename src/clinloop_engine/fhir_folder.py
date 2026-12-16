@@ -65,7 +65,7 @@ def _local_refs(node, full_urls: Dict[str, str], stats: Counter, key: str = "") 
             _local_refs(v, full_urls, stats, key)
 
 
-def iter_folder(path: str, stats: Counter) -> Iterator[Dict]:
+def iter_folder(path: str, stats: Counter, source_identity=None, record_original=None) -> Iterator[Dict]:
     """Every resource in the folder, references made local. Unreadable files and lines are counted."""
     files = sorted(os.path.join(d, f) for d, _, names in os.walk(path) for f in names
                    if f.endswith((".ndjson", ".json")))
@@ -84,7 +84,12 @@ def iter_folder(path: str, stats: Counter) -> Iterator[Dict]:
                         stats["unreadable_lines"] += 1
                         continue
                     if isinstance(r, dict) and r.get("resourceType"):
-                        _local_refs(r, {}, stats)
+                        from .source_identity import validate_source_scope
+                        validate_source_scope([r], source_identity)
+                        if record_original:
+                            record_original([r])
+                        if source_identity is None:
+                            _local_refs(r, {}, stats)
                         yield r
             continue
         try:
@@ -95,6 +100,14 @@ def iter_folder(path: str, stats: Counter) -> Iterator[Dict]:
             continue
         if not isinstance(doc, dict):
             stats["unreadable_files"] += 1
+            continue
+        from .source_identity import validate_source_scope
+        validate_source_scope(doc, source_identity)
+        if record_original:
+            record_original(doc)
+        if source_identity is not None:
+            from .fhir_ingest import resolved_resources
+            yield from resolved_resources(doc, source_identity=source_identity)
             continue
         if doc.get("resourceType") != "Bundle":
             _local_refs(doc, {}, stats)
@@ -108,29 +121,27 @@ def iter_folder(path: str, stats: Counter) -> Iterator[Dict]:
             yield e["resource"]
 
 
-def load_resources(path: str) -> List[Dict]:
-    """A FHIR export as a list of resources: a folder (bundles and NDJSON, as above) or one JSON file
-    (a Bundle or a resource). For the validation tools, which work on samples that fit in memory."""
+def load_resources(path: str, source_identity=None) -> List[Dict]:
+    """Resolve an export before discarding its Bundle identity context."""
     if os.path.isdir(path):
-        return list(iter_folder(path, Counter()))
-    with open(path, encoding="utf-8") as f:
+        return list(iter_folder(path, Counter(), source_identity=source_identity))
+    with open(path, encoding='utf-8') as f:
         doc = json.load(f)
-    if isinstance(doc, list):
-        return doc
-    if doc.get("resourceType") == "Bundle":
-        return [e["resource"] for e in doc.get("entry", []) if isinstance(e, dict) and isinstance(e.get("resource"), dict)]
-    return [doc]
+    from .fhir_ingest import resolved_resources
+    return resolved_resources(doc, source_identity=source_identity)
 
 
 class FolderClient:
     """Looks like BulkFHIRClient to the sync: changed_patients() loads the folder into the local copy."""
 
-    def __init__(self, path: str):
+    def __init__(self, path: str, source_identity=None):
+        self.source_identity = source_identity
         self.path = path
         self.store: Optional[LoopStore] = None
         self.stats: Counter = Counter()
 
     def bind(self, store: LoopStore) -> "FolderClient":
+        store.assert_source(self.source_identity)
         self.store = store
         return self
 
@@ -139,7 +150,8 @@ class FolderClient:
             raise FolderError("Folder client is not bound to a loop store")
         patients: Set[str] = set()
         batch: List[Tuple[str, Optional[str], str, Dict]] = []
-        for r in iter_folder(self.path, self.stats):
+        for r in iter_folder(self.path, self.stats, self.source_identity,
+                             self.store.record_source_resources if self.source_identity else None):
             if not r.get("id"):
                 self.stats["resources_without_id"] += 1
                 continue
@@ -148,6 +160,8 @@ class FolderClient:
             if pid:
                 patients.add(pid)
             else:
+                if self.source_identity is not None:
+                    raise FolderError('FHIR patient source identity is unresolved')
                 self.stats["resources_without_patient"] += 1
             self.stats["resources"] += 1
             self.stats[f"type:{rtype}"] += 1
@@ -165,7 +179,7 @@ class FolderClient:
 def run_folder(path: str, store: LoopStore, now: Optional[datetime] = None) -> Dict:
     """Load the folder and evaluate every patient in it. Returns a summary with counts only."""
     from .fhir_sync import sync_once
-    client = FolderClient(path)
+    client = FolderClient(path, source_identity=store.source_identity)
     started = time.monotonic()
     result = sync_once(store, client, source="folder-run", now=now)
     elapsed = time.monotonic() - started
@@ -198,7 +212,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     else:
         db = args.db
     try:
-        summary = run_folder(args.folder, LoopStore(db), now=now)
+        from .source_identity import source_from_env
+        summary = run_folder(args.folder, LoopStore(db, source_identity=source_from_env()), now=now)
     except FolderError as e:
         print(f"Error: {e}", file=sys.stderr)
         return 1

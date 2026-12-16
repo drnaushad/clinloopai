@@ -1,0 +1,892 @@
+{
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "examples": [
+    {
+      "id": "p01_en",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae",
+        "original_text": "Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [
+          {
+            "id": "FindingMention-v1-d2023a3770420a7d09ae835fd6b0306ead437af256701ca4bb0fe0fe24a05348",
+            "evidence": {
+              "start": 0,
+              "end": 47,
+              "quote": "Left breast mass A at 2 o’clock measuring 12 mm",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "assertion": "present",
+            "laterality": "left",
+            "label": "A",
+            "clock": {
+              "start": 22,
+              "end": 31,
+              "quote": "2 o’clock",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "12",
+                "unit": "mm",
+                "evidence": {
+                  "start": 42,
+                  "end": 47,
+                  "quote": "12 mm",
+                  "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          },
+          {
+            "id": "FindingMention-v1-3399b09e7e3d062d5804fcc6c8d608be66bbbbe1d4590ae72daebd5d7d428dd0",
+            "evidence": {
+              "start": 49,
+              "end": 95,
+              "quote": "Left breast mass B at 4 o’clock measuring 8 mm",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "assertion": "present",
+            "laterality": "left",
+            "label": "B",
+            "clock": {
+              "start": 71,
+              "end": 80,
+              "quote": "4 o’clock",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "8",
+                "unit": "mm",
+                "evidence": {
+                  "start": 91,
+                  "end": 95,
+                  "quote": "8 mm",
+                  "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          }
+        ],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 97,
+              "end": 133,
+              "quote": "Biopsy of both masses is recommended",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "finding_ids": [
+              "FindingMention-v1-3399b09e7e3d062d5804fcc6c8d608be66bbbbe1d4590ae72daebd5d7d428dd0",
+              "FindingMention-v1-d2023a3770420a7d09ae835fd6b0306ead437af256701ca4bb0fe0fe24a05348"
+            ],
+            "group_id": "TargetGroup-v1-1571c69ff7c636b03288784dc8c4498156f98ae01b37cd4f3db201b554b90dbc"
+          }
+        ],
+        "report_assessments": [],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-1571c69ff7c636b03288784dc8c4498156f98ae01b37cd4f3db201b554b90dbc",
+            "evidence": {
+              "start": 107,
+              "end": 118,
+              "quote": "both masses",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "exact": 2,
+            "minimum": null,
+            "assignment": "explicit",
+            "members": [
+              "FindingMention-v1-3399b09e7e3d062d5804fcc6c8d608be66bbbbe1d4590ae72daebd5d7d428dd0",
+              "FindingMention-v1-d2023a3770420a7d09ae835fd6b0306ead437af256701ca4bb0fe0fe24a05348"
+            ]
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-6007e86681fe97cee76ccbe8291aad63e01583ab18033a5fd5c7b0d425adb45d",
+            "scope_id": "TargetGroup-v1-1571c69ff7c636b03288784dc8c4498156f98ae01b37cd4f3db201b554b90dbc",
+            "coverage_mode": "all_explicit",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 97,
+              "end": 133,
+              "quote": "Biopsy of both masses is recommended",
+              "revision_id": "DocumentRevision-v1-8fdd9903b15c76652235a0459cecc78321d4a593064bef74a6856038b33f32ae"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p01_ko",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48",
+        "original_text": "좌측 유방 2시 방향 종괴 A 12 mm. 좌측 유방 4시 방향 종괴 B 8 mm. 두 종괴 모두 조직검사를 권고합니다.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [
+          {
+            "id": "FindingMention-v1-3aed843144ffad8e0afc89214d30f1577915fa856c6b56cee4c6e1bb9f95704a",
+            "evidence": {
+              "start": 0,
+              "end": 22,
+              "quote": "좌측 유방 2시 방향 종괴 A 12 mm",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "assertion": "present",
+            "laterality": "left",
+            "label": "A",
+            "clock": {
+              "start": 6,
+              "end": 11,
+              "quote": "2시 방향",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "12",
+                "unit": "mm",
+                "evidence": {
+                  "start": 17,
+                  "end": 22,
+                  "quote": "12 mm",
+                  "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          },
+          {
+            "id": "FindingMention-v1-1676cb442a98e925db8da594c798d2719bc90f17b3c154bc6f604090ff212a86",
+            "evidence": {
+              "start": 24,
+              "end": 45,
+              "quote": "좌측 유방 4시 방향 종괴 B 8 mm",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "assertion": "present",
+            "laterality": "left",
+            "label": "B",
+            "clock": {
+              "start": 30,
+              "end": 35,
+              "quote": "4시 방향",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "8",
+                "unit": "mm",
+                "evidence": {
+                  "start": 41,
+                  "end": 45,
+                  "quote": "8 mm",
+                  "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          }
+        ],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 47,
+              "end": 66,
+              "quote": "두 종괴 모두 조직검사를 권고합니다",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "finding_ids": [
+              "FindingMention-v1-1676cb442a98e925db8da594c798d2719bc90f17b3c154bc6f604090ff212a86",
+              "FindingMention-v1-3aed843144ffad8e0afc89214d30f1577915fa856c6b56cee4c6e1bb9f95704a"
+            ],
+            "group_id": "TargetGroup-v1-54181e9f03df05b7e8aa831adff1820027c1e5a078c43fff7b6e993f385acaa3"
+          }
+        ],
+        "report_assessments": [],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-54181e9f03df05b7e8aa831adff1820027c1e5a078c43fff7b6e993f385acaa3",
+            "evidence": {
+              "start": 47,
+              "end": 54,
+              "quote": "두 종괴 모두",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "exact": 2,
+            "minimum": null,
+            "assignment": "explicit",
+            "members": [
+              "FindingMention-v1-1676cb442a98e925db8da594c798d2719bc90f17b3c154bc6f604090ff212a86",
+              "FindingMention-v1-3aed843144ffad8e0afc89214d30f1577915fa856c6b56cee4c6e1bb9f95704a"
+            ]
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-4942d8dadf86cc94c506b48f29af2ac140a0ad510babca972ad16f7950499243",
+            "scope_id": "TargetGroup-v1-54181e9f03df05b7e8aa831adff1820027c1e5a078c43fff7b6e993f385acaa3",
+            "coverage_mode": "all_explicit",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 47,
+              "end": 66,
+              "quote": "두 종괴 모두 조직검사를 권고합니다",
+              "revision_id": "DocumentRevision-v1-f98b1028363224da50a91e45ad80801cf5a0598cd08fc993e9b8312f36747c48"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p05_en",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373",
+        "original_text": "Left breast mass A 10 mm. Right breast mass B 8 mm. Overall assessment: BI-RADS 4. Biopsy is recommended; the target is not specified.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [
+          {
+            "id": "FindingMention-v1-b3e6f0453dd789dc137634aed6de82670860b1394dd7b370b59eafa925540465",
+            "evidence": {
+              "start": 0,
+              "end": 24,
+              "quote": "Left breast mass A 10 mm",
+              "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+            },
+            "assertion": "present",
+            "laterality": "left",
+            "label": "A",
+            "clock": null,
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "10",
+                "unit": "mm",
+                "evidence": {
+                  "start": 19,
+                  "end": 24,
+                  "quote": "10 mm",
+                  "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          },
+          {
+            "id": "FindingMention-v1-611e7c4ffa36f395bdb7d4b3314b525a96fc23098c866952d0f35865b46a0e49",
+            "evidence": {
+              "start": 26,
+              "end": 50,
+              "quote": "Right breast mass B 8 mm",
+              "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+            },
+            "assertion": "present",
+            "laterality": "right",
+            "label": "B",
+            "clock": null,
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "8",
+                "unit": "mm",
+                "evidence": {
+                  "start": 46,
+                  "end": 50,
+                  "quote": "8 mm",
+                  "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          }
+        ],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 83,
+              "end": 104,
+              "quote": "Biopsy is recommended",
+              "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+            },
+            "finding_ids": [],
+            "group_id": null
+          }
+        ],
+        "report_assessments": [
+          {
+            "value": "4",
+            "evidence": {
+              "start": 72,
+              "end": 81,
+              "quote": "BI-RADS 4",
+              "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+            }
+          }
+        ],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-fa40defda934f4bdad53167a9fc581a9a0b563b84a04214f6259bcc38fa24f4d",
+            "evidence": {
+              "start": 83,
+              "end": 104,
+              "quote": "Biopsy is recommended",
+              "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+            },
+            "exact": null,
+            "minimum": null,
+            "assignment": "unresolved",
+            "members": []
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-6345539d783e838f79f812bccaab885903a3dabf093f39d6ce850b163d27dd60",
+            "scope_id": "TargetGroup-v1-fa40defda934f4bdad53167a9fc581a9a0b563b84a04214f6259bcc38fa24f4d",
+            "coverage_mode": "unresolved_group",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 83,
+              "end": 104,
+              "quote": "Biopsy is recommended",
+              "revision_id": "DocumentRevision-v1-448546e17ed4fda6662572ac9ec855cf0d71d36f99e6fd246814f8c5db206373"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established.",
+          "Action target unresolved; no coverage or closure inferred."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p05_ko",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b",
+        "original_text": "좌측 유방 종괴 A 10 mm. 우측 유방 종괴 B 8 mm. 종합 판정: BI-RADS 4. 생검을 권고하며 대상은 명시하지 않았습니다.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [
+          {
+            "id": "FindingMention-v1-67f6d6e402780572e6e4b3e1aefd5fd371b16ed3753dc2a43cab814906f0ed8f",
+            "evidence": {
+              "start": 0,
+              "end": 16,
+              "quote": "좌측 유방 종괴 A 10 mm",
+              "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+            },
+            "assertion": "present",
+            "laterality": "left",
+            "label": "A",
+            "clock": null,
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "10",
+                "unit": "mm",
+                "evidence": {
+                  "start": 11,
+                  "end": 16,
+                  "quote": "10 mm",
+                  "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          },
+          {
+            "id": "FindingMention-v1-1401a1c70d1aeade1c3fd696ed73de8a7e5d4d76cc51e9398cbc5f0bb24ebc92",
+            "evidence": {
+              "start": 18,
+              "end": 33,
+              "quote": "우측 유방 종괴 B 8 mm",
+              "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+            },
+            "assertion": "present",
+            "laterality": "right",
+            "label": "B",
+            "clock": null,
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "8",
+                "unit": "mm",
+                "evidence": {
+                  "start": 29,
+                  "end": 33,
+                  "quote": "8 mm",
+                  "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          }
+        ],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 53,
+              "end": 76,
+              "quote": "생검을 권고하며 대상은 명시하지 않았습니다",
+              "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+            },
+            "finding_ids": [],
+            "group_id": null
+          }
+        ],
+        "report_assessments": [
+          {
+            "value": "4",
+            "evidence": {
+              "start": 42,
+              "end": 51,
+              "quote": "BI-RADS 4",
+              "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+            }
+          }
+        ],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-0ec6f2dbfcf633408569b98cda8b2f3b813229d4dc5dbcd4755b567fdd842044",
+            "evidence": {
+              "start": 53,
+              "end": 76,
+              "quote": "생검을 권고하며 대상은 명시하지 않았습니다",
+              "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+            },
+            "exact": null,
+            "minimum": null,
+            "assignment": "unresolved",
+            "members": []
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-8df1eac6d40379d14eba4caa2ed5e97b401dd0ce29b35771125472b382c1982d",
+            "scope_id": "TargetGroup-v1-0ec6f2dbfcf633408569b98cda8b2f3b813229d4dc5dbcd4755b567fdd842044",
+            "coverage_mode": "unresolved_group",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 53,
+              "end": 76,
+              "quote": "생검을 권고하며 대상은 명시하지 않았습니다",
+              "revision_id": "DocumentRevision-v1-f31332ebf1805bf2b1588e53601668f62aafa7d6f76b8d390530dbc8e6bc951b"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established.",
+          "Action target unresolved; no coverage or closure inferred."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p09_en",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-9449b20450ac110cdf7f1c108306961cd064566a18abe2b19195ae6576420e6e",
+        "original_text": "Multiple left breast masses. Biopsy of these masses is recommended; individual targets are not distinguished.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 29,
+              "end": 66,
+              "quote": "Biopsy of these masses is recommended",
+              "revision_id": "DocumentRevision-v1-9449b20450ac110cdf7f1c108306961cd064566a18abe2b19195ae6576420e6e"
+            },
+            "finding_ids": [],
+            "group_id": "TargetGroup-v1-be495899a360d69aa18a57065f80f44165d8f7392639ad5eaf6815d159146534"
+          }
+        ],
+        "report_assessments": [],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-be495899a360d69aa18a57065f80f44165d8f7392639ad5eaf6815d159146534",
+            "evidence": {
+              "start": 0,
+              "end": 27,
+              "quote": "Multiple left breast masses",
+              "revision_id": "DocumentRevision-v1-9449b20450ac110cdf7f1c108306961cd064566a18abe2b19195ae6576420e6e"
+            },
+            "exact": null,
+            "minimum": 2,
+            "assignment": "unresolved",
+            "members": []
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-f2deded9e43f9e262ef1ed0eede23ba7cf9a442f8a848f5277a40f057d899a13",
+            "scope_id": "TargetGroup-v1-be495899a360d69aa18a57065f80f44165d8f7392639ad5eaf6815d159146534",
+            "coverage_mode": "unresolved_group",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 29,
+              "end": 66,
+              "quote": "Biopsy of these masses is recommended",
+              "revision_id": "DocumentRevision-v1-9449b20450ac110cdf7f1c108306961cd064566a18abe2b19195ae6576420e6e"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established.",
+          "Action target unresolved; no coverage or closure inferred."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p09_ko",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-341101a2e7d8cbfdee962351e295f1c7fa8e307d49a307f8e17ca9495e61097a",
+        "original_text": "좌측 유방 다발성 종괴. 이 종괴들의 조직검사를 권고하나 개별 대상을 구분하지 않았습니다.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 14,
+              "end": 49,
+              "quote": "이 종괴들의 조직검사를 권고하나 개별 대상을 구분하지 않았습니다",
+              "revision_id": "DocumentRevision-v1-341101a2e7d8cbfdee962351e295f1c7fa8e307d49a307f8e17ca9495e61097a"
+            },
+            "finding_ids": [],
+            "group_id": "TargetGroup-v1-671f88793cf9606ced10154e2b699c767996161cd601def13c1d245eea428021"
+          }
+        ],
+        "report_assessments": [],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-671f88793cf9606ced10154e2b699c767996161cd601def13c1d245eea428021",
+            "evidence": {
+              "start": 0,
+              "end": 12,
+              "quote": "좌측 유방 다발성 종괴",
+              "revision_id": "DocumentRevision-v1-341101a2e7d8cbfdee962351e295f1c7fa8e307d49a307f8e17ca9495e61097a"
+            },
+            "exact": null,
+            "minimum": 2,
+            "assignment": "unresolved",
+            "members": []
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-23776a05060aa4a5c5a4893c8774b0b31b2dad9ad73f16adb23664d392aa65c2",
+            "scope_id": "TargetGroup-v1-671f88793cf9606ced10154e2b699c767996161cd601def13c1d245eea428021",
+            "coverage_mode": "unresolved_group",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 14,
+              "end": 49,
+              "quote": "이 종괴들의 조직검사를 권고하나 개별 대상을 구분하지 않았습니다",
+              "revision_id": "DocumentRevision-v1-341101a2e7d8cbfdee962351e295f1c7fa8e307d49a307f8e17ca9495e61097a"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established.",
+          "Action target unresolved; no coverage or closure inferred."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p10_en",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-cbbdb7b3bb47fa8d3eeaf0220d20aa2da0def289b32afff1548df67dc0bb25cc",
+        "original_text": "Breast mass A 10 mm, recorded as left and right with unresolved laterality. Biopsy of mass A is recommended.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [
+          {
+            "id": "FindingMention-v1-3a7f77f69ba536a8d9edbcfc5c66a8a5ea8a8df0d0bfa8daf9f008850ad38199",
+            "evidence": {
+              "start": 0,
+              "end": 74,
+              "quote": "Breast mass A 10 mm, recorded as left and right with unresolved laterality",
+              "revision_id": "DocumentRevision-v1-cbbdb7b3bb47fa8d3eeaf0220d20aa2da0def289b32afff1548df67dc0bb25cc"
+            },
+            "assertion": "conflicting",
+            "laterality": "conflicting",
+            "label": "A",
+            "clock": null,
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "10",
+                "unit": "mm",
+                "evidence": {
+                  "start": 14,
+                  "end": 19,
+                  "quote": "10 mm",
+                  "revision_id": "DocumentRevision-v1-cbbdb7b3bb47fa8d3eeaf0220d20aa2da0def289b32afff1548df67dc0bb25cc"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          }
+        ],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 76,
+              "end": 107,
+              "quote": "Biopsy of mass A is recommended",
+              "revision_id": "DocumentRevision-v1-cbbdb7b3bb47fa8d3eeaf0220d20aa2da0def289b32afff1548df67dc0bb25cc"
+            },
+            "finding_ids": [
+              "FindingMention-v1-3a7f77f69ba536a8d9edbcfc5c66a8a5ea8a8df0d0bfa8daf9f008850ad38199"
+            ],
+            "group_id": null
+          }
+        ],
+        "report_assessments": [],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-9996bfc23f0198631f2a5fca3eaf433ed56bff7cc4482029c0c55f576a6d3061",
+            "evidence": {
+              "start": 76,
+              "end": 107,
+              "quote": "Biopsy of mass A is recommended",
+              "revision_id": "DocumentRevision-v1-cbbdb7b3bb47fa8d3eeaf0220d20aa2da0def289b32afff1548df67dc0bb25cc"
+            },
+            "exact": 1,
+            "minimum": null,
+            "assignment": "unresolved",
+            "members": [
+              "FindingMention-v1-3a7f77f69ba536a8d9edbcfc5c66a8a5ea8a8df0d0bfa8daf9f008850ad38199"
+            ]
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-cc796cb91a087debbd89696dfe813ab7c5b2f23f94c801344728c93ef5a9572e",
+            "scope_id": "TargetGroup-v1-9996bfc23f0198631f2a5fca3eaf433ed56bff7cc4482029c0c55f576a6d3061",
+            "coverage_mode": "unresolved_group",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 76,
+              "end": 107,
+              "quote": "Biopsy of mass A is recommended",
+              "revision_id": "DocumentRevision-v1-cbbdb7b3bb47fa8d3eeaf0220d20aa2da0def289b32afff1548df67dc0bb25cc"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    },
+    {
+      "id": "p10_ko",
+      "output": {
+        "profile": "breast-text-draft.v1",
+        "revision_id": "DocumentRevision-v1-05c6724c0003b5d4c274744b18e5b07e6392cac7690e6a3ab8a95c807ea0b616",
+        "original_text": "유방 종괴 A 10 mm, 좌측 및 우측으로 기재되어 방향 불일치 미해결. 종괴 A 생검을 권고합니다.",
+        "source_namespace": "22b34f259b8e5402b7ef003e3d5fca6e791bc905cd9534cbbf451549757d5af8",
+        "patient_id": "p",
+        "findings": [
+          {
+            "id": "FindingMention-v1-c2efe224baf120fa68c74399322ed33d1f53c5918c83cddfd6e2013ed8045a94",
+            "evidence": {
+              "start": 0,
+              "end": 40,
+              "quote": "유방 종괴 A 10 mm, 좌측 및 우측으로 기재되어 방향 불일치 미해결",
+              "revision_id": "DocumentRevision-v1-05c6724c0003b5d4c274744b18e5b07e6392cac7690e6a3ab8a95c807ea0b616"
+            },
+            "assertion": "conflicting",
+            "laterality": "conflicting",
+            "label": "A",
+            "clock": null,
+            "quadrant": null,
+            "measurements": [
+              {
+                "value": "10",
+                "unit": "mm",
+                "evidence": {
+                  "start": 8,
+                  "end": 13,
+                  "quote": "10 mm",
+                  "revision_id": "DocumentRevision-v1-05c6724c0003b5d4c274744b18e5b07e6392cac7690e6a3ab8a95c807ea0b616"
+                }
+              }
+            ],
+            "birads": null,
+            "references": []
+          }
+        ],
+        "actions": [
+          {
+            "action": "biopsy_unspecified",
+            "assertion": "recommended",
+            "evidence": {
+              "start": 42,
+              "end": 56,
+              "quote": "종괴 A 생검을 권고합니다",
+              "revision_id": "DocumentRevision-v1-05c6724c0003b5d4c274744b18e5b07e6392cac7690e6a3ab8a95c807ea0b616"
+            },
+            "finding_ids": [
+              "FindingMention-v1-c2efe224baf120fa68c74399322ed33d1f53c5918c83cddfd6e2013ed8045a94"
+            ],
+            "group_id": null
+          }
+        ],
+        "report_assessments": [],
+        "groups": [
+          {
+            "id": "TargetGroup-v1-b477592ebbdf4635339a0f474eac31b868c90b34f7b419812a1706e87bfd0078",
+            "evidence": {
+              "start": 42,
+              "end": 56,
+              "quote": "종괴 A 생검을 권고합니다",
+              "revision_id": "DocumentRevision-v1-05c6724c0003b5d4c274744b18e5b07e6392cac7690e6a3ab8a95c807ea0b616"
+            },
+            "exact": 1,
+            "minimum": null,
+            "assignment": "unresolved",
+            "members": [
+              "FindingMention-v1-c2efe224baf120fa68c74399322ed33d1f53c5918c83cddfd6e2013ed8045a94"
+            ]
+          }
+        ],
+        "obligations": [
+          {
+            "id": "ObligationInstance-v1-0af0b38e4c9f98c14d1669a8fd7142798347a9b8a7620a05eda486dc4f2b43bf",
+            "scope_id": "TargetGroup-v1-b477592ebbdf4635339a0f474eac31b868c90b34f7b419812a1706e87bfd0078",
+            "coverage_mode": "unresolved_group",
+            "rule_id": "R018",
+            "rule_version": "breast-text-draft.v1",
+            "action": "biopsy_unspecified",
+            "milestone": "sampling_performed",
+            "recommendation": {
+              "start": 42,
+              "end": 56,
+              "quote": "종괴 A 생검을 권고합니다",
+              "revision_id": "DocumentRevision-v1-05c6724c0003b5d4c274744b18e5b07e6392cac7690e6a3ab8a95c807ea0b616"
+            },
+            "due_at": null,
+            "deadline_basis": "unresolved",
+            "episode_status": "unresolved",
+            "authorizes_closure": false
+          }
+        ],
+        "issues": [
+          "Document completeness and biological mention equivalence are not established."
+        ],
+        "completeness": "not_established",
+        "authorizes_closure": false
+      }
+    }
+  ]
+}

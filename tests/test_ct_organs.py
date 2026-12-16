@@ -251,7 +251,7 @@ class TestCTOrgansAPI(unittest.TestCase):
     def setUp(self):
         from fastapi.testclient import TestClient
         from src.clinloop_engine import clinical_api
-        from src.clinloop_engine.api import app
+        from tests.legacy_api_fixture import app
         from src.clinloop_engine.loop_store import LoopStore
         clinical_api.set_store(LoopStore())
         self.client = TestClient(app)

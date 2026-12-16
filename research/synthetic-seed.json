@@ -1,0 +1,1067 @@
+{
+  "schema": "clinloop.t10.synthetic-seed.v1",
+  "synthetic_only": true,
+  "patients": [
+    {
+      "patient_id": "synthetic-a",
+      "label_key": "patient_a",
+      "snapshots": [
+        {
+          "as_of": "2026-11-05T00:00:00+00:00",
+          "bundle": {
+            "resourceType": "Bundle",
+            "type": "collection",
+            "entry": [
+              {
+                "resource": {
+                  "resourceType": "Patient",
+                  "id": "synthetic-a",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-a"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "DiagnosticReport",
+                  "id": "synthetic-a-report",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-a"
+                  },
+                  "status": "final",
+                  "issued": "2026-11-01T00:00:00Z",
+                  "conclusion": "Left breast mass A 12 mm. Biopsy of mass A is recommended. Left breast mass B 8 mm. Biopsy of mass B is recommended."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "as_of": "2026-11-06T00:00:00+00:00",
+          "bundle": {
+            "resourceType": "Bundle",
+            "type": "collection",
+            "entry": [
+              {
+                "resource": {
+                  "resourceType": "Patient",
+                  "id": "synthetic-a",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-a"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "DiagnosticReport",
+                  "id": "synthetic-a-report",
+                  "meta": {
+                    "versionId": "2"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-a"
+                  },
+                  "status": "final",
+                  "issued": "2026-11-01T00:00:00Z",
+                  "conclusion": "Left breast mass A 14 mm. Biopsy of mass A is recommended. Left breast mass B 8 mm. Biopsy of mass B is recommended."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "patient_id": "synthetic-b",
+      "label_key": "patient_b",
+      "snapshots": [
+        {
+          "as_of": "2026-12-02T00:00:00+00:00",
+          "bundle": {
+            "resourceType": "Bundle",
+            "type": "collection",
+            "entry": [
+              {
+                "resource": {
+                  "resourceType": "Patient",
+                  "id": "synthetic-b",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "DiagnosticReport",
+                  "id": "synthetic-b-original",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "final",
+                  "issued": "2026-11-01T00:00:00Z",
+                  "conclusion": "Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.",
+                  "encounter": {
+                    "reference": "Encounter/synthetic-b-e0"
+                  },
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o0"
+                    }
+                  ],
+                  "result": [
+                    {
+                      "reference": "Observation/synthetic-b-bindA"
+                    },
+                    {
+                      "reference": "Observation/synthetic-b-bindB"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "EpisodeOfCare",
+                  "id": "synthetic-b-ep1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "active"
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "EpisodeOfCare",
+                  "id": "synthetic-b-ep2",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "active"
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Encounter",
+                  "id": "synthetic-b-e0",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "finished",
+                  "episodeOfCare": [
+                    {
+                      "reference": "EpisodeOfCare/synthetic-b-ep1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Encounter",
+                  "id": "synthetic-b-e1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "finished",
+                  "episodeOfCare": [
+                    {
+                      "reference": "EpisodeOfCare/synthetic-b-ep1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Encounter",
+                  "id": "synthetic-b-old",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "finished",
+                  "episodeOfCare": [
+                    {
+                      "reference": "EpisodeOfCare/synthetic-b-ep2"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "ServiceRequest",
+                  "id": "synthetic-b-o0",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "active",
+                  "intent": "order",
+                  "authoredOn": "2026-11-01T00:00:00Z",
+                  "requester": {
+                    "reference": "PractitionerRole/synthetic-b-lead"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "ServiceRequest",
+                  "id": "synthetic-b-o1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "active",
+                  "intent": "order",
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o0"
+                    }
+                  ],
+                  "requester": {
+                    "reference": "PractitionerRole/synthetic-b-lead"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "PractitionerRole",
+                  "id": "synthetic-b-lead",
+                  "meta": {
+                    "versionId": "1"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "BodyStructure",
+                  "id": "synthetic-b-A",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Specimen",
+                  "id": "synthetic-b-sA",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "available",
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-b-A"
+                      }
+                    }
+                  ],
+                  "request": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Observation",
+                  "id": "synthetic-b-bindA",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "final",
+                  "focus": [
+                    {
+                      "reference": "BodyStructure/synthetic-b-A"
+                    }
+                  ],
+                  "derivedFrom": [
+                    {
+                      "reference": "DiagnosticReport/synthetic-b-original/_history/1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:mention",
+                      "extension": [
+                        {
+                          "url": "start",
+                          "valueInteger": 0
+                        },
+                        {
+                          "url": "end",
+                          "valueInteger": 47
+                        },
+                        {
+                          "url": "text-sha256",
+                          "valueString": "d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "BodyStructure",
+                  "id": "synthetic-b-B",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Specimen",
+                  "id": "synthetic-b-sB",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "available",
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-b-B"
+                      }
+                    }
+                  ],
+                  "request": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Observation",
+                  "id": "synthetic-b-bindB",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "final",
+                  "focus": [
+                    {
+                      "reference": "BodyStructure/synthetic-b-B"
+                    }
+                  ],
+                  "derivedFrom": [
+                    {
+                      "reference": "DiagnosticReport/synthetic-b-original/_history/1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:mention",
+                      "extension": [
+                        {
+                          "url": "start",
+                          "valueInteger": 49
+                        },
+                        {
+                          "url": "end",
+                          "valueInteger": 95
+                        },
+                        {
+                          "url": "text-sha256",
+                          "valueString": "d69341bcaf1b10ce7c4cda4b17284c8d2e80893014de76ce0f13a68c230429fd"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "BodyStructure",
+                  "id": "synthetic-b-C",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Specimen",
+                  "id": "synthetic-b-sC",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "available",
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-b-C"
+                      }
+                    }
+                  ],
+                  "request": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "DiagnosticReport",
+                  "id": "synthetic-b-notep1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "final",
+                  "conclusion": "Source sampling evidence.",
+                  "issued": "2026-11-10T12:00:00Z",
+                  "encounter": {
+                    "reference": "Encounter/synthetic-b-e1"
+                  },
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-b-A"
+                      }
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:action",
+                      "valueCode": "biopsy_unspecified"
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Procedure",
+                  "id": "synthetic-b-p1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-b"
+                  },
+                  "status": "completed",
+                  "performedDateTime": "2026-11-10T12:00:00Z",
+                  "encounter": {
+                    "reference": "Encounter/synthetic-b-e1"
+                  },
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-b-o1"
+                    }
+                  ],
+                  "report": [
+                    {
+                      "reference": "DiagnosticReport/synthetic-b-notep1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-b-A"
+                      }
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:action",
+                      "valueCode": "biopsy_unspecified"
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "source_repeat": 12000
+    },
+    {
+      "patient_id": "synthetic-c",
+      "label_key": "patient_c",
+      "snapshots": [
+        {
+          "as_of": "2026-12-02T00:00:00+00:00",
+          "bundle": {
+            "resourceType": "Bundle",
+            "type": "collection",
+            "entry": [
+              {
+                "resource": {
+                  "resourceType": "Patient",
+                  "id": "synthetic-c",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "DiagnosticReport",
+                  "id": "synthetic-c-original",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "final",
+                  "issued": "2026-11-01T00:00:00Z",
+                  "conclusion": "좌측 유방 2시 방향 종괴 A 12 mm. 좌측 유방 4시 방향 종괴 B 8 mm. 두 종괴 모두 조직검사를 권고합니다.",
+                  "encounter": {
+                    "reference": "Encounter/synthetic-c-e0"
+                  },
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o0"
+                    }
+                  ],
+                  "result": [
+                    {
+                      "reference": "Observation/synthetic-c-bindA"
+                    },
+                    {
+                      "reference": "Observation/synthetic-c-bindB"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "EpisodeOfCare",
+                  "id": "synthetic-c-ep1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "active"
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "EpisodeOfCare",
+                  "id": "synthetic-c-ep2",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "active"
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Encounter",
+                  "id": "synthetic-c-e0",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "finished",
+                  "episodeOfCare": [
+                    {
+                      "reference": "EpisodeOfCare/synthetic-c-ep1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Encounter",
+                  "id": "synthetic-c-e1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "finished",
+                  "episodeOfCare": [
+                    {
+                      "reference": "EpisodeOfCare/synthetic-c-ep1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Encounter",
+                  "id": "synthetic-c-old",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "finished",
+                  "episodeOfCare": [
+                    {
+                      "reference": "EpisodeOfCare/synthetic-c-ep2"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "ServiceRequest",
+                  "id": "synthetic-c-o0",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "active",
+                  "intent": "order",
+                  "authoredOn": "2026-11-01T00:00:00Z",
+                  "requester": {
+                    "reference": "PractitionerRole/synthetic-c-lead"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "ServiceRequest",
+                  "id": "synthetic-c-o1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "active",
+                  "intent": "order",
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o0"
+                    }
+                  ],
+                  "requester": {
+                    "reference": "PractitionerRole/synthetic-c-lead"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "PractitionerRole",
+                  "id": "synthetic-c-lead",
+                  "meta": {
+                    "versionId": "1"
+                  }
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "BodyStructure",
+                  "id": "synthetic-c-A",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Specimen",
+                  "id": "synthetic-c-sA",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "available",
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-A"
+                      }
+                    }
+                  ],
+                  "request": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Observation",
+                  "id": "synthetic-c-bindA",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "final",
+                  "focus": [
+                    {
+                      "reference": "BodyStructure/synthetic-c-A"
+                    }
+                  ],
+                  "derivedFrom": [
+                    {
+                      "reference": "DiagnosticReport/synthetic-c-original/_history/1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:mention",
+                      "extension": [
+                        {
+                          "url": "start",
+                          "valueInteger": 0
+                        },
+                        {
+                          "url": "end",
+                          "valueInteger": 22
+                        },
+                        {
+                          "url": "text-sha256",
+                          "valueString": "dbe18c9a8844c32288d662a228a0795e89596c0d428c84911175615ac59335e6"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "BodyStructure",
+                  "id": "synthetic-c-B",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Specimen",
+                  "id": "synthetic-c-sB",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "available",
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-B"
+                      }
+                    }
+                  ],
+                  "request": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Observation",
+                  "id": "synthetic-c-bindB",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "final",
+                  "focus": [
+                    {
+                      "reference": "BodyStructure/synthetic-c-B"
+                    }
+                  ],
+                  "derivedFrom": [
+                    {
+                      "reference": "DiagnosticReport/synthetic-c-original/_history/1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:mention",
+                      "extension": [
+                        {
+                          "url": "start",
+                          "valueInteger": 24
+                        },
+                        {
+                          "url": "end",
+                          "valueInteger": 45
+                        },
+                        {
+                          "url": "text-sha256",
+                          "valueString": "dbe18c9a8844c32288d662a228a0795e89596c0d428c84911175615ac59335e6"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "BodyStructure",
+                  "id": "synthetic-c-C",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "patient": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Specimen",
+                  "id": "synthetic-c-sC",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "available",
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-C"
+                      }
+                    }
+                  ],
+                  "request": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o1"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "DiagnosticReport",
+                  "id": "synthetic-c-notep1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "final",
+                  "conclusion": "조직검사 시행 근거.",
+                  "issued": "2026-11-10T12:00:00Z",
+                  "encounter": {
+                    "reference": "Encounter/synthetic-c-e1"
+                  },
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-A"
+                      }
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-B"
+                      }
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:action",
+                      "valueCode": "biopsy_unspecified"
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              },
+              {
+                "resource": {
+                  "resourceType": "Procedure",
+                  "id": "synthetic-c-p1",
+                  "meta": {
+                    "versionId": "1"
+                  },
+                  "subject": {
+                    "reference": "Patient/synthetic-c"
+                  },
+                  "status": "completed",
+                  "performedDateTime": "2026-11-10T12:00:00Z",
+                  "encounter": {
+                    "reference": "Encounter/synthetic-c-e1"
+                  },
+                  "basedOn": [
+                    {
+                      "reference": "ServiceRequest/synthetic-c-o1"
+                    }
+                  ],
+                  "report": [
+                    {
+                      "reference": "DiagnosticReport/synthetic-c-notep1"
+                    }
+                  ],
+                  "extension": [
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-A"
+                      }
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:target",
+                      "valueReference": {
+                        "reference": "BodyStructure/synthetic-c-B"
+                      }
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:action",
+                      "valueCode": "biopsy_unspecified"
+                    },
+                    {
+                      "url": "urn:clinloop:research:t07:laterality",
+                      "valueCode": "left"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

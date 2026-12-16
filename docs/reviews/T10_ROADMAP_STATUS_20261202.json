@@ -1,0 +1,16 @@
+{
+  "implementation": "8c2d360d8ec8c10035b2c51197370a4b8684dbb3",
+  "scope": "Prepend T10 and complete only3 bounded T10 boxes; preserve historical sections; Checkpoint B/T11 unapproved gates remain unchecked",
+  "files": [
+    {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/plan.md",
+      "before_backup": "$WORKSPACE/phase1b-t10-20261202-evidence/pre-t10-plan.md",
+      "sha256": "3c1fcc7b524d263ee87259ab6475c8dcce3353827cbb46233616bce59e442320"
+    },
+    {
+      "path": "$WORKSPACE/phase1-clinical-safety-20261201/tasks/todo.md",
+      "before_backup": "$WORKSPACE/phase1b-t10-20261202-evidence/pre-t10-todo.md",
+      "sha256": "791a6a7e35238fb94763b0c976dc5541c9451f3b5f9ff38c5436bed6f48760a9"
+    }
+  ]
+}

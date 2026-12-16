@@ -16,7 +16,7 @@ sys.path.insert(0, ROOT)
 try:
     from fastapi.testclient import TestClient
     from src.clinloop_engine import auth, clinical_api, demo
-    from src.clinloop_engine.api import app
+    from tests.legacy_api_fixture import app
     from src.clinloop_engine.loop_store import LoopStore
     HAVE_API = True
 except ImportError:  # optional dependencies (see requirements-api.txt)

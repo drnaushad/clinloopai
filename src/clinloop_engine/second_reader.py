@@ -39,6 +39,7 @@ from typing import Any, Callable, Dict, List, Optional, Set
 
 from .clinical_ontology import EventType
 from .imaging_fhir import CLINLOOP_TAG_SYSTEM
+from .model_json import strict_object
 
 logger = logging.getLogger("clinloop.second_reader")
 
@@ -143,6 +144,8 @@ def reader_contract() -> str:
     """Reader code/prompt/name contract; checkpoint identity is bound separately."""
     with open(__file__, "rb") as source:
         code = source.read()
+    from pathlib import Path
+    code += Path(__file__).with_name('model_json.py').read_bytes()
     name = os.environ.get("CLINLOOP_SECOND_READER_MODEL", "medgemma:27b")
     return hashlib.sha256(code + (prompt_digest() + name).encode()).hexdigest()
 
@@ -191,7 +194,6 @@ def read_report(text: str, model: Callable[[str, str], Dict[str, Any]],
                 names: Optional[List[str]] = None) -> Dict[str, Any]:
     """The model's actionable items for one report, each verified against the report's own words."""
     from .document_reader import scrub_identifiers
-    from .imaging_ai import _json_object
     if not isinstance(text, str):
         return {"available": False, "reason": "Invalid report; human review required", "items": []}
     clean = scrub_identifiers(text, names)
@@ -205,8 +207,12 @@ def read_report(text: str, model: Callable[[str, str], Dict[str, Any]],
         return {"available": False, "reason": "Incomplete model response; human review required", "items": []}
     if out.get("error") or not isinstance(out.get("text"), str) or not out["text"].strip():
         return {"available": False, "reason": "Model unavailable or returned no answer", "items": []}
-    parsed = _json_object(out["text"])
-    if not isinstance(parsed.get("items"), list):
+    try:
+        parsed = strict_object(out["text"], fenced=True)
+    except ValueError:
+        return {"available": False, "reason": "Ambiguous or invalid model JSON; human review required", "items": []}
+    if (set(parsed) != {"items"} or not isinstance(parsed.get("items"), list)
+            or len(parsed["items"]) > 30):
         return {"available": False, "reason": "answer was not the expected JSON", "items": [], "model": out.get("model")}
     from .report_text import sentence, affirmed
     haystack, items, positions, dropped, not_actionable = _norm(clean), [], {}, 0, 0
@@ -309,6 +315,10 @@ def second_read_patient(store, patient_id: str, resources: List[Dict[str, Any]],
     from .safety_clock import normalize_timestamp, utc_now
     now = normalize_timestamp(now or utc_now())
     lookback = lookback_days if lookback_days is not None else int(os.environ.get("CLINLOOP_SECOND_READER_LOOKBACK_DAYS", "30"))
+    try:
+        store.validate_resources(resources, patient_id)
+    except ValueError:
+        return []  # Unverified source/subject: no model call or cached answer.
     reports = []
     for r in resources:
         if r.get("resourceType") != "DiagnosticReport" or r.get("status") not in ("final", "amended", "corrected", "appended"):
@@ -337,7 +347,7 @@ def second_read_patient(store, patient_id: str, resources: List[Dict[str, Any]],
         return []
     contract = reader_contract()
     # What the rules already opened, per report
-    events, _ = bundle_to_events(resources, evaluation_time=now)
+    events, _ = bundle_to_events(resources, evaluation_time=now, source_identity=store.source_identity)
     opened: Dict[str, Set[str]] = {}
     for d in ClinLoopDetector(evaluation_time=now).process_patient("second-reader", patient_id, events.get(patient_id, [])):
         m = re.match(r"DiagnosticReport/([^:]+):", str(d.trigger_event_id))
@@ -346,12 +356,13 @@ def second_read_patient(store, patient_id: str, resources: List[Dict[str, Any]],
     names = patient_names(resources, patient_id)
     flags: List[Dict[str, Any]] = []
     for r, kind, text in reports:
-        context = {"reader": contract, "checkpoint": identity, "text": text, "kind": kind,
-                   "status": r.get("status"), "date": r.get("effectiveDateTime") or r.get("issued"),
+        context = {"source_namespace": store.source_identity.key if store.source_identity else None, "reader": contract, "checkpoint": identity, "text": text, "kind": kind,
+                   "source_version": (r.get("meta") or {}).get("versionId"), "status": r.get("status"), "date": r.get("effectiveDateTime") or r.get("issued"),
                    "code": r.get("code"), "subject": r.get("subject"), "names": names,
                    "silent": silent, "tracked_rules": sorted(opened.get(r["id"], set()))}
         digest = hashlib.sha256(json.dumps(context, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
-        key = f"{patient_id}|{r['id']}"
+        prefix = store.source_identity.key + '|' if store.source_identity else ''
+        key = prefix + f"{patient_id}|{r['id']}"
         if identity is not None and _checkpoint(model) != identity:
             store.set_second_read(key, patient_id, digest, "failed", detail="Checkpoint changed or unavailable; human review required", now=now)
             break

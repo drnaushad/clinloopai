@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "synthetic_only": true,
+  "baseline": "621499b3226fda5af3885f9399a9d499460fd85b",
+  "clean": true,
+  "receipt_sha256": "935edb7600cca5e5f0f068f1574834fd0704927199af539c6568378a6cff2c0f",
+  "files_verified": 14,
+  "evidence_verified": 15,
+  "source_digest": "eded2a7a4abc4c66e024355a99bcfe343b359b04b3be9c68debe9a836f734b7b",
+  "criteria": [
+    "Pass independent development counterexamples and historical locked regressions",
+    "No new false support on development pairs. Count positive cases routed to review.",
+    "Reject inconsistent graph projections. Never authorize closure.",
+    "Describe all ten frozen cases including refusals, no threshold tuning or clinical qualification."
+  ],
+  "budget": {
+    "inference": "one sequential evaluation of installed medgemma2:26b, no retries",
+    "max_calls": 48,
+    "max_seconds_per_call": 120,
+    "max_total_seconds": 300,
+    "scale": [
+      100,
+      1000,
+      10000
+    ],
+    "development_rounds": 3
+  }
+}

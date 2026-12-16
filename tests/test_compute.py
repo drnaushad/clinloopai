@@ -68,7 +68,7 @@ class TestCompute(unittest.TestCase):
 
     def test_api_endpoints_and_no_hardcoded_claims(self):
         from fastapi.testclient import TestClient
-        from src.clinloop_engine.api import app
+        from tests.legacy_api_fixture import app
         client = TestClient(app)
         new, old = client.get("/api/v1/compute/status"), client.get("/api/v1/gpu/telemetry")
         self.assertEqual(new.status_code, 200)

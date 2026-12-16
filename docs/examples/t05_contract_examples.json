@@ -1,0 +1,1428 @@
+{
+  "schema": "clinloop.t05.synthetic.examples.v1",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "trusted_context_for_roundtrip": {
+    "institution": "synthetic-demo",
+    "source": "fhir-r4",
+    "endpoints": [
+      "https://synthetic.invalid/fhir"
+    ]
+  },
+  "examples": {
+    "two_same_rule_targets_and_distinct_milestones": {
+      "clinical_use_authorized": false,
+      "records": [
+        {
+          "fields": {
+            "action": "biopsy",
+            "coverage": {
+              "fields": {
+                "mode": "all_explicit",
+                "scope": {
+                  "fields": {
+                    "anatomy": {
+                      "fields": {
+                        "conflicts": [],
+                        "laterality": "left",
+                        "site": "breast"
+                      },
+                      "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                      "type": "Anatomy"
+                    },
+                    "assertion": "present",
+                    "cardinality": {
+                      "fields": {
+                        "exact": 1,
+                        "minimum": null
+                      },
+                      "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                      "type": "Cardinality"
+                    },
+                    "derived_text": null,
+                    "evidence": {
+                      "fields": {
+                        "end": 60,
+                        "quote": "Mass A: 12 mm, left breast.",
+                        "revision": {
+                          "fields": {
+                            "document": {
+                              "fields": {
+                                "reference": {
+                                  "fields": {
+                                    "patient": {
+                                      "fields": {
+                                        "local_id": "S001",
+                                        "source": {
+                                          "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                        }
+                                      },
+                                      "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                      "type": "PatientIdentity"
+                                    },
+                                    "reference": "DiagnosticReport/breast-demo"
+                                  },
+                                  "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                  "type": "SourceReference"
+                                }
+                              },
+                              "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                              "type": "DocumentIdentity"
+                            },
+                            "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                            "text_status": "complete",
+                            "version": "1"
+                          },
+                          "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                          "type": "DocumentRevision"
+                        },
+                        "start": 33
+                      },
+                      "id": "EvidenceSpan-v1-e16f2e20841195c3f3d74a8383eeeb9e374993e0cd4b9f72a752fc3c801f4dd0",
+                      "type": "EvidenceSpan"
+                    },
+                    "interpretation_version": "manual.v1",
+                    "links": [],
+                    "measurements": [],
+                    "uncertainty": []
+                  },
+                  "id": "FindingMention-v1-a748ae0c715ca1982f28626babb485be5ea201f102e5da27b1cfe15f19277bba",
+                  "type": "FindingMention"
+                }
+              },
+              "id": "CoverageRequirement-v1-7a3a90daea497cf9cc2c0ee65854560d813b9e66fe69009946a69a56b4a02cc1",
+              "type": "CoverageRequirement"
+            },
+            "deadline": {
+              "fields": {
+                "basis": "source_recommendation",
+                "due_at": {
+                  "instant": "2027-01-15T00:00:00.000000+00:00"
+                },
+                "evidence": {
+                  "fields": {
+                    "end": 89,
+                    "quote": "Biopsy Mass A by 2027-01-15.",
+                    "revision": {
+                      "fields": {
+                        "document": {
+                          "fields": {
+                            "reference": {
+                              "fields": {
+                                "patient": {
+                                  "fields": {
+                                    "local_id": "S001",
+                                    "source": {
+                                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                    }
+                                  },
+                                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                  "type": "PatientIdentity"
+                                },
+                                "reference": "DiagnosticReport/breast-demo"
+                              },
+                              "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                              "type": "SourceReference"
+                            }
+                          },
+                          "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                          "type": "DocumentIdentity"
+                        },
+                        "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                        "text_status": "complete",
+                        "version": "1"
+                      },
+                      "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                      "type": "DocumentRevision"
+                    },
+                    "start": 61
+                  },
+                  "id": "EvidenceSpan-v1-32c61f03a20655806b6f50799431e3618d469ce82bb8aede83461f43e6e5c109",
+                  "type": "EvidenceSpan"
+                },
+                "policy_ref": null,
+                "reason": ""
+              },
+              "id": "Deadline-v1-91ee635447e9a11f14e9b8e8e70b0073acbdc80dc32474bcc124e1e2257f0def",
+              "type": "Deadline"
+            },
+            "episode": {
+              "fields": {
+                "evidence": null,
+                "kind": "episode",
+                "patient": {
+                  "fields": {
+                    "local_id": "S001",
+                    "source": {
+                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                    }
+                  },
+                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                  "type": "PatientIdentity"
+                },
+                "reason": "Synthetic source supplies no verified episode relationship",
+                "references": [],
+                "status": "unresolved"
+              },
+              "id": "ReferenceLink-v1-810647943256af7d753abac71d7bb4ab8b2b0a49ae1d281ffddc0c6abfabeb8d",
+              "type": "ReferenceLink"
+            },
+            "milestone": "procedure_performed",
+            "recommendation": {
+              "fields": {
+                "end": 89,
+                "quote": "Biopsy Mass A by 2027-01-15.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/breast-demo"
+                          },
+                          "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                    "text_status": "complete",
+                    "version": "1"
+                  },
+                  "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                  "type": "DocumentRevision"
+                },
+                "start": 61
+              },
+              "id": "EvidenceSpan-v1-32c61f03a20655806b6f50799431e3618d469ce82bb8aede83461f43e6e5c109",
+              "type": "EvidenceSpan"
+            },
+            "rule_id": "R018",
+            "rule_version": "synthetic.example.v1",
+            "uncertainty": []
+          },
+          "id": "ObligationInstance-v1-11f4ddbfb960f5385724e8ea02353a6cf0436315a13daa916bb3fb6b96bca8bc",
+          "type": "ObligationInstance"
+        },
+        {
+          "fields": {
+            "action": "biopsy",
+            "coverage": {
+              "fields": {
+                "mode": "all_explicit",
+                "scope": {
+                  "fields": {
+                    "anatomy": {
+                      "fields": {
+                        "conflicts": [],
+                        "laterality": "left",
+                        "site": "breast"
+                      },
+                      "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                      "type": "Anatomy"
+                    },
+                    "assertion": "present",
+                    "cardinality": {
+                      "fields": {
+                        "exact": 1,
+                        "minimum": null
+                      },
+                      "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                      "type": "Cardinality"
+                    },
+                    "derived_text": null,
+                    "evidence": {
+                      "fields": {
+                        "end": 60,
+                        "quote": "Mass A: 12 mm, left breast.",
+                        "revision": {
+                          "fields": {
+                            "document": {
+                              "fields": {
+                                "reference": {
+                                  "fields": {
+                                    "patient": {
+                                      "fields": {
+                                        "local_id": "S001",
+                                        "source": {
+                                          "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                        }
+                                      },
+                                      "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                      "type": "PatientIdentity"
+                                    },
+                                    "reference": "DiagnosticReport/breast-demo"
+                                  },
+                                  "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                  "type": "SourceReference"
+                                }
+                              },
+                              "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                              "type": "DocumentIdentity"
+                            },
+                            "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                            "text_status": "complete",
+                            "version": "1"
+                          },
+                          "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                          "type": "DocumentRevision"
+                        },
+                        "start": 33
+                      },
+                      "id": "EvidenceSpan-v1-e16f2e20841195c3f3d74a8383eeeb9e374993e0cd4b9f72a752fc3c801f4dd0",
+                      "type": "EvidenceSpan"
+                    },
+                    "interpretation_version": "manual.v1",
+                    "links": [],
+                    "measurements": [],
+                    "uncertainty": []
+                  },
+                  "id": "FindingMention-v1-a748ae0c715ca1982f28626babb485be5ea201f102e5da27b1cfe15f19277bba",
+                  "type": "FindingMention"
+                }
+              },
+              "id": "CoverageRequirement-v1-7a3a90daea497cf9cc2c0ee65854560d813b9e66fe69009946a69a56b4a02cc1",
+              "type": "CoverageRequirement"
+            },
+            "deadline": {
+              "fields": {
+                "basis": "source_recommendation",
+                "due_at": {
+                  "instant": "2027-01-15T00:00:00.000000+00:00"
+                },
+                "evidence": {
+                  "fields": {
+                    "end": 89,
+                    "quote": "Biopsy Mass A by 2027-01-15.",
+                    "revision": {
+                      "fields": {
+                        "document": {
+                          "fields": {
+                            "reference": {
+                              "fields": {
+                                "patient": {
+                                  "fields": {
+                                    "local_id": "S001",
+                                    "source": {
+                                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                    }
+                                  },
+                                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                  "type": "PatientIdentity"
+                                },
+                                "reference": "DiagnosticReport/breast-demo"
+                              },
+                              "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                              "type": "SourceReference"
+                            }
+                          },
+                          "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                          "type": "DocumentIdentity"
+                        },
+                        "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                        "text_status": "complete",
+                        "version": "1"
+                      },
+                      "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                      "type": "DocumentRevision"
+                    },
+                    "start": 61
+                  },
+                  "id": "EvidenceSpan-v1-32c61f03a20655806b6f50799431e3618d469ce82bb8aede83461f43e6e5c109",
+                  "type": "EvidenceSpan"
+                },
+                "policy_ref": null,
+                "reason": ""
+              },
+              "id": "Deadline-v1-91ee635447e9a11f14e9b8e8e70b0073acbdc80dc32474bcc124e1e2257f0def",
+              "type": "Deadline"
+            },
+            "episode": {
+              "fields": {
+                "evidence": null,
+                "kind": "episode",
+                "patient": {
+                  "fields": {
+                    "local_id": "S001",
+                    "source": {
+                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                    }
+                  },
+                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                  "type": "PatientIdentity"
+                },
+                "reason": "Synthetic source supplies no verified episode relationship",
+                "references": [],
+                "status": "unresolved"
+              },
+              "id": "ReferenceLink-v1-810647943256af7d753abac71d7bb4ab8b2b0a49ae1d281ffddc0c6abfabeb8d",
+              "type": "ReferenceLink"
+            },
+            "milestone": "pathology_result_available",
+            "recommendation": {
+              "fields": {
+                "end": 89,
+                "quote": "Biopsy Mass A by 2027-01-15.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/breast-demo"
+                          },
+                          "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                    "text_status": "complete",
+                    "version": "1"
+                  },
+                  "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                  "type": "DocumentRevision"
+                },
+                "start": 61
+              },
+              "id": "EvidenceSpan-v1-32c61f03a20655806b6f50799431e3618d469ce82bb8aede83461f43e6e5c109",
+              "type": "EvidenceSpan"
+            },
+            "rule_id": "R018",
+            "rule_version": "synthetic.example.v1",
+            "uncertainty": []
+          },
+          "id": "ObligationInstance-v1-d4522d9b41de4abad6cd08e5280d7f900b626ecbf01c2fd9f56a327785e1d212",
+          "type": "ObligationInstance"
+        },
+        {
+          "fields": {
+            "action": "biopsy",
+            "coverage": {
+              "fields": {
+                "mode": "all_explicit",
+                "scope": {
+                  "fields": {
+                    "anatomy": {
+                      "fields": {
+                        "conflicts": [],
+                        "laterality": "left",
+                        "site": "breast"
+                      },
+                      "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                      "type": "Anatomy"
+                    },
+                    "assertion": "present",
+                    "cardinality": {
+                      "fields": {
+                        "exact": 1,
+                        "minimum": null
+                      },
+                      "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                      "type": "Cardinality"
+                    },
+                    "derived_text": null,
+                    "evidence": {
+                      "fields": {
+                        "end": 116,
+                        "quote": "Mass B: 9 mm, left breast.",
+                        "revision": {
+                          "fields": {
+                            "document": {
+                              "fields": {
+                                "reference": {
+                                  "fields": {
+                                    "patient": {
+                                      "fields": {
+                                        "local_id": "S001",
+                                        "source": {
+                                          "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                        }
+                                      },
+                                      "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                      "type": "PatientIdentity"
+                                    },
+                                    "reference": "DiagnosticReport/breast-demo"
+                                  },
+                                  "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                  "type": "SourceReference"
+                                }
+                              },
+                              "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                              "type": "DocumentIdentity"
+                            },
+                            "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                            "text_status": "complete",
+                            "version": "1"
+                          },
+                          "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                          "type": "DocumentRevision"
+                        },
+                        "start": 90
+                      },
+                      "id": "EvidenceSpan-v1-4d660bc3d33c7d08169a8fbdba1527d2ccb6eaa3527f899ec3216ca8f97f2b24",
+                      "type": "EvidenceSpan"
+                    },
+                    "interpretation_version": "manual.v1",
+                    "links": [],
+                    "measurements": [],
+                    "uncertainty": []
+                  },
+                  "id": "FindingMention-v1-100dcc6e660dcee128800b5cf291705f6c506bb28b758dc0180f217c92689a06",
+                  "type": "FindingMention"
+                }
+              },
+              "id": "CoverageRequirement-v1-ebc551ed38ac819cb9b74aa22826614d07e9329f0841649ad8d31c38748fbfa2",
+              "type": "CoverageRequirement"
+            },
+            "deadline": {
+              "fields": {
+                "basis": "source_recommendation",
+                "due_at": {
+                  "instant": "2027-01-20T00:00:00.000000+00:00"
+                },
+                "evidence": {
+                  "fields": {
+                    "end": 145,
+                    "quote": "Biopsy Mass B by 2027-01-20.",
+                    "revision": {
+                      "fields": {
+                        "document": {
+                          "fields": {
+                            "reference": {
+                              "fields": {
+                                "patient": {
+                                  "fields": {
+                                    "local_id": "S001",
+                                    "source": {
+                                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                    }
+                                  },
+                                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                  "type": "PatientIdentity"
+                                },
+                                "reference": "DiagnosticReport/breast-demo"
+                              },
+                              "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                              "type": "SourceReference"
+                            }
+                          },
+                          "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                          "type": "DocumentIdentity"
+                        },
+                        "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                        "text_status": "complete",
+                        "version": "1"
+                      },
+                      "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                      "type": "DocumentRevision"
+                    },
+                    "start": 117
+                  },
+                  "id": "EvidenceSpan-v1-c4f075de2e3215b1a24e64c482a8a5186a105f6f473257e98cc17cc3671847c7",
+                  "type": "EvidenceSpan"
+                },
+                "policy_ref": null,
+                "reason": ""
+              },
+              "id": "Deadline-v1-12e69a9afc3ae085c9a30171a2d8374e8ea69dbd07a168a13650981efa987d4a",
+              "type": "Deadline"
+            },
+            "episode": {
+              "fields": {
+                "evidence": null,
+                "kind": "episode",
+                "patient": {
+                  "fields": {
+                    "local_id": "S001",
+                    "source": {
+                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                    }
+                  },
+                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                  "type": "PatientIdentity"
+                },
+                "reason": "Synthetic source supplies no verified episode relationship",
+                "references": [],
+                "status": "unresolved"
+              },
+              "id": "ReferenceLink-v1-810647943256af7d753abac71d7bb4ab8b2b0a49ae1d281ffddc0c6abfabeb8d",
+              "type": "ReferenceLink"
+            },
+            "milestone": "pathology_result_available",
+            "recommendation": {
+              "fields": {
+                "end": 145,
+                "quote": "Biopsy Mass B by 2027-01-20.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/breast-demo"
+                          },
+                          "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                    "text_status": "complete",
+                    "version": "1"
+                  },
+                  "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                  "type": "DocumentRevision"
+                },
+                "start": 117
+              },
+              "id": "EvidenceSpan-v1-c4f075de2e3215b1a24e64c482a8a5186a105f6f473257e98cc17cc3671847c7",
+              "type": "EvidenceSpan"
+            },
+            "rule_id": "R018",
+            "rule_version": "synthetic.example.v1",
+            "uncertainty": []
+          },
+          "id": "ObligationInstance-v1-d78b20e465a0b0ae70408a39fa701591f2473724728ca07402331afbb9ae0a7b",
+          "type": "ObligationInstance"
+        },
+        {
+          "fields": {
+            "assignment": "explicit",
+            "cardinality": {
+              "fields": {
+                "exact": 2,
+                "minimum": null
+              },
+              "id": "Cardinality-v1-8b31d90ebe98d089ea962950e620e4fdf07fc034ad1fc3917e698760327a189c",
+              "type": "Cardinality"
+            },
+            "evidence": {
+              "fields": {
+                "end": 32,
+                "quote": "Two distinct left-breast masses.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/breast-demo"
+                          },
+                          "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                    "text_status": "complete",
+                    "version": "1"
+                  },
+                  "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                  "type": "DocumentRevision"
+                },
+                "start": 0
+              },
+              "id": "EvidenceSpan-v1-5b3d0d0877f2d2ea03344b8bea05ebcb55b651e22be1caa6f94000af578d29df",
+              "type": "EvidenceSpan"
+            },
+            "interpretation_version": "manual.v1",
+            "members": [
+              {
+                "fields": {
+                  "anatomy": {
+                    "fields": {
+                      "conflicts": [],
+                      "laterality": "left",
+                      "site": "breast"
+                    },
+                    "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                    "type": "Anatomy"
+                  },
+                  "assertion": "present",
+                  "cardinality": {
+                    "fields": {
+                      "exact": 1,
+                      "minimum": null
+                    },
+                    "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                    "type": "Cardinality"
+                  },
+                  "derived_text": null,
+                  "evidence": {
+                    "fields": {
+                      "end": 116,
+                      "quote": "Mass B: 9 mm, left breast.",
+                      "revision": {
+                        "fields": {
+                          "document": {
+                            "fields": {
+                              "reference": {
+                                "fields": {
+                                  "patient": {
+                                    "fields": {
+                                      "local_id": "S001",
+                                      "source": {
+                                        "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                      }
+                                    },
+                                    "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                    "type": "PatientIdentity"
+                                  },
+                                  "reference": "DiagnosticReport/breast-demo"
+                                },
+                                "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                "type": "SourceReference"
+                              }
+                            },
+                            "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                            "type": "DocumentIdentity"
+                          },
+                          "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                          "text_status": "complete",
+                          "version": "1"
+                        },
+                        "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                        "type": "DocumentRevision"
+                      },
+                      "start": 90
+                    },
+                    "id": "EvidenceSpan-v1-4d660bc3d33c7d08169a8fbdba1527d2ccb6eaa3527f899ec3216ca8f97f2b24",
+                    "type": "EvidenceSpan"
+                  },
+                  "interpretation_version": "manual.v1",
+                  "links": [],
+                  "measurements": [],
+                  "uncertainty": []
+                },
+                "id": "FindingMention-v1-100dcc6e660dcee128800b5cf291705f6c506bb28b758dc0180f217c92689a06",
+                "type": "FindingMention"
+              },
+              {
+                "fields": {
+                  "anatomy": {
+                    "fields": {
+                      "conflicts": [],
+                      "laterality": "left",
+                      "site": "breast"
+                    },
+                    "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                    "type": "Anatomy"
+                  },
+                  "assertion": "present",
+                  "cardinality": {
+                    "fields": {
+                      "exact": 1,
+                      "minimum": null
+                    },
+                    "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                    "type": "Cardinality"
+                  },
+                  "derived_text": null,
+                  "evidence": {
+                    "fields": {
+                      "end": 60,
+                      "quote": "Mass A: 12 mm, left breast.",
+                      "revision": {
+                        "fields": {
+                          "document": {
+                            "fields": {
+                              "reference": {
+                                "fields": {
+                                  "patient": {
+                                    "fields": {
+                                      "local_id": "S001",
+                                      "source": {
+                                        "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                      }
+                                    },
+                                    "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                    "type": "PatientIdentity"
+                                  },
+                                  "reference": "DiagnosticReport/breast-demo"
+                                },
+                                "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                "type": "SourceReference"
+                              }
+                            },
+                            "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                            "type": "DocumentIdentity"
+                          },
+                          "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                          "text_status": "complete",
+                          "version": "1"
+                        },
+                        "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                        "type": "DocumentRevision"
+                      },
+                      "start": 33
+                    },
+                    "id": "EvidenceSpan-v1-e16f2e20841195c3f3d74a8383eeeb9e374993e0cd4b9f72a752fc3c801f4dd0",
+                    "type": "EvidenceSpan"
+                  },
+                  "interpretation_version": "manual.v1",
+                  "links": [],
+                  "measurements": [],
+                  "uncertainty": []
+                },
+                "id": "FindingMention-v1-a748ae0c715ca1982f28626babb485be5ea201f102e5da27b1cfe15f19277bba",
+                "type": "FindingMention"
+              }
+            ]
+          },
+          "id": "TargetGroup-v1-8bcf0611548269c5a4382de330198b05b04ff9d50ed4f9ed30ef1e2c3415d3f4",
+          "type": "TargetGroup"
+        }
+      ],
+      "schema": "clinloop.contract.v1"
+    },
+    "unknown_plural_no_fabricated_members": {
+      "clinical_use_authorized": false,
+      "records": [
+        {
+          "fields": {
+            "action": "biopsy",
+            "coverage": {
+              "fields": {
+                "mode": "unresolved_group",
+                "scope": {
+                  "fields": {
+                    "assignment": "unresolved",
+                    "cardinality": {
+                      "fields": {
+                        "exact": null,
+                        "minimum": 2
+                      },
+                      "id": "Cardinality-v1-adc3ef9e1248fcf4ad893bf311324dca6cfa0231e6a6cc16d6e1233481e9c198",
+                      "type": "Cardinality"
+                    },
+                    "evidence": {
+                      "fields": {
+                        "end": 13,
+                        "quote": "좌측 유방에 여러 종괴.",
+                        "revision": {
+                          "fields": {
+                            "document": {
+                              "fields": {
+                                "reference": {
+                                  "fields": {
+                                    "patient": {
+                                      "fields": {
+                                        "local_id": "S001",
+                                        "source": {
+                                          "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                        }
+                                      },
+                                      "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                      "type": "PatientIdentity"
+                                    },
+                                    "reference": "DiagnosticReport/unknown-plural"
+                                  },
+                                  "id": "SourceReference-v1-ab10973e84bb8d1082c151c8883824ed497a1453b28599a477d9d6fe41ed5962",
+                                  "type": "SourceReference"
+                                }
+                              },
+                              "id": "DocumentIdentity-v1-8d9e2c9d1278f3d147ea5c3f0cd03fadeecc7a1a67acccc225564bed016f7c25",
+                              "type": "DocumentIdentity"
+                            },
+                            "original_text": "좌측 유방에 여러 종괴. 조직검사 범위는 확인 필요. Several left-breast masses; target assignments unresolved.",
+                            "text_status": "unknown",
+                            "version": null
+                          },
+                          "id": "DocumentRevision-v1-319fe1d4c5f12526c52e8b40fc59a7c88d637b7703be000215353c3c99cf8ef6",
+                          "type": "DocumentRevision"
+                        },
+                        "start": 0
+                      },
+                      "id": "EvidenceSpan-v1-e570eaea3a3e02367fa27c5fbe926047bb836563017d30cba7252bc2027588ae",
+                      "type": "EvidenceSpan"
+                    },
+                    "interpretation_version": "manual.v1",
+                    "members": []
+                  },
+                  "id": "TargetGroup-v1-98ab5407ac857c49fe8be42aff952abc276b44b1c61f9531f09e6d7a3d38d897",
+                  "type": "TargetGroup"
+                }
+              },
+              "id": "CoverageRequirement-v1-08d92eac9b9ca9d5e7955e903cd0f8e79dbdff384b395bbb043d7f0151c7138a",
+              "type": "CoverageRequirement"
+            },
+            "deadline": {
+              "fields": {
+                "basis": "unresolved",
+                "due_at": null,
+                "evidence": null,
+                "policy_ref": null,
+                "reason": "No source deadline supplied"
+              },
+              "id": "Deadline-v1-85ebab0e71d4526d4eaf282157a5e9a06a7e8c6ed7c0ae778a0dc3e53917b43f",
+              "type": "Deadline"
+            },
+            "episode": {
+              "fields": {
+                "evidence": null,
+                "kind": "episode",
+                "patient": {
+                  "fields": {
+                    "local_id": "S001",
+                    "source": {
+                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                    }
+                  },
+                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                  "type": "PatientIdentity"
+                },
+                "reason": "Synthetic source supplies no verified episode relationship",
+                "references": [],
+                "status": "unresolved"
+              },
+              "id": "ReferenceLink-v1-810647943256af7d753abac71d7bb4ab8b2b0a49ae1d281ffddc0c6abfabeb8d",
+              "type": "ReferenceLink"
+            },
+            "milestone": "pathology_result_available",
+            "recommendation": {
+              "fields": {
+                "end": 29,
+                "quote": "조직검사 범위는 확인 필요.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/unknown-plural"
+                          },
+                          "id": "SourceReference-v1-ab10973e84bb8d1082c151c8883824ed497a1453b28599a477d9d6fe41ed5962",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-8d9e2c9d1278f3d147ea5c3f0cd03fadeecc7a1a67acccc225564bed016f7c25",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "좌측 유방에 여러 종괴. 조직검사 범위는 확인 필요. Several left-breast masses; target assignments unresolved.",
+                    "text_status": "unknown",
+                    "version": null
+                  },
+                  "id": "DocumentRevision-v1-319fe1d4c5f12526c52e8b40fc59a7c88d637b7703be000215353c3c99cf8ef6",
+                  "type": "DocumentRevision"
+                },
+                "start": 14
+              },
+              "id": "EvidenceSpan-v1-ccf77f1206e9e330e022736a19aa74246a38feb97b316fd42cee037887b4eb6c",
+              "type": "EvidenceSpan"
+            },
+            "rule_id": "R018",
+            "rule_version": "synthetic.example.v1",
+            "uncertainty": []
+          },
+          "id": "ObligationInstance-v1-7582765d0c5c9138dc518cd432a840ee389a8539864fe6108b9fb7015102a991",
+          "type": "ObligationInstance"
+        }
+      ],
+      "schema": "clinloop.contract.v1"
+    },
+    "amendment_and_asserted_completion_no_closure": {
+      "clinical_use_authorized": false,
+      "records": [
+        {
+          "fields": {
+            "asserted_targets": [
+              {
+                "fields": {
+                  "anatomy": {
+                    "fields": {
+                      "conflicts": [],
+                      "laterality": "left",
+                      "site": "breast"
+                    },
+                    "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                    "type": "Anatomy"
+                  },
+                  "assertion": "present",
+                  "cardinality": {
+                    "fields": {
+                      "exact": 1,
+                      "minimum": null
+                    },
+                    "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                    "type": "Cardinality"
+                  },
+                  "derived_text": null,
+                  "evidence": {
+                    "fields": {
+                      "end": 116,
+                      "quote": "Mass B: 9 mm, left breast.",
+                      "revision": {
+                        "fields": {
+                          "document": {
+                            "fields": {
+                              "reference": {
+                                "fields": {
+                                  "patient": {
+                                    "fields": {
+                                      "local_id": "S001",
+                                      "source": {
+                                        "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                      }
+                                    },
+                                    "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                    "type": "PatientIdentity"
+                                  },
+                                  "reference": "DiagnosticReport/breast-demo"
+                                },
+                                "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                "type": "SourceReference"
+                              }
+                            },
+                            "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                            "type": "DocumentIdentity"
+                          },
+                          "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                          "text_status": "complete",
+                          "version": "1"
+                        },
+                        "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                        "type": "DocumentRevision"
+                      },
+                      "start": 90
+                    },
+                    "id": "EvidenceSpan-v1-4d660bc3d33c7d08169a8fbdba1527d2ccb6eaa3527f899ec3216ca8f97f2b24",
+                    "type": "EvidenceSpan"
+                  },
+                  "interpretation_version": "manual.v1",
+                  "links": [],
+                  "measurements": [],
+                  "uncertainty": []
+                },
+                "id": "FindingMention-v1-100dcc6e660dcee128800b5cf291705f6c506bb28b758dc0180f217c92689a06",
+                "type": "FindingMention"
+              },
+              {
+                "fields": {
+                  "anatomy": {
+                    "fields": {
+                      "conflicts": [],
+                      "laterality": "left",
+                      "site": "breast"
+                    },
+                    "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                    "type": "Anatomy"
+                  },
+                  "assertion": "present",
+                  "cardinality": {
+                    "fields": {
+                      "exact": 1,
+                      "minimum": null
+                    },
+                    "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                    "type": "Cardinality"
+                  },
+                  "derived_text": null,
+                  "evidence": {
+                    "fields": {
+                      "end": 60,
+                      "quote": "Mass A: 12 mm, left breast.",
+                      "revision": {
+                        "fields": {
+                          "document": {
+                            "fields": {
+                              "reference": {
+                                "fields": {
+                                  "patient": {
+                                    "fields": {
+                                      "local_id": "S001",
+                                      "source": {
+                                        "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                      }
+                                    },
+                                    "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                    "type": "PatientIdentity"
+                                  },
+                                  "reference": "DiagnosticReport/breast-demo"
+                                },
+                                "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                                "type": "SourceReference"
+                              }
+                            },
+                            "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                            "type": "DocumentIdentity"
+                          },
+                          "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                          "text_status": "complete",
+                          "version": "1"
+                        },
+                        "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                        "type": "DocumentRevision"
+                      },
+                      "start": 33
+                    },
+                    "id": "EvidenceSpan-v1-e16f2e20841195c3f3d74a8383eeeb9e374993e0cd4b9f72a752fc3c801f4dd0",
+                    "type": "EvidenceSpan"
+                  },
+                  "interpretation_version": "manual.v1",
+                  "links": [],
+                  "measurements": [],
+                  "uncertainty": []
+                },
+                "id": "FindingMention-v1-a748ae0c715ca1982f28626babb485be5ea201f102e5da27b1cfe15f19277bba",
+                "type": "FindingMention"
+              }
+            ],
+            "evidence": {
+              "fields": {
+                "end": 74,
+                "quote": "the procedure sampled named Mass A and Mass B.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/procedure-demo"
+                          },
+                          "id": "SourceReference-v1-a10a0128be7431ad73f5a9f401c1104585346b52e3fc8d0de74df576c4586504",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-369792a011dac84619623ccf45b90f01cbd49d1d325030bfadadd0b0e77b715a",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "Synthetic source assertion: the procedure sampled named Mass A and Mass B. This contract does not verify that assertion.",
+                    "text_status": "unknown",
+                    "version": "1"
+                  },
+                  "id": "DocumentRevision-v1-ce5c88263f01a1843ce161436e39323158ddb2bd3e971bf2410bcf7e2beaaae8",
+                  "type": "DocumentRevision"
+                },
+                "start": 28
+              },
+              "id": "EvidenceSpan-v1-5ba7f8af311aa974d2c3f6bad0ee4bf562e8fa3f294ca49cd3ebdc0900ef7522",
+              "type": "EvidenceSpan"
+            },
+            "milestone": "procedure_performed",
+            "reference": {
+              "fields": {
+                "patient": {
+                  "fields": {
+                    "local_id": "S001",
+                    "source": {
+                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                    }
+                  },
+                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                  "type": "PatientIdentity"
+                },
+                "reference": "Procedure/biopsy-demo/_history/1"
+              },
+              "id": "SourceReference-v1-da6bf4221ebce368ab44c5f98e0aadcfe553acdc1bbeaae3e37188e7d772c240",
+              "type": "SourceReference"
+            }
+          },
+          "id": "CompletionEvidence-v1-e42cb5f1deac75f1e70f4b272fdb1d2a31b2631f0c404cb8aad01f7835ba0196",
+          "type": "CompletionEvidence"
+        },
+        {
+          "fields": {
+            "evidence": {
+              "fields": {
+                "end": 225,
+                "quote": "Addendum: reassess Mass B; no completion established.",
+                "revision": {
+                  "fields": {
+                    "document": {
+                      "fields": {
+                        "reference": {
+                          "fields": {
+                            "patient": {
+                              "fields": {
+                                "local_id": "S001",
+                                "source": {
+                                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                }
+                              },
+                              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                              "type": "PatientIdentity"
+                            },
+                            "reference": "DiagnosticReport/breast-demo"
+                          },
+                          "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                          "type": "SourceReference"
+                        }
+                      },
+                      "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                      "type": "DocumentIdentity"
+                    },
+                    "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.\nAddendum: reassess Mass B; no completion established.",
+                    "text_status": "complete",
+                    "version": "2"
+                  },
+                  "id": "DocumentRevision-v1-b39eafd46c461ef3d56fec8cc02526906d1b81f07fa7a8fa3c731279d8c11e7f",
+                  "type": "DocumentRevision"
+                },
+                "start": 172
+              },
+              "id": "EvidenceSpan-v1-4a465e36c99cfc19d8c01f3b6c210c9bf07b420a4fb001074151d02d44a917d6",
+              "type": "EvidenceSpan"
+            },
+            "kind": "supersedes",
+            "left": {
+              "fields": {
+                "anatomy": {
+                  "fields": {
+                    "conflicts": [],
+                    "laterality": "left",
+                    "site": "breast"
+                  },
+                  "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                  "type": "Anatomy"
+                },
+                "assertion": "present",
+                "cardinality": {
+                  "fields": {
+                    "exact": 1,
+                    "minimum": null
+                  },
+                  "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                  "type": "Cardinality"
+                },
+                "derived_text": null,
+                "evidence": {
+                  "fields": {
+                    "end": 60,
+                    "quote": "Mass A: 12 mm, left breast.",
+                    "revision": {
+                      "fields": {
+                        "document": {
+                          "fields": {
+                            "reference": {
+                              "fields": {
+                                "patient": {
+                                  "fields": {
+                                    "local_id": "S001",
+                                    "source": {
+                                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                    }
+                                  },
+                                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                  "type": "PatientIdentity"
+                                },
+                                "reference": "DiagnosticReport/breast-demo"
+                              },
+                              "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                              "type": "SourceReference"
+                            }
+                          },
+                          "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                          "type": "DocumentIdentity"
+                        },
+                        "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.\nAddendum: reassess Mass B; no completion established.",
+                        "text_status": "complete",
+                        "version": "2"
+                      },
+                      "id": "DocumentRevision-v1-b39eafd46c461ef3d56fec8cc02526906d1b81f07fa7a8fa3c731279d8c11e7f",
+                      "type": "DocumentRevision"
+                    },
+                    "start": 33
+                  },
+                  "id": "EvidenceSpan-v1-2c96693a6d94b115f344516144256dee5db1cce831e30455b6a1ba37018cc071",
+                  "type": "EvidenceSpan"
+                },
+                "interpretation_version": "manual.v1",
+                "links": [],
+                "measurements": [],
+                "uncertainty": []
+              },
+              "id": "FindingMention-v1-e227549504212bba2ea601868be760f729bb2623f495b19ae3b482eadacf9ad5",
+              "type": "FindingMention"
+            },
+            "reason": "Synthetic assertion only; no biological equivalence or completed status inherited",
+            "right": {
+              "fields": {
+                "anatomy": {
+                  "fields": {
+                    "conflicts": [],
+                    "laterality": "left",
+                    "site": "breast"
+                  },
+                  "id": "Anatomy-v1-7d9eb3a23d0303352508d1b96454f0fad54a7b0fa2d4b04d1414e3bd67b5779a",
+                  "type": "Anatomy"
+                },
+                "assertion": "present",
+                "cardinality": {
+                  "fields": {
+                    "exact": 1,
+                    "minimum": null
+                  },
+                  "id": "Cardinality-v1-53b5058bed10097b0ede1e43ccdd7049b17644c8162eca56cfcc820aa33bbe18",
+                  "type": "Cardinality"
+                },
+                "derived_text": null,
+                "evidence": {
+                  "fields": {
+                    "end": 60,
+                    "quote": "Mass A: 12 mm, left breast.",
+                    "revision": {
+                      "fields": {
+                        "document": {
+                          "fields": {
+                            "reference": {
+                              "fields": {
+                                "patient": {
+                                  "fields": {
+                                    "local_id": "S001",
+                                    "source": {
+                                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                                    }
+                                  },
+                                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                                  "type": "PatientIdentity"
+                                },
+                                "reference": "DiagnosticReport/breast-demo"
+                              },
+                              "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+                              "type": "SourceReference"
+                            }
+                          },
+                          "id": "DocumentIdentity-v1-18763b963179a6be884b9ee849ac649b081791c789765540d44a78adf3afa0ff",
+                          "type": "DocumentIdentity"
+                        },
+                        "original_text": "Two distinct left-breast masses.\nMass A: 12 mm, left breast. Biopsy Mass A by 2027-01-15.\nMass B: 9 mm, left breast. Biopsy Mass B by 2027-01-20.\n좌측 유방 종괴 두 개. 각각 조직검사 권고.",
+                        "text_status": "complete",
+                        "version": "1"
+                      },
+                      "id": "DocumentRevision-v1-de81df809f4f25c0f8a055a92f813c22ae930f4fc4d75e8f3fbb00149090833a",
+                      "type": "DocumentRevision"
+                    },
+                    "start": 33
+                  },
+                  "id": "EvidenceSpan-v1-e16f2e20841195c3f3d74a8383eeeb9e374993e0cd4b9f72a752fc3c801f4dd0",
+                  "type": "EvidenceSpan"
+                },
+                "interpretation_version": "manual.v1",
+                "links": [],
+                "measurements": [],
+                "uncertainty": []
+              },
+              "id": "FindingMention-v1-a748ae0c715ca1982f28626babb485be5ea201f102e5da27b1cfe15f19277bba",
+              "type": "FindingMention"
+            },
+            "status": "source_asserted"
+          },
+          "id": "IdentityRelation-v1-aea7296b7a8ce16b95cd042614acc15bb9f95d899b0a02d109e8f5db6593ba5b",
+          "type": "IdentityRelation"
+        }
+      ],
+      "schema": "clinloop.contract.v1"
+    },
+    "legacy_closed_is_unresolved_scope": {
+      "clinical_use_authorized": false,
+      "records": [
+        {
+          "fields": {
+            "historical_status": "closed",
+            "original_key": "S001|R018|old-report",
+            "patient": {
+              "fields": {
+                "local_id": "S001",
+                "source": {
+                  "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                }
+              },
+              "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+              "type": "PatientIdentity"
+            },
+            "rule_id": "R018",
+            "trigger_reference": {
+              "fields": {
+                "patient": {
+                  "fields": {
+                    "local_id": "S001",
+                    "source": {
+                      "source_namespace": "375a94179116eae8d81b0fed93ea15973f2c71823bd5e4414ecd933f8772cc0d"
+                    }
+                  },
+                  "id": "PatientIdentity-v1-7f183f0b57f726869c43073496da658b78bc4264f25517ea43b5172a41be435d",
+                  "type": "PatientIdentity"
+                },
+                "reference": "DiagnosticReport/breast-demo"
+              },
+              "id": "SourceReference-v1-3dd105d10419fffcbaa83ca3fc44ccee41e0435b56b4edb2c25d53eb51e4687d",
+              "type": "SourceReference"
+            }
+          },
+          "id": "LegacyObligation-v1-bb269a1ce699d9ae16ec8232579789f76a4e52774105ff2c757dcc916b37ef71",
+          "type": "LegacyObligation"
+        }
+      ],
+      "schema": "clinloop.contract.v1"
+    }
+  }
+}

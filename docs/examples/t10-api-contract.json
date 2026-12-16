@@ -1,0 +1,103 @@
+{
+  "schema": "clinloop.t10.api-contract.v1",
+  "baseline": "2f1f19e74d4eae2b4dc4cf3c444675f4b117f3da",
+  "frozen_reference_sha256": "38b9b582d98620136a828c93370ef7a4a13d9cbc15d7d7cd6999ade69727ab34",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "wire_bytes_max": 512000,
+  "evidence_chunk_bytes_max": 48000,
+  "assembled_artifact_bytes_max": 20000000,
+  "page_limit_range": [
+    1,
+    100
+  ],
+  "administrative_states": [
+    "new",
+    "acknowledged",
+    "deferred",
+    "needs_review"
+  ],
+  "coverage_authority": "unchanged T07 assessments persisted in T09",
+  "coverage_states": [
+    "supported",
+    "partial",
+    "unresolved",
+    "rejected",
+    "conflicting",
+    "unsupported"
+  ],
+  "API": {
+    "module": "src.clinloop_engine.research_worklist",
+    "class": "ResearchWorklist",
+    "constructor": "ResearchWorklist(store)",
+    "summary": "summary(patient_id, *, cursor=None, limit=10)",
+    "evidence": "evidence(patient_id, obligation_id, *, snapshot_id, offset=0, limit=48000)",
+    "action": "action(patient_id, obligation_id, *, view_id, expected_version, state, actor, reason)",
+    "errors": "ValueError (or subclass)",
+    "summary_required": [
+      "schema",
+      "items",
+      "total",
+      "next_cursor",
+      "view_id",
+      "patient_identity",
+      "source_namespace",
+      "clinical_use_authorized"
+    ],
+    "item_required": [
+      "obligation_id",
+      "rule_id",
+      "target_mention_ids",
+      "required_milestone",
+      "deadline",
+      "coverage_status",
+      "quality_state",
+      "workflow",
+      "latest_snapshot_id",
+      "history_count",
+      "historical_only"
+    ],
+    "historical_context": "historical_only rows additionally carry nonempty historical_context",
+    "evidence_required": [
+      "encoding",
+      "content_sha256",
+      "total_bytes",
+      "next_offset",
+      "data"
+    ],
+    "evidence_encoding": "base64",
+    "evidence_content": "ResearchSnapshot.dumps().encode(utf8), full exact snapshot; snapshot+obligation membership validated",
+    "view_id": "binds source, patient, head and every current patient workflow version",
+    "wire_ceiling": 512000,
+    "default_evidence_raw_bytes": 48000,
+    "summary_max_limit": 100,
+    "evidence_max_limit": 48000,
+    "history": "history(patient_id, obligation_id, *, view_id, cursor=None, limit=10)",
+    "history_required": [
+      "items",
+      "total",
+      "next_cursor",
+      "view_id",
+      "patient_identity",
+      "source_namespace",
+      "clinical_use_authorized"
+    ],
+    "history_item_required": [
+      "snapshot_id",
+      "as_of",
+      "coverage_status",
+      "report_revision"
+    ]
+  },
+  "HTTP_prefix": "/research/v1/",
+  "HTTP_routes": [
+    "patients",
+    "worklist",
+    "history",
+    "relations",
+    "evidence",
+    "workflow"
+  ],
+  "contract_document": "docs/RESEARCH_WORKLIST_API.md",
+  "auth_status": "T18/T19 pending; loopback synthetic containment is not authorization"
+}

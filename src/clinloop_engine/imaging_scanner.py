@@ -316,7 +316,7 @@ def evaluate(store: LoopStore, patient_id: str, fhir, pacs, now: datetime) -> Di
     from .fhir_sync import patient_record
     from .loop_detector import hospital_detector, lapse_after_death
     resources, _ = patient_record(patient_id, store, fhir, pacs)
-    events_by_patient, _ = bundle_to_events(resources)
+    events_by_patient, _ = bundle_to_events(resources, source_identity=store.source_identity)
     detector = hospital_detector(now)
     counts = {"new": 0, "updated": 0, "resolved_by_engine": 0}
     for p, events in events_by_patient.items():
@@ -331,6 +331,9 @@ def scan_once(store: LoopStore, pacs, fhir=None, models: Optional[List[Any]] = N
               cfg: Optional[ScanConfig] = None, now: Optional[datetime] = None,
               local_now: Optional[datetime] = None) -> Dict[str, Any]:
     """One scan run. Never raises: failures are recorded for the scan monitor."""
+    if store.source_identity is not None:
+        return {'ok': False, 'error': 'PACS source/patient crosswalk requires human reconciliation',
+                'source_identity_unresolved': True}
     if not _RUNNING.acquire(blocking=False):
         return {"ok": False, "error": "a scan is already running", "busy": True}
     owner = f"{socket.gethostname()}:{os.getpid()}:{uuid.uuid4().hex[:8]}"

@@ -99,11 +99,17 @@ def _decode(b64: str, limit: int = MAX_UPLOAD_BYTES) -> bytes:
     return data
 
 
+def _require_external_identity() -> None:
+    if get_store().source_identity is not None:
+        raise HTTPException(422, 'External source/patient linkage requires human reconciliation')
+
+
 def _patient_resource(patient_id: str) -> Dict[str, Any]:
     """The patient's FHIR Patient resource (FHIR server, else the last upload); 404 if the patient is unknown."""
     from .fhir_sync import client_from_env
     client = client_from_env()
     if client is not None:
+        get_store().assert_source(getattr(client, 'source_identity', None))
         try:
             found = [r for r in client.search("Patient", {"_id": patient_id}) if r.get("id") == patient_id]
         except Exception:
@@ -137,7 +143,7 @@ def evaluate_patient(patient_id: str, actor: str) -> Dict[str, Any]:
     from .pacs_client import client_from_env as pacs_from_env
     store = get_store()
     resources, warnings = patient_record(patient_id, store, client_from_env(), pacs_from_env())
-    events_by_patient, w2 = bundle_to_events(resources)
+    events_by_patient, w2 = bundle_to_events(resources, source_identity=store.source_identity)
     detections = []
     detector = hospital_detector()
     for pid, events in events_by_patient.items():
@@ -166,13 +172,22 @@ def extract_outside_report(req: FileUpload, user: User = Depends(require_role("n
     parsed["conclusion"] = scrub_identifiers(parsed["conclusion"], names)
     return {"method": extracted["method"], "confidence": extracted["confidence"], "pages": extracted["pages"],
             "text": scrub_identifiers(extracted["text"], names), "parsed": parsed,
-            "sha256": hashlib.sha256(data).hexdigest()}
+            "sha256": hashlib.sha256(data).hexdigest(),
+            "requires_representation_review":extracted.get('requires_representation_review',False),
+            "extraction_complete":extracted.get('extraction_complete',False),
+            "source_document_complete":extracted.get('source_document_complete','unknown'),
+            "text_review_allowed":extracted.get('text_review_allowed',False),
+            # Privacy-preserving display views are explicitly derived, not original evidence spans.
+            "representation_previews":[{'page':p['number'],'reconciliation':p['reconciliation'],
+                'views':[{'method':v['method'],'text':scrub_identifiers(v['text'],names),'derived':'identifier-redacted-display'}
+                         for v in p['representations']]} for p in extracted.get('page_records',[])]}
 
 
 @router.post("/documents/outside-report", tags=["Imaging & Documents"])
 def file_outside_report(req: OutsideReportFiling, user: User = Depends(require_role("navigator")), access=Depends(access_recorder)):
     """File an outside report for a patient and re-evaluate their loops."""
     access(user, "file_outside_report", [req.patient_id])
+    _require_external_identity()
     from .document_reader import DocumentError, extract_text, outside_report_resource, parse_report
     names = _patient_names(_patient_resource(req.patient_id))
     data = _decode(req.content_base64)
@@ -191,8 +206,11 @@ def file_outside_report(req: OutsideReportFiling, user: User = Depends(require_r
         raise HTTPException(422, "Report text exceeds supported length; nothing filed")
     if len((parsed.get("conclusion") or "").strip()) < 5:
         raise HTTPException(422, "No report text found: enter the impression")
-    resource = outside_report_resource(req.patient_id, data, extracted, parsed,
-                                       confirmed_by=user.name if req.confirmed else None, names=names)
+    try:
+        resource = outside_report_resource(req.patient_id, data, extracted, parsed,
+                                           confirmed_by=user.name if req.confirmed else None, names=names)
+    except DocumentError as error:
+        raise HTTPException(422, str(error)) from None
     store = get_store()
     store.add_external_resource(resource, "outside-report", user.name, user.role,
                                 source_sha256=hashlib.sha256(data).hexdigest(),
@@ -213,7 +231,11 @@ def _note_text(req: ClinicalNote) -> Dict[str, Any]:
     if not req.content_base64:
         raise HTTPException(422, "Send the note as text or as a file")
     try:
-        return extract_text(_decode(req.content_base64), req.filename)
+        extracted=extract_text(_decode(req.content_base64), req.filename)
+        from .document_sources import require_reviewable
+        try:require_reviewable(extracted)
+        except ValueError:raise DocumentError('Document evidence requires reconciliation; no analysis or filing was performed') from None
+        return extracted
     except DocumentError as e:
         raise HTTPException(422, str(e))
 
@@ -238,6 +260,8 @@ def extract_clinical_note(req: ClinicalNote, user: User = Depends(require_role("
 def file_clinical_note(req: ClinicalNote, user: User = Depends(require_role("navigator")), access=Depends(access_recorder)):
     """File a note (identifiers removed) for a patient: its plans become tracked follow-ups, and the patient is re-evaluated."""
     access(user, "file_clinical_note", [req.patient_id])
+    if req.content_base64:
+        _require_external_identity()  # An attachment is not an authored source assertion.
     import base64 as _b64
     from datetime import date as _date
     from .document_reader import scrub_identifiers
@@ -294,6 +318,7 @@ def analyze_image(req: DicomUpload, user: User = Depends(require_role("navigator
     A wrong-patient image is refused. AI findings are a second reader for radiologist review only.
     """
     access(user, "upload_image", [req.patient_id])
+    _require_external_identity()
     from .imaging_ai import ImagingError, analyze_dicom
     patient = _patient_resource(req.patient_id)
     data = _decode(req.content_base64)
@@ -325,6 +350,7 @@ def measure_ct_series(req: FileUpload, user: User = Depends(require_role("naviga
     compared with the radiologist's report (R047). A NIfTI volume has no PatientID: shown, never filed.
     """
     access(user, "upload_ct_series", [req.patient_id])
+    _require_external_identity()
     from . import ct_organs as ct
     from .imaging_ai import ImagingError
     if not ct.enabled():
@@ -404,6 +430,8 @@ def receive_ai_results(req: AIResults, user: User = Depends(require_role("admin"
     if not resources:
         raise HTTPException(422, "No imaging-AI results found")
     store = get_store()
+    if store.source_identity is not None:
+        raise HTTPException(422, 'External source/patient linkage requires human reconciliation')
     for r in resources:
         store.add_external_resource(r, "imaging-ai" if r["resourceType"] == "Observation" else "dicom-study",
                                     user.name, user.role, summary=r.get("code", {}).get("text") or r.get("description") or "")

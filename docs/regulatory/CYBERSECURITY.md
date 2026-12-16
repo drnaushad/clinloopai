@@ -30,7 +30,7 @@ October 2026. No penetration test has been done yet (§6).
 | FHIR connection | SMART Backend Services: signed client assertion (RS384 or ES384), read-only scopes for each resource type it reads, token renewal; private key stays on the server; public key at `/.well-known/jwks.json` | `smart_auth.py` |
 | Record of access | Hash-chained access log of every read of identifiable data (who, when, client address, which patients); data not shown if the record cannot be written | `access_recorder`, `loop_store.py` |
 | Record of actions | Hash-chained audit log; `GET /api/v1/audit/verify` | `loop_store.py` |
-| Browser | CORS limited to configured origins (`CLINLOOP_CORS_ORIGINS`), never a wildcard | `api.py` |
+| Browser | T19B supports same-origin only: no CORS permission headers; cross-origin preflights denied. Legacy configurable CORS exists only in the synthetic regression fixture and is not mounted. | `authorized_api.py::Gate`; `tests/test_t19b_runtime.py` |
 | Errors and logs | Logs carry types and counts, never names, identifiers, report text or values; error responses are generic (AGENTS.md §5) | throughout |
 | Data minimisation | Exports for analysis are de-identified (hashed ids, no free text); text is de-identified before any model in the research profile | `pilot.export_csv`, `scrub_identifiers` |
 | Scope | Core profile locks off model and image features, so fewer components handle patient data | `profile.py` |
@@ -60,7 +60,7 @@ These are not in the container and are required for clinical use:
 | Malicious FHIR content (oversized, malformed) | Size limits on uploads, validation of request bodies, parsing without code execution | Fuzzing not yet done |
 | Prompt injection into a model | Models off in the core profile; in research, the agent guard and fixed output formats | n/a in core |
 | Vulnerable dependency | Pinned lock file, SBOM for scanning | Scanning schedule is the hospital's (§5) |
-| Cross-site requests | CORS allow-list; bearer tokens, not cookies | — |
+| Cross-site requests | No cross-origin permission headers; preflights denied; explicit bearer tokens, not cookies | — |
 
 ## 5. Vulnerability handling
 

@@ -1,0 +1,1661 @@
+{
+  "schema": "clinloop.synthetic.r018-target-reference.v1",
+  "provenance": "Independently hand-annotated synthetic reference; author did not inspect new extractor implementation. No clinical validation.",
+  "annotation_policy": {
+    "finding_count": "Document-local individual finding mentions; plural undistinguished groups do not create individual findings.",
+    "physical_target_count": "Count of affirmed current physical targets only when explicitly established by this synthetic text; null means not established. Never a longitudinal biological identity guarantee.",
+    "quotes": "Literal original Unicode substrings; occurrence disambiguates identical source wording. Evidence may include surrounding punctuation or context.",
+    "actions": "All source action facts, including historical/completed/negated/planned; recommendations are only recommended/conditional/uncertain.",
+    "birads": "Absent mention birads means no finding-specific assignment is justified.",
+    "unresolved_action": "Unresolved target links are not assigned by recency or report-level BI-RADS.",
+    "bilingual": "Synthetic parity is not evidence of clinical bilingual accuracy."
+  },
+  "integration_scenarios_required_separately": [
+    "repeated_import_and_fhir_resource_order_changes",
+    "cross_patient_and_cross_source_reference_conflicts"
+  ],
+  "cases": [
+    {
+      "id": "p01_en",
+      "pair_id": "p01",
+      "language": "en",
+      "families": [
+        "two_left_both",
+        "different_sizes_locations",
+        "explicit_group_coverage"
+      ],
+      "text": "Left breast mass A at 2 o’clock measuring 12 mm. Left breast mass B at 4 o’clock measuring 8 mm. Biopsy of both masses is recommended.",
+      "mentions": [
+        {
+          "quote": "Left breast mass A at 2 o’clock measuring 12 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "12",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "Left breast mass B at 4 o’clock measuring 8 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "8",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy of both masses is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass A at 2 o’clock measuring 12 mm",
+              "occurrence": 0
+            },
+            {
+              "quote": "Left breast mass B at 4 o’clock measuring 8 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "quote": "both masses",
+          "exact": 2,
+          "minimum": null,
+          "assignment": "explicit",
+          "member_quotes": [
+            "Left breast mass A at 2 o’clock measuring 12 mm",
+            "Left breast mass B at 4 o’clock measuring 8 mm"
+          ]
+        }
+      ],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p01_ko",
+      "pair_id": "p01",
+      "language": "ko",
+      "families": [
+        "two_left_both",
+        "different_sizes_locations",
+        "explicit_group_coverage"
+      ],
+      "text": "좌측 유방 2시 방향 종괴 A 12 mm. 좌측 유방 4시 방향 종괴 B 8 mm. 두 종괴 모두 조직검사를 권고합니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 2시 방향 종괴 A 12 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "12",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "좌측 유방 4시 방향 종괴 B 8 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "8",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "두 종괴 모두 조직검사를 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 2시 방향 종괴 A 12 mm",
+              "occurrence": 0
+            },
+            {
+              "quote": "좌측 유방 4시 방향 종괴 B 8 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "quote": "두 종괴 모두",
+          "exact": 2,
+          "minimum": null,
+          "assignment": "explicit",
+          "member_quotes": [
+            "좌측 유방 2시 방향 종괴 A 12 mm",
+            "좌측 유방 4시 방향 종괴 B 8 mm"
+          ]
+        }
+      ],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p02_en",
+      "pair_id": "p02",
+      "language": "en",
+      "families": [
+        "separate_recommendations",
+        "sampling_not_interchangeable"
+      ],
+      "text": "Left breast lesion A 1.2 cm. Core needle biopsy of lesion A is recommended. Left breast lesion B 7 mm. Fine needle aspiration of lesion B is recommended.",
+      "mentions": [
+        {
+          "quote": "Left breast lesion A 1.2 cm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "1.2",
+              "unit": "cm"
+            }
+          ]
+        },
+        {
+          "quote": "Left breast lesion B 7 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "7",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Core needle biopsy of lesion A is recommended",
+          "occurrence": 0,
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast lesion A 1.2 cm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "Fine needle aspiration of lesion B is recommended",
+          "occurrence": 0,
+          "action": "fine_needle_aspiration",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast lesion B 7 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p02_ko",
+      "pair_id": "p02",
+      "language": "ko",
+      "families": [
+        "separate_recommendations",
+        "sampling_not_interchangeable"
+      ],
+      "text": "좌측 유방 병변 A 1.2 cm. 병변 A 중심부바늘생검을 권고합니다. 좌측 유방 병변 B 7 mm. 병변 B 세침흡인검사를 권고합니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 병변 A 1.2 cm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "1.2",
+              "unit": "cm"
+            }
+          ]
+        },
+        {
+          "quote": "좌측 유방 병변 B 7 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "7",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "병변 A 중심부바늘생검을 권고합니다",
+          "occurrence": 0,
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 병변 A 1.2 cm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "병변 B 세침흡인검사를 권고합니다",
+          "occurrence": 0,
+          "action": "fine_needle_aspiration",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 병변 B 7 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p03_en",
+      "pair_id": "p03",
+      "language": "en",
+      "families": [
+        "identical_recommendation_wording",
+        "distinct_identical_descriptions",
+        "repeated_source_positions"
+      ],
+      "text": "Two distinct masses are described separately below. Left breast mass 9 mm. Biopsy is recommended. Left breast mass 9 mm. Biopsy is recommended.",
+      "mentions": [
+        {
+          "quote": "Left breast mass 9 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "9",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "Left breast mass 9 mm",
+          "occurrence": 1,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "9",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass 9 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "Biopsy is recommended",
+          "occurrence": 1,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass 9 mm",
+              "occurrence": 1
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p03_ko",
+      "pair_id": "p03",
+      "language": "ko",
+      "families": [
+        "identical_recommendation_wording",
+        "distinct_identical_descriptions",
+        "repeated_source_positions"
+      ],
+      "text": "서로 다른 두 종괴를 아래에 각각 기술합니다. 좌측 유방 종괴 9 mm. 조직검사를 권고합니다. 좌측 유방 종괴 9 mm. 조직검사를 권고합니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 종괴 9 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "9",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "좌측 유방 종괴 9 mm",
+          "occurrence": 1,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "9",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "조직검사를 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 9 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "조직검사를 권고합니다",
+          "occurrence": 1,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 9 mm",
+              "occurrence": 1
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p04_en",
+      "pair_id": "p04",
+      "language": "en",
+      "families": [
+        "bilateral_findings",
+        "finding_specific_birads"
+      ],
+      "text": "Left breast mass A 11 mm, BI-RADS 4A. Right breast mass B 6 mm, BI-RADS 3. Biopsy of mass A is recommended.",
+      "mentions": [
+        {
+          "quote": "Left breast mass A 11 mm, BI-RADS 4A",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "11",
+              "unit": "mm"
+            }
+          ],
+          "birads": "4A"
+        },
+        {
+          "quote": "Right breast mass B 6 mm, BI-RADS 3",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "6",
+              "unit": "mm"
+            }
+          ],
+          "birads": "3"
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy of mass A is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass A 11 mm, BI-RADS 4A",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p04_ko",
+      "pair_id": "p04",
+      "language": "ko",
+      "families": [
+        "bilateral_findings",
+        "finding_specific_birads"
+      ],
+      "text": "좌측 유방 종괴 A 11 mm, BI-RADS 4A. 우측 유방 종괴 B 6 mm, BI-RADS 3. 종괴 A 생검을 권고합니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 종괴 A 11 mm, BI-RADS 4A",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "11",
+              "unit": "mm"
+            }
+          ],
+          "birads": "4A"
+        },
+        {
+          "quote": "우측 유방 종괴 B 6 mm, BI-RADS 3",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "6",
+              "unit": "mm"
+            }
+          ],
+          "birads": "3"
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A 생검을 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 A 11 mm, BI-RADS 4A",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p05_en",
+      "pair_id": "p05",
+      "language": "en",
+      "families": [
+        "report_birads_unassigned",
+        "missing_lesion_reference"
+      ],
+      "text": "Left breast mass A 10 mm. Right breast mass B 8 mm. Overall assessment: BI-RADS 4. Biopsy is recommended; the target is not specified.",
+      "mentions": [
+        {
+          "quote": "Left breast mass A 10 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "Right breast mass B 8 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "8",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [],
+          "unresolved_group": "unspecified_target"
+        }
+      ],
+      "groups": [],
+      "report_assessments": [
+        {
+          "value": "4",
+          "quote": "BI-RADS 4"
+        }
+      ],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p05_ko",
+      "pair_id": "p05",
+      "language": "ko",
+      "families": [
+        "report_birads_unassigned",
+        "missing_lesion_reference"
+      ],
+      "text": "좌측 유방 종괴 A 10 mm. 우측 유방 종괴 B 8 mm. 종합 판정: BI-RADS 4. 생검을 권고하며 대상은 명시하지 않았습니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 종괴 A 10 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "우측 유방 종괴 B 8 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "8",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "생검을 권고하며 대상은 명시하지 않았습니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [],
+          "unresolved_group": "unspecified_target"
+        }
+      ],
+      "groups": [],
+      "report_assessments": [
+        {
+          "value": "4",
+          "quote": "BI-RADS 4"
+        }
+      ],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p06_en",
+      "pair_id": "p06",
+      "language": "en",
+      "families": [
+        "historical_biopsy_unrelated",
+        "new_vs_historical"
+      ],
+      "text": "Historical right breast mass A; biopsy of mass A was performed in 2020. New left breast mass B 13 mm. Biopsy of mass B is recommended.",
+      "mentions": [
+        {
+          "quote": "Historical right breast mass A",
+          "occurrence": 0,
+          "assertion": "historical",
+          "laterality": "right",
+          "measurements": []
+        },
+        {
+          "quote": "New left breast mass B 13 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "13",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "biopsy of mass A was performed in 2020",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "historical",
+          "finding_quotes": [
+            {
+              "quote": "Historical right breast mass A",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "Biopsy of mass B is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "New left breast mass B 13 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p06_ko",
+      "pair_id": "p06",
+      "language": "ko",
+      "families": [
+        "historical_biopsy_unrelated",
+        "new_vs_historical"
+      ],
+      "text": "과거 우측 유방 종괴 A; 종괴 A 조직검사는 2020년에 시행했습니다. 새로운 좌측 유방 종괴 B 13 mm. 종괴 B 생검을 권고합니다.",
+      "mentions": [
+        {
+          "quote": "과거 우측 유방 종괴 A",
+          "occurrence": 0,
+          "assertion": "historical",
+          "laterality": "right",
+          "measurements": []
+        },
+        {
+          "quote": "새로운 좌측 유방 종괴 B 13 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "13",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A 조직검사는 2020년에 시행했습니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "historical",
+          "finding_quotes": [
+            {
+              "quote": "과거 우측 유방 종괴 A",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "종괴 B 생검을 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "새로운 좌측 유방 종괴 B 13 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p07_en",
+      "pair_id": "p07",
+      "language": "en",
+      "families": [
+        "negated_findings",
+        "negated_recommendation"
+      ],
+      "text": "No suspicious left breast mass. Biopsy is not recommended.",
+      "mentions": [
+        {
+          "quote": "No suspicious left breast mass",
+          "occurrence": 0,
+          "assertion": "absent",
+          "laterality": "left",
+          "measurements": []
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy is not recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "negated",
+          "finding_quotes": []
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 0
+    },
+    {
+      "id": "p07_ko",
+      "pair_id": "p07",
+      "language": "ko",
+      "families": [
+        "negated_findings",
+        "negated_recommendation"
+      ],
+      "text": "좌측 유방에 의심스러운 종괴 없음. 조직검사를 권고하지 않습니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방에 의심스러운 종괴 없음",
+          "occurrence": 0,
+          "assertion": "absent",
+          "laterality": "left",
+          "measurements": []
+        }
+      ],
+      "actions": [
+        {
+          "quote": "조직검사를 권고하지 않습니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "negated",
+          "finding_quotes": []
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 0
+    },
+    {
+      "id": "p08_en",
+      "pair_id": "p08",
+      "language": "en",
+      "families": [
+        "conditional_recommendation",
+        "uncertain_finding"
+      ],
+      "text": "Possible left breast lesion A 5 mm. If lesion A persists, biopsy of lesion A is recommended.",
+      "mentions": [
+        {
+          "quote": "Possible left breast lesion A 5 mm",
+          "occurrence": 0,
+          "assertion": "uncertain",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "5",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "If lesion A persists, biopsy of lesion A is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "conditional",
+          "finding_quotes": [
+            {
+              "quote": "Possible left breast lesion A 5 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": null
+    },
+    {
+      "id": "p08_ko",
+      "pair_id": "p08",
+      "language": "ko",
+      "families": [
+        "conditional_recommendation",
+        "uncertain_finding"
+      ],
+      "text": "좌측 유방 병변 A 5 mm 가능성. 병변 A가 지속되면 병변 A 생검을 권고합니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 병변 A 5 mm 가능성",
+          "occurrence": 0,
+          "assertion": "uncertain",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "5",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "병변 A가 지속되면 병변 A 생검을 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "conditional",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 병변 A 5 mm 가능성",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": null
+    },
+    {
+      "id": "p09_en",
+      "pair_id": "p09",
+      "language": "en",
+      "families": [
+        "unknown_cardinality",
+        "plural_unresolved_group"
+      ],
+      "text": "Multiple left breast masses. Biopsy of these masses is recommended; individual targets are not distinguished.",
+      "mentions": [],
+      "actions": [
+        {
+          "quote": "Biopsy of these masses is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [],
+          "unresolved_group": "plural_masses"
+        }
+      ],
+      "groups": [
+        {
+          "quote": "Multiple left breast masses",
+          "exact": null,
+          "minimum": 2,
+          "assignment": "unresolved",
+          "member_quotes": []
+        }
+      ],
+      "report_assessments": [],
+      "physical_target_count": null
+    },
+    {
+      "id": "p09_ko",
+      "pair_id": "p09",
+      "language": "ko",
+      "families": [
+        "unknown_cardinality",
+        "plural_unresolved_group"
+      ],
+      "text": "좌측 유방 다발성 종괴. 이 종괴들의 조직검사를 권고하나 개별 대상을 구분하지 않았습니다.",
+      "mentions": [],
+      "actions": [
+        {
+          "quote": "이 종괴들의 조직검사를 권고하나 개별 대상을 구분하지 않았습니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [],
+          "unresolved_group": "plural_masses"
+        }
+      ],
+      "groups": [
+        {
+          "quote": "좌측 유방 다발성 종괴",
+          "exact": null,
+          "minimum": 2,
+          "assignment": "unresolved",
+          "member_quotes": []
+        }
+      ],
+      "report_assessments": [],
+      "physical_target_count": null
+    },
+    {
+      "id": "p10_en",
+      "pair_id": "p10",
+      "language": "en",
+      "families": [
+        "conflicting_laterality"
+      ],
+      "text": "Breast mass A 10 mm, recorded as left and right with unresolved laterality. Biopsy of mass A is recommended.",
+      "mentions": [
+        {
+          "quote": "Breast mass A 10 mm, recorded as left and right with unresolved laterality",
+          "occurrence": 0,
+          "assertion": "conflicting",
+          "laterality": "conflicting",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy of mass A is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Breast mass A 10 mm, recorded as left and right with unresolved laterality",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": null
+    },
+    {
+      "id": "p10_ko",
+      "pair_id": "p10",
+      "language": "ko",
+      "families": [
+        "conflicting_laterality"
+      ],
+      "text": "유방 종괴 A 10 mm, 좌측 및 우측으로 기재되어 방향 불일치 미해결. 종괴 A 생검을 권고합니다.",
+      "mentions": [
+        {
+          "quote": "유방 종괴 A 10 mm, 좌측 및 우측으로 기재되어 방향 불일치 미해결",
+          "occurrence": 0,
+          "assertion": "conflicting",
+          "laterality": "conflicting",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A 생검을 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "유방 종괴 A 10 mm, 좌측 및 우측으로 기재되어 방향 불일치 미해결",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": null
+    },
+    {
+      "id": "p11_en",
+      "pair_id": "p11",
+      "language": "en",
+      "families": [
+        "explicit_specimen_references"
+      ],
+      "text": "Left breast mass A 14 mm. Specimen/A is explicitly recorded for mass A. Core needle biopsy of mass A is recommended.",
+      "mentions": [
+        {
+          "quote": "Left breast mass A 14 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "14",
+              "unit": "mm"
+            }
+          ],
+          "specimen_reference": "Specimen/A"
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Core needle biopsy of mass A is recommended",
+          "occurrence": 0,
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass A 14 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p11_ko",
+      "pair_id": "p11",
+      "language": "ko",
+      "families": [
+        "explicit_specimen_references"
+      ],
+      "text": "좌측 유방 종괴 A 14 mm. 종괴 A 검체는 Specimen/A로 명시되어 있습니다. 종괴 A 중심부바늘생검을 권고합니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 종괴 A 14 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "14",
+              "unit": "mm"
+            }
+          ],
+          "specimen_reference": "Specimen/A"
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A 중심부바늘생검을 권고합니다",
+          "occurrence": 0,
+          "action": "core_needle_biopsy",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 A 14 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p12_en",
+      "pair_id": "p12",
+      "language": "en",
+      "families": [
+        "corrected_amended_revision"
+      ],
+      "text": "Corrected report revision 2: Right breast mass A 10 mm. The earlier left-side designation is superseded. Biopsy of mass A is recommended.",
+      "mentions": [
+        {
+          "quote": "Right breast mass A 10 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy of mass A is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Right breast mass A 10 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1,
+      "revision": "2"
+    },
+    {
+      "id": "p12_ko",
+      "pair_id": "p12",
+      "language": "ko",
+      "families": [
+        "corrected_amended_revision"
+      ],
+      "text": "정정 보고서 2판: 우측 유방 종괴 A 10 mm. 이전 좌측 표기는 대체되었습니다. 종괴 A 생검을 권고합니다.",
+      "mentions": [
+        {
+          "quote": "우측 유방 종괴 A 10 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A 생검을 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "우측 유방 종괴 A 10 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1,
+      "revision": "2"
+    },
+    {
+      "id": "p13_en",
+      "pair_id": "p13",
+      "language": "en",
+      "families": [
+        "mixed_language",
+        "anatomical_quadrant"
+      ],
+      "text": "Left breast mass A in upper outer quadrant 15 mm. 종괴 A biopsy 권고.",
+      "mentions": [
+        {
+          "quote": "Left breast mass A in upper outer quadrant 15 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "15",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A biopsy 권고",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass A in upper outer quadrant 15 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p13_ko",
+      "pair_id": "p13",
+      "language": "ko",
+      "families": [
+        "mixed_language",
+        "anatomical_quadrant"
+      ],
+      "text": "좌측 유방 상외측 사분면 mass A 15 mm. Biopsy of mass A is recommended.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 상외측 사분면 mass A 15 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "15",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy of mass A is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 상외측 사분면 mass A 15 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p14_en",
+      "pair_id": "p14",
+      "language": "en",
+      "families": [
+        "one_target_multiple_actions",
+        "uncertain_recommendation"
+      ],
+      "text": "Left breast lesion A 16 mm. Biopsy of lesion A is recommended. Specialist review of lesion A may be considered.",
+      "mentions": [
+        {
+          "quote": "Left breast lesion A 16 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "16",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy of lesion A is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast lesion A 16 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "Specialist review of lesion A may be considered",
+          "occurrence": 0,
+          "action": "specialist_review",
+          "assertion": "uncertain",
+          "finding_quotes": [
+            {
+              "quote": "Left breast lesion A 16 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p14_ko",
+      "pair_id": "p14",
+      "language": "ko",
+      "families": [
+        "one_target_multiple_actions",
+        "uncertain_recommendation"
+      ],
+      "text": "좌측 유방 병변 A 16 mm. 병변 A 생검을 권고합니다. 병변 A 전문의 진료를 고려할 수 있습니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 병변 A 16 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "16",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "병변 A 생검을 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 병변 A 16 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "병변 A 전문의 진료를 고려할 수 있습니다",
+          "occurrence": 0,
+          "action": "specialist_review",
+          "assertion": "uncertain",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 병변 A 16 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 1
+    },
+    {
+      "id": "p15_en",
+      "pair_id": "p15",
+      "language": "en",
+      "families": [
+        "planned_procedure",
+        "completed_procedure"
+      ],
+      "text": "Left breast mass A 12 mm. Core needle biopsy of mass A is planned. Right breast mass B 7 mm. Fine needle aspiration of mass B was completed today.",
+      "mentions": [
+        {
+          "quote": "Left breast mass A 12 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "12",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "Right breast mass B 7 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "7",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Core needle biopsy of mass A is planned",
+          "occurrence": 0,
+          "action": "core_needle_biopsy",
+          "assertion": "planned",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass A 12 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "Fine needle aspiration of mass B was completed today",
+          "occurrence": 0,
+          "action": "fine_needle_aspiration",
+          "assertion": "completed",
+          "finding_quotes": [
+            {
+              "quote": "Right breast mass B 7 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p15_ko",
+      "pair_id": "p15",
+      "language": "ko",
+      "families": [
+        "planned_procedure",
+        "completed_procedure"
+      ],
+      "text": "좌측 유방 종괴 A 12 mm. 종괴 A 중심부바늘생검이 예정되어 있습니다. 우측 유방 종괴 B 7 mm. 종괴 B 세침흡인검사를 오늘 완료했습니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 종괴 A 12 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "12",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "우측 유방 종괴 B 7 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "right",
+          "measurements": [
+            {
+              "value": "7",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "종괴 A 중심부바늘생검이 예정되어 있습니다",
+          "occurrence": 0,
+          "action": "core_needle_biopsy",
+          "assertion": "planned",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 A 12 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "종괴 B 세침흡인검사를 오늘 완료했습니다",
+          "occurrence": 0,
+          "action": "fine_needle_aspiration",
+          "assertion": "completed",
+          "finding_quotes": [
+            {
+              "quote": "우측 유방 종괴 B 7 mm",
+              "occurrence": 0
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": 2
+    },
+    {
+      "id": "p16_en",
+      "pair_id": "p16",
+      "language": "en",
+      "families": [
+        "different_report_sections",
+        "possible_repeated_target",
+        "unresolved_mention_equivalence"
+      ],
+      "text": "Findings: Left breast mass 10 mm. Biopsy is recommended. Impression: Left breast mass 10 mm. Biopsy is recommended. Whether the sections describe the same mass is not established.",
+      "mentions": [
+        {
+          "quote": "Left breast mass 10 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "Left breast mass 10 mm",
+          "occurrence": 1,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "Biopsy is recommended",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass 10 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "Biopsy is recommended",
+          "occurrence": 1,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "Left breast mass 10 mm",
+              "occurrence": 1
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": null,
+      "mention_equivalence": "unresolved"
+    },
+    {
+      "id": "p16_ko",
+      "pair_id": "p16",
+      "language": "ko",
+      "families": [
+        "different_report_sections",
+        "possible_repeated_target",
+        "unresolved_mention_equivalence"
+      ],
+      "text": "소견: 좌측 유방 종괴 10 mm. 조직검사를 권고합니다. 결론: 좌측 유방 종괴 10 mm. 조직검사를 권고합니다. 두 항목이 같은 종괴를 기술하는지 확인되지 않았습니다.",
+      "mentions": [
+        {
+          "quote": "좌측 유방 종괴 10 mm",
+          "occurrence": 0,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        },
+        {
+          "quote": "좌측 유방 종괴 10 mm",
+          "occurrence": 1,
+          "assertion": "present",
+          "laterality": "left",
+          "measurements": [
+            {
+              "value": "10",
+              "unit": "mm"
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "quote": "조직검사를 권고합니다",
+          "occurrence": 0,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 10 mm",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "quote": "조직검사를 권고합니다",
+          "occurrence": 1,
+          "action": "biopsy_unspecified",
+          "assertion": "recommended",
+          "finding_quotes": [
+            {
+              "quote": "좌측 유방 종괴 10 mm",
+              "occurrence": 1
+            }
+          ]
+        }
+      ],
+      "groups": [],
+      "report_assessments": [],
+      "physical_target_count": null,
+      "mention_equivalence": "unresolved"
+    }
+  ]
+}

@@ -14,7 +14,7 @@ def observation(subject="Patient/synthetic-P"):
 class TestFHIRInputBoundaries(unittest.TestCase):
     def test_invalid_birth_date_does_not_blind_other_patients(self):
         resources = [{"resourceType": "Patient", "id": "synthetic-P", "birthDate": "2026-02-30"},
-                     observation(), observation("Patient/synthetic-Q")]
+                     observation(), {**observation("Patient/synthetic-Q"), "id": "synthetic-lab-Q"}]
         events, warnings = bundle_to_events(resources)
         self.assertEqual(set(events), {"synthetic-P", "synthetic-Q"})
         self.assertTrue(any("birth date is invalid" in warning for warning in warnings))

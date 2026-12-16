@@ -1,0 +1,208 @@
+{
+  "schema": "clinloop.t10.independent.acceptance.v1",
+  "synthetic_only": true,
+  "clinical_use_authorized": false,
+  "api": {
+    "module": "src.clinloop_engine.research_worklist",
+    "class": "ResearchWorklist",
+    "constructor": "ResearchWorklist(store)",
+    "summary": "summary(patient_id, *, cursor=None, limit=10)",
+    "evidence": "evidence(patient_id, obligation_id, *, snapshot_id, offset=0, limit=48000)",
+    "action": "action(patient_id, obligation_id, *, view_id, expected_version, state, actor, reason)",
+    "errors": "ValueError (or subclass)",
+    "summary_required": [
+      "schema",
+      "items",
+      "total",
+      "next_cursor",
+      "view_id",
+      "patient_identity",
+      "source_namespace",
+      "clinical_use_authorized"
+    ],
+    "item_required": [
+      "obligation_id",
+      "rule_id",
+      "target_mention_ids",
+      "required_milestone",
+      "deadline",
+      "coverage_status",
+      "quality_state",
+      "workflow",
+      "latest_snapshot_id",
+      "history_count",
+      "historical_only"
+    ],
+    "historical_context": "historical_only rows additionally carry nonempty historical_context",
+    "evidence_required": [
+      "encoding",
+      "content_sha256",
+      "total_bytes",
+      "next_offset",
+      "data"
+    ],
+    "evidence_encoding": "base64",
+    "evidence_content": "ResearchSnapshot.dumps().encode(utf8), full exact snapshot; snapshot+obligation membership validated",
+    "view_id": "binds source, patient, head and every current patient workflow version",
+    "wire_ceiling": 512000,
+    "default_evidence_raw_bytes": 48000,
+    "summary_max_limit": 100,
+    "evidence_max_limit": 48000,
+    "history": "history(patient_id, obligation_id, *, view_id, cursor=None, limit=10)",
+    "history_required": [
+      "items",
+      "total",
+      "next_cursor",
+      "view_id",
+      "patient_identity",
+      "source_namespace",
+      "clinical_use_authorized"
+    ],
+    "history_item_required": [
+      "snapshot_id",
+      "as_of",
+      "coverage_status",
+      "report_revision"
+    ]
+  },
+  "cases": [
+    {
+      "id": "t10-01",
+      "family": "actual_pipeline",
+      "requirement": "Actual T06/T05/T07/T08 snapshot ingested by T09; no replacement clinical computation.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-02",
+      "family": "instance_identity",
+      "requirement": "Same-rule target tasks remain separate with exact T05 IDs, required mentions, milestone and deadline.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-03",
+      "family": "coverage",
+      "requirement": "Supported/partial/unresolved/rejected/conflicting/unsupported and quality remain exact T07 observations.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-04",
+      "family": "history",
+      "requirement": "All historical instances remain visible; missing current row explicitly labelled historical, never inferred current coverage.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-05",
+      "family": "revisions",
+      "requirement": "M04 corrected report creates new IDs; old workflow remains independent, including unchanged lesion.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-06",
+      "family": "reassessment",
+      "requirement": "C09 corrected supporting evidence updates assessment; old immutable witness remains retrievable.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-07",
+      "family": "pagination",
+      "requirement": "Bounded summaries paginate all instances deterministically without duplicates or silent truncation.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-08",
+      "family": "wire_limit",
+      "requirement": "Every summary/evidence/action serialized envelope <=512000 UTF8 wire bytes, including JSON escaping overhead.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-09",
+      "family": "evidence",
+      "requirement": "Snapshot-pinned base64 chunks reconstruct exact canonical original Unicode T08 bytes and full evidence with SHA256.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-10",
+      "family": "membership",
+      "requirement": "Evidence requires obligation membership in exact patient snapshot; wrong patient/snapshot rejected.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-11",
+      "family": "cas",
+      "requirement": "Administrative actions use both full-patient view and per-instance workflow version CAS.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-12",
+      "family": "stale_views",
+      "requirement": "Any workflow change or head change invalidates old view/cursor/action, including changes to another instance.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-13",
+      "family": "scope",
+      "requirement": "Source/patient/cursor partition checks prevent task or evidence confusion.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-14",
+      "family": "bounds",
+      "requirement": "Malformed cursor, boolean/noninteger/negative offsets, zero/excessive limits fail closed.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-15",
+      "family": "no_closure",
+      "requirement": "Only new/acknowledged/deferred/needs_review; close/resolved/completed forbidden; clinical use false.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-16",
+      "family": "no_recomputation",
+      "requirement": "Reading worklist/evidence never mutates head, snapshots, assessments or workflows; pipeline must not be called.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-17",
+      "family": "ui_instance",
+      "requirement": "Browser selection/action identifies obligation ID; A action cannot alter same-rule B.",
+      "verification": "browser runtime"
+    },
+    {
+      "id": "t10-18",
+      "family": "ui_races",
+      "requirement": "Browser rejects delayed worklist/evidence/action after patient switching or changed view.",
+      "verification": "browser runtime"
+    },
+    {
+      "id": "t10-19",
+      "family": "localization",
+      "requirement": "English/Korean controls/explanations; original labelled source evidence remains byte-exact in both.",
+      "verification": "browser runtime"
+    },
+    {
+      "id": "t10-20",
+      "family": "accessibility",
+      "requirement": "Browser keyboard navigation, focus, accessible labels/status live updates; no care-complete badge.",
+      "verification": "browser runtime"
+    },
+    {
+      "id": "t10-21",
+      "family": "isolation",
+      "requirement": "Opt-in synthetic preview only; legacy clinical routes/source remain unchanged and unauthorized.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-22",
+      "family": "retention",
+      "requirement": "No retirement, guessed lineage carryover, source deletion or clinical closure; all history retained.",
+      "verification": "independent pytest or source isolation review"
+    },
+    {
+      "id": "t10-23",
+      "family": "assessment_history",
+      "requirement": "Paginated prior assessments name exact snapshot/as_of/status/report revision, bound to full-patient view; immutable evidence remains on demand.",
+      "verification": "independent pytest"
+    }
+  ]
+}
