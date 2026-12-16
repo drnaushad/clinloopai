@@ -1,11 +1,12 @@
 {
-  "version": "2026-11-05.reports1",
-  "source_commit": "b7c7669272b205142afd4f823f10857671f429aa",
-  "tested_source_commit": "a3e77b288319226079620972a757728234ea8cb2",
+  "version": "2026-11-06.safety1",
   "channel": "research-preview",
+  "source_commit": "541e8cc54be3638d7bf7c4878ae7ea432305bae5",
+  "previous_public_commit": "93b327c92d8b110045364f5bc2d4fb6e485b29a6",
+  "published_on": "2026-12-16",
   "clinical_use_authorized": false,
-  "pull_request": "https://github.com/drnaushad/clinloopai/pull/68",
-  "published_on": "2026-11-05",
-  "previous_public_commit": "35cdbe7764899952f6ef60a208a66677bb5a86f7",
-  "scope": "Synthetic public preview. Expanded report formats; no clinical rule or engine changes. DOCX requires the updated personal gateway. Independent clinical validation remains pending."
+  "clinical_validation": "pending",
+  "source_sha256": "e383bf48e848bbfd903ec43bc8eaa0e59f5d1f904b2d799691185e31dbcafbe5",
+  "engine_bundle_sha256": "65fbb5b879a65b022edd7186f34647af233dda4969eca1433a985559483d145d",
+  "scope": "Static research preview for synthetic data only. No clinical server or hospital integration."
 }
