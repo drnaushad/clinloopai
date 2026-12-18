@@ -50,3 +50,16 @@ def test_failure():
     for value in ('{}','{"items":[],"items":[]}', '{"items":[{"category":"critical_finding","span_id":1,"quote":"x"}]}'):
         assert not read_catalogue('test',lambda *_:{'text':value})['available']
     assert not read_catalogue('test',lambda *_:{'text':'{"items":[]}', 'done':False})['available']
+
+def test_no_conflicting_system_instruction():
+    prompts = []
+    def capture(prompt, system):
+        prompts.append(system)
+        return {'text': '{"items":[]}'}
+    read_catalogue('Synthetic test', capture)
+    assert 'span_id' in prompts[0] and 'quoting it exactly' not in prompts[0]
+
+@pytest.mark.parametrize('line', ['Suspected carcinoma.', 'Cannot exclude malignancy.',
+                                  'Rule out lymphoma.', '악성 의심.', '선암 배제 어려움.'])
+def test_uncertain_diagnosis(line):
+    assert not run(line, 'abnormal_pathology')['items']
