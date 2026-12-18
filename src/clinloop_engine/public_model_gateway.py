@@ -18,6 +18,13 @@ from . import demo_reader as reader
 PUBLIC_MODELS = {
     "medgemma:27b": "Medical report text; research second reader",
     "medgemma:4b": "Medical text; vision-capable, public input is text only",
+    "exaone4.5:33b": "Korean and English text",
+    "medgemma2:26b": "Medical report text; research second reader",
+    "medgemma2:e4b": "Medical report text; research second reader",
+    "qwen3.8:27b": "General text; experimental report comparison",
+    "qwen3.5:27b": "General text; experimental report comparison",
+    "qwen3.5:4b": "General text; experimental report comparison",
+    "qwen2.5:14b": "General text; experimental report comparison",
     "exaone3.5:7.8b": "Korean and English text",
     "llama3.1:latest": "General text; experimental report comparison",
     "llama3:latest": "General text; experimental report comparison",
@@ -40,11 +47,19 @@ def model_adapter(name: str):
     if not _on_premise(OLLAMA_BASE_URL) or name not in installed_model_names():
         raise HTTPException(503, "The selected local model is not available")
 
+    from .second_reader import CATEGORIES
+    item = {"type": "object", "additionalProperties": False,
+            "required": ["category", "quote", "reason"],
+            "properties": {"category": {"type": "string", "enum": sorted(CATEGORIES)},
+                           "quote": {"type": "string"}, "reason": {"type": "string"}}}
+    schema = {"type": "object", "required": ["items"], "additionalProperties": False,
+              "properties": {"items": {"type": "array", "maxItems": 30, "items": item}}}
+
     def call(prompt: str, system: str) -> dict:
         # All models use the same quote verification; no automatic substitution.
         return generate_clinical_text(prompt, model=name, temperature=0.0,
                                       max_tokens=1500 if name.startswith("deepseek-") else 600,
-                                      system_prompt=system)
+                                      system_prompt=system, output_schema=schema)
     return call
 
 

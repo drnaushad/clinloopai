@@ -42,8 +42,23 @@ class TestPublicModelGateway(unittest.TestCase):
 
     def test_all_models_are_listed_without_clinical_validation_claim(self):
         body = self.client.get('/api/v1/demo/models').json()
-        self.assertEqual(len(body['models']), 8)
+        import json
+        from pathlib import Path
+        configured = json.loads((Path(__file__).parents[1] / 'public-models.json').read_text())
+        names = [m['name'] for m in body['models']]
+        self.assertEqual(names, configured['models'])
+        self.assertEqual(len(set(names)), 15)
+        self.assertTrue({'exaone4.5:33b', 'medgemma2:e4b', 'qwen3.8:27b'}.issubset(names))
         self.assertFalse(body['validated_for_clinical_use'])
+
+    def test_korean_reader_requires_exact_installation(self):
+        with patch.object(g, 'installed_model_names', return_value={'exaone3.5:7.8b'}):
+            response = self.client.post(self.path+'?model=exaone4.5%3A33b')
+            self.assertEqual(response.status_code, 503)
+            self.assertFalse(g._recent)
+        with patch('src.clinloop_engine.local_llm_engine.generate_clinical_text') as generate:
+            g.model_adapter('exaone4.5:33b')('Synthetic report', 'Research')
+            self.assertEqual(generate.call_args.kwargs['model'], 'exaone4.5:33b')
 
     def test_selected_model_is_passed_without_substitution(self):
         with patch.object(g, 'model_adapter', return_value='selected-adapter') as adapter, patch.object(g.reader, 'live_read', return_value={'available':True,'items':[]}) as read:

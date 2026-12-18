@@ -218,6 +218,7 @@ def generate_clinical_text(
     temperature: float = 0.25,
     max_tokens: int = 400,
     system_prompt: Optional[str] = None,
+    *, output_schema: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     Run inference on the local Ollama LLM.
@@ -270,6 +271,13 @@ def generate_clinical_text(
         context_window = min(16384, *lengths)
         if len((prompt + sys).encode("utf-8")) + max_tokens + 512 > context_window:
             raise ValueError("Complete model input does not fit the verified context")
+        if output_schema is not None:
+            # Only the fixed synthetic catalogue opts in. Never use a caller-supplied schema.
+            payload["format"] = output_schema
+            if "thinking" in details["capabilities"]:
+                payload["think"] = False
+            if len((prompt + sys).encode("utf-8")) + max_tokens + 512 <= 4096:
+                context_window = min(context_window, 4096)
         payload["options"]["num_ctx"] = context_window
         data = _ollama_json("POST", "/api/generate", payload, timeout=120)
         if (data.get("model") != model or data.get("done") is not True or data.get("done_reason") != "stop"

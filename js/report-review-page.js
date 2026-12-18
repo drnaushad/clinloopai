@@ -40,13 +40,15 @@
     let valid=false;
     try{api.validText($('report').value,$('report-type').value);valid=true;}catch(_){}
     const blocked=importedDocument&&!importedDocument.text_review_allowed;
-    $('analyze').disabled=!connected||locked||!valid||!$('complete-confirm').checked||blocked;
+    const missingModel = $('model').selectedIndex === -1 || $('model').selectedOptions?.[0]?.value === '';
+    $('analyze').disabled=!connected||missingModel||locked||!valid||!$('complete-confirm').checked||blocked;
     if($('check-source'))$('check-source').disabled=locked;
     if($('load-file'))$('load-file').disabled=locked;
     ui.set($('review-readiness'), loading?'Loading source. Wait for the complete file.':busy?'Review in progress. Wait for source checks.':
       bytes>6000?'Report exceeds 6000 UTF-8 bytes. Use a complete report within the limit; do not remove clinical context to fit.':
       blocked?'Preview only. Conflicting, incomplete or unverified source evidence cannot enter text analysis.':
       !connected?'You can load and check a report now. Connect a model before selecting Review report.':
+      missingModel?'Choose an installed model to continue.':
       !valid?'Add a complete synthetic report in step 2.':!$('complete-confirm').checked?
       'Check the complete report and confirm it above to enable Review report.':
       'Ready to review. Compare every returned suggestion with the original report.');
@@ -205,6 +207,7 @@
   function sourceChanged(){sourceVersion++;$('complete-confirm').checked=false;ui.set($('result'), 'Source changed. Review again.');status('Source or model changed. Review again.');sync();}
   $('complete-confirm').addEventListener('change',sync);
   $('report').addEventListener('input',()=>{if(importedDocument){importedDocument={...importedDocument,text_review_allowed:false};if(fileImporter)fileImporter.clear();}sourceChanged();});$('report-type').addEventListener('change',sourceChanged);$('model').addEventListener('change',sourceChanged);
+  $('model').addEventListener('modelready',sync);
   $('sample').addEventListener('click',()=>{
     sourceVersion++;importedDocument=null;if($('file-preview'))$('file-preview').replaceChildren();$('report-type').value='radiology-text';$('complete-confirm').checked=false;ui.set($('result'), 'No review yet.');
     $('report').value='SYNTHETIC REPORT — fictional adult. CT chest: A 6 mm pulmonary nodule is present. No pleural effusion. Recommend comparison with prior imaging. No comparison study is supplied. No follow-up interval is specified.';

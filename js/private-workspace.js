@@ -100,6 +100,7 @@
         const data = await this.request('/api/generate', {
           model, prompt: text, stream: false,
           system,
+          ...(details.capabilities.includes('thinking') ? {think: false} : {}),
           ...(review ? {format: review.schema} : {}),
           options: {temperature: 0, num_predict: review?2048:768, num_ctx: contextWindow}, keep_alive: 0
         }, epoch);

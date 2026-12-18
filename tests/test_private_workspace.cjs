@@ -298,3 +298,10 @@ test('free-text workspace also verifies context capacity before sending the prom
   assert(!calls.some(c=>c.url.endsWith('/api/generate')));
  }
 });
+
+test('declared thinking models receive a bounded answer-only request', async () => {
+  const {workspace,calls}=setup({'/api/show':()=>ok({...info,capabilities:['completion','thinking']})});
+  await workspace.connect('http://localhost:11434',true);
+  await workspace.run(MODEL,'Synthetic test');
+  assert.equal(JSON.parse(calls.at(-1).options.body).think,false);
+});

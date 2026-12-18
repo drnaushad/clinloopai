@@ -64,6 +64,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 30px; color: var(--m
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="canonical" href="https://clinloopai.app/reports">
+<script defer src="js/local-model-choice.js"></script>
 </head>
 <body class="clinloop-page report-workspace report-loading"><a class="skip-link shell-skip" href="#clinloop-workspace"><span data-ui-copy>Skip to workspace</span></a>
 <!-- clinloop-shell:start -->
@@ -87,7 +88,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 30px; color: var(--m
       <div>
         <h2><span data-ui-copy>Rules</span></h2><div id="rules"></div>
         <h2 style="margin-top:16px" id="modelheading"><span data-ui-copy>Saved MedGemma 27B reading</span></h2>
-        <p><label for="modelchoice"><span data-ui-copy>Live model</span></label> <select id="modelchoice" disabled><option value="medgemma:27b" data-ui-copy>MedGemma 27B</option></select></p>
+        <p><label for="modelchoice"><span data-ui-copy>Live model</span></label> <select id="modelchoice" data-local-models disabled><option value="" data-ui-copy>Live models unavailable</option></select></p>
         <p class="meta"><span data-ui-copy>Input: the selected synthetic report text. Image uploads and unrestricted prompts are not enabled. Model suggestions require human review.</span></p><div id="model"></div>
         <p><button class="live" id="live" hidden><span data-ui-copy>Re-read with selected model</span></button><span class="status" id="status"></span></p>
         <p class="meta"><span data-ui-copy>Saved reading provenance (original)</span></p><p class="meta" data-source-evidence id="modelmeta"></p>
@@ -105,6 +106,9 @@ let current = null;
 let liveBackend = null;
 let caseEpoch = 0;
 let liveBusy = false;
+function syncLiveModel() { $("live").disabled = liveBusy || !$("modelchoice").value; }
+$("modelchoice").addEventListener("modelready", syncLiveModel);
+$("modelchoice").addEventListener("change", syncLiveModel);
 function boundedFetch(url, options = {}, timeoutMs = 8000) {
   return fetch(url, {...options, signal: AbortSignal.timeout(timeoutMs)});
 }
@@ -135,7 +139,8 @@ async function connectLiveModel() {
       const data = await registry.json();
       const choice = $("modelchoice"); choice.replaceChildren();
       for (const model of data.models.filter(m => m.installed)) {
-        const option = el("option", null, model.name + " — " + model.role);
+        const option = el("option", null, model.name);
+        if (model.role && typeof ui !== "undefined") ui.set(option, model.name + " — " + model.role);
         option.value = model.name; choice.append(option);
       }
       if (!choice.options.length) return;
@@ -215,7 +220,7 @@ async function openCase(id) {
   showReport(c.text, c.model_reading.items);
   showModel(c.model_reading, c.model);
   $("live").hidden = !liveBackend;
-  $("live").disabled = liveBusy;
+  $("live").disabled = liveBusy || !$("modelchoice").value;
   } catch (_) {
     if (requestEpoch !== caseEpoch) return;
     current = null; $("live").hidden = true;
@@ -224,7 +229,7 @@ async function openCase(id) {
 }
 
 $("live").addEventListener("click", async () => {
-  if (!current || !liveBackend || liveBusy) return;
+  if (!current || !liveBackend || liveBusy || !$("modelchoice").value) return;
   liveBusy = true;
   const requestedCase = current;
   const selectedModel = $("modelchoice").value;

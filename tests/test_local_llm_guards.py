@@ -82,3 +82,23 @@ def test_registry_does_not_call_a_cloud_alias_available():
 def test_registry_rejects_remote_show_metadata_even_when_completion_is_declared():
     with mock.patch.object(llm,'_ollama_json',return_value={**INFO,'remote_model':'synthetic-remote'}):
         assert model_registry._capabilities('http://127.0.0.1:11434','synthetic:1b') is None
+
+
+def test_fixed_catalogue_requests_structured_output_only_for_explicit_schema():
+    schema = {'type': 'object'}
+    for thinking in (False, True):
+        info = dict(INFO, capabilities=['completion'] + (['thinking'] if thinking else []))
+        with mock.patch.object(llm, '_ollama_json', side_effect=[info, ANSWER]) as call:
+            llm.generate_clinical_text('Synthetic', model='synthetic:1b', output_schema=schema)
+            payload = call.call_args.args[2]
+            assert payload['format'] == schema
+            assert payload['options']['num_ctx'] == 4096
+            if thinking:
+                assert payload['think'] is False
+            else:
+                assert 'think' not in payload
+    with mock.patch.object(llm, '_ollama_json', side_effect=[INFO, ANSWER]) as call:
+        llm.generate_clinical_text('Synthetic', model='synthetic:1b')
+        payload = call.call_args.args[2]
+        assert 'format' not in payload and 'think' not in payload
+        assert payload['options']['num_ctx'] == 16384

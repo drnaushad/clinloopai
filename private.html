@@ -15,6 +15,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#0e7490">
+<script defer src="js/local-model-choice.js"></script>
 </head>
 <body class="clinloop-page" data-isolated-session="true">
 <a class="skip-link" href="#workspace"><span data-ui-copy>Skip to workspace</span></a><!-- clinloop-shell:start -->
@@ -43,7 +44,7 @@
 </section>
 <section aria-labelledby="test-heading">
 <h2 id="test-heading"><span data-ui-copy>2. Try a synthetic example</span></h2>
-<label for="model"><span data-ui-copy>Installed local model</span></label><select id="model" disabled><option value="" data-ui-copy>Connect first</option></select>
+<label for="model"><span data-ui-copy>Installed local model</span></label><select id="model" data-local-models disabled><option value="" data-ui-copy>Connect first</option></select>
 <label for="prompt"><span data-ui-copy>Synthetic text (up to 6000 UTF-8 bytes)</span></label>
 <textarea id="prompt" rows="6" autocomplete="off" spellcheck="false" disabled placeholder="Use a fictional example, without patient identifiers." data-ui-placeholder></textarea>
 <div class="actions"><button id="sample" type="button" disabled><span data-ui-copy>Use synthetic example</span></button><button id="run" type="button" disabled><span data-ui-copy>Run locally</span></button><button id="clear" type="button"><span data-ui-copy>Clear conversation</span></button></div>
