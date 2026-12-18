@@ -1,6 +1,15 @@
 /** English/Korean interface copy only; source evidence is not a translation target. */
 (function(root,copy){
 if(typeof module==='object'&&module.exports)module.exports=copy;else root.ClinLoopInterfaceCopy=copy;})(typeof window==='undefined'?this:window, {
+  "Live models unavailable": "실시간 모델을 사용할 수 없습니다",
+  "Choose an installed model to continue.": "계속하려면 설치된 모델을 선택하세요.",
+  "{0} — Medical report text; research second reader": "{0} — 의료 보고서 텍스트 연구용 보조 검토",
+  "{0} — Medical text; vision-capable, public input is text only": "{0} — 의료 텍스트 검토용, 공개 데모에서는 텍스트만 지원",
+  "{0} — Korean and English text": "{0} — 한국어 및 영어 텍스트",
+  "{0} — General text; experimental report comparison": "{0} — 일반 텍스트 모델, 실험용 보고서 비교",
+  "{0} — Medical text; experimental report comparison": "{0} — 의료 텍스트 모델, 실험용 보고서 비교",
+  "{0} — Reasoning; experimental, slower": "{0} — 실험용 추론 모델, 처리 시간이 길 수 있음",
+  "{0} — Reasoning; experimental, may exceed time limit": "{0} — 실험용 추론 모델, 시간 제한을 초과할 수 있음",
   "Temporal-rule illustration": "시간 규칙 예시",
   "Example deadline calculation": "기한 계산 예시",
   "Example: 30-day deadline minus 35 elapsed days = 5 days overdue.": "예시: 기한 30일에서 경과 35일을 빼면 5일 초과입니다.",

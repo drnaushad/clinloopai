@@ -31,7 +31,15 @@
     byId('endpoint').disabled = connected || workspace.busy;
     byId('local-only').disabled = connected || workspace.busy;
     ['model', 'prompt', 'sample', 'run'].forEach(id => { byId(id).disabled = !connected || workspace.busy; });
+    if (!byId('model').value) byId('run').disabled = true;
   }
+  const model = byId('model');
+  function syncRun() { byId('run').disabled = !model.value || model.disabled; }
+  model.addEventListener('modelready', syncRun);
+  model.addEventListener('change', () => {
+    ui.set(byId('answer'), 'No response yet.');
+    syncRun();
+  });
   byId('connect-form').addEventListener('submit', async event => {
     event.preventDefault();
     if (expireIfIdle()) return;
