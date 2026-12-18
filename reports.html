@@ -188,7 +188,7 @@ function showModel(reading, model) {
   const extra = [];
   if (reading.not_actionable) extra.push(`${reading.not_actionable} quoted item(s) removed: the quote itself said not needed, conditional or routine screening`);
   if (reading.dropped) extra.push(`${reading.dropped} item(s) withheld by evidence checks`);
-  if (extra.length) box.append(label("p", "meta", extra.join(". ") + "."));
+  for (const message of extra) box.append(label("p", "meta", message + "."));
   ui.source($("modelmeta"), `${reading.source || "live reading"} · ${reading.model || model.name} · ${(!reading.model || reading.model === model.name) ? model.quantization : ""} · prompt ${reading.prompt_version || model.prompt_version} · ${reading.read_at || ""}${reading.seconds ? " · " + reading.seconds + " s" : ""}`);
 }
 
