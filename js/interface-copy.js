@@ -1,6 +1,8 @@
 /** English/Korean interface copy only; source evidence is not a translation target. */
 (function(root,copy){
 if(typeof module==='object'&&module.exports)module.exports=copy;else root.ClinLoopInterfaceCopy=copy;})(typeof window==='undefined'?this:window, {
+  "Incomplete model review. Check the full source and independent rules.": "모델 검토가 불완전합니다. 전체 원문과 독립적인 규칙 결과를 확인하세요.",
+  "{0} item(s) withheld by evidence checks.": "근거 검증 과정에서 항목 {0}건을 보류했습니다.",
   "Live models unavailable": "실시간 모델을 사용할 수 없습니다",
   "Choose an installed model to continue.": "계속하려면 설치된 모델을 선택하세요.",
   "{0} — Medical report text; research second reader": "{0} — 의료 보고서 텍스트 연구용 보조 검토",

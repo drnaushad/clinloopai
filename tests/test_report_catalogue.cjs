@@ -48,3 +48,11 @@ test('static snapshot disables unsupported input forms without changing hospital
  const c={document:{querySelector:()=>null,createElement:()=>({style:{},setAttribute(){},append(){}}),body:{prepend:n=>notice=n.textContent},querySelectorAll:s=>{selector=s;return [form];}}};vm.createContext(c);vm.runInContext(fn,c);c.explainSnapshot();
  assert.match(notice,/Synthetic snapshot/);assert(inputs.every(x=>x.disabled));assert(selector.includes('#note-form')&&selector.includes('#file-form'));
 });
+test('incomplete review and its actual prompt version remain visible with no retained items',()=>{
+ const messages=[],nodes={modelmeta:{},model:{replaceChildren(){},append(e){messages.push(e);}},modelheading:{}};
+ const c={ui,label:(_tag,_style,text)=>text,$:id=>nodes[id]};vm.createContext(c);
+ vm.runInContext(html.slice(html.indexOf('function showModel('),html.indexOf('async function openCase(')),c);
+ c.showModel({available:true,items:[],verification_incomplete:true,dropped:1,prompt_version:'current'},{name:'synthetic',prompt_version:'old'});
+ assert.match(messages[0],/Incomplete model review/);assert.match(messages.join(' '),/withheld/);
+ assert.match(nodes.modelmeta.textContent,/prompt current/);
+});

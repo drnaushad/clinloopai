@@ -13,7 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from starlette.concurrency import run_in_threadpool
 
 from . import demo_reader as reader
-from .catalogue_evidence import read_catalogue
+from .catalogue_evidence import VERSION, read_catalogue
 
 # Explicit public allowlist: clients cannot request arbitrary models or download one.
 PUBLIC_MODELS = {
@@ -102,6 +102,7 @@ def health():
 def models() -> dict:
     installed = installed_model_names()
     return {"input": "fixed synthetic report text only", "validated_for_clinical_use": False,
+            "prompt_version": VERSION,
             "models": [{"name": name, "role": role, "installed": name in installed}
                        for name, role in PUBLIC_MODELS.items()]}
 

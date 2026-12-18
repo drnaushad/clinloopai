@@ -78,3 +78,25 @@ class TestPublicModelGateway(unittest.TestCase):
             call('Synthetic report prompt', 'Quoted evidence only')
             self.assertEqual(generate.call_args.kwargs['model'], 'exaone3.5:7.8b')
             self.assertEqual(generate.call_args.kwargs['system_prompt'], 'Quoted evidence only')
+
+    def test_live_evidence_and_incomplete_warning(self):
+        import json
+        lines = [x for x in g.reader.case('M008')['text'].splitlines() if x.strip()]
+        finding = next(x for x in lines if 'Lt convexity acute' in x)
+        response = {'model': 'exaone4.5:33b', 'done': True, 'done_reason': 'stop',
+                    'text': json.dumps({'items': [
+                        {'category': 'critical_finding', 'span_id': lines.index(finding)+1},
+                        {'category': 'specialist_referral', 'span_id': len(lines)}]})}
+        with patch('src.clinloop_engine.local_llm_engine.generate_clinical_text',
+                   return_value=response) as generate, patch.object(g.reader, '_recent', g.reader._recent.copy()):
+            r = self.client.post('/api/v1/demo/reports/M008/live?model=exaone4.5%3A33b',
+                                 headers={'cf-connecting-ip':'192.0.2.34'})
+            self.assertEqual(r.status_code, 200)
+            schema = generate.call_args.kwargs['output_schema']
+            self.assertIn('span_id', schema['properties']['items']['items']['required'])
+            data = r.json()
+            self.assertTrue(data['verification_incomplete'])
+            self.assertFalse(data['clinical_use_authorized'])
+            self.assertEqual(data['prompt_version'], 'catalogue-lines-v1')
+            self.assertEqual(data['dropped'], 1)
+            self.assertEqual([i['quote'] for i in data['items']], [finding])

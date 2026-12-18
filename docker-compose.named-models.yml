@@ -1,0 +1,24 @@
+# Independent of the temporary tunnel. Use an empty --env-file and a dedicated project.
+# Public hostname route in Cloudflare: http://public-models:8125 (only).
+services:
+  public-models:
+    extends:
+      file: docker-compose.public-models.yml
+      service: public-models
+    image: ${CLINLOOP_PUBLIC_IMAGE:?Use a reviewed local image digest}
+    pull_policy: never
+  tunnel:
+    image: cloudflare/cloudflared@sha256:a15a3b50b8dabd57ac2090e9484c0247dba9dfa1f0df4d298d4317f9d69eb2d5
+    pull_policy: never
+    command: ["tunnel", "--no-autoupdate", "run", "--token-file", "/run/secrets/connector"]
+    secrets: [connector]
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    depends_on:
+      public-models:
+        condition: service_healthy
+secrets:
+  connector:
+    file: ${CLINLOOP_TUNNEL_TOKEN_FILE:?Supply a protected absolute file path outside this checkout}
