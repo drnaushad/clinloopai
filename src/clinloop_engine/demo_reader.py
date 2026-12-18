@@ -156,7 +156,7 @@ class Busy(Exception):
     pass
 
 
-def live_read(c: Dict[str, Any], visitor_key: str, model=None) -> Dict[str, Any]:
+def live_read(c: Dict[str, Any], visitor_key: str, model=None, *, verifier=None) -> Dict[str, Any]:
     """Re-read one catalogue report with the configured second-reader model, within the public limits."""
     global _waiting
     from .local_llm_engine import get_second_reader_model
@@ -182,7 +182,7 @@ def live_read(c: Dict[str, Any], visitor_key: str, model=None) -> Dict[str, Any]
         if model is None:
             return {"available": False, "reason": "The configured second-reader model is not available on this server."}
         t0 = time.time()
-        out = read_report(c["text"], model)
+        out = (verifier or read_report)(c["text"], model)
         out["seconds"] = round(time.time() - t0, 1)
         out["model"] = out.get("model") or name
         out["read_at"] = datetime.now(timezone.utc).replace(microsecond=0).isoformat()

@@ -13,6 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from starlette.concurrency import run_in_threadpool
 
 from . import demo_reader as reader
+from .catalogue_evidence import read_catalogue
 
 # Explicit public allowlist: clients cannot request arbitrary models or download one.
 PUBLIC_MODELS = {
@@ -49,9 +50,9 @@ def model_adapter(name: str):
 
     from .second_reader import CATEGORIES
     item = {"type": "object", "additionalProperties": False,
-            "required": ["category", "quote", "reason"],
+            "required": ["category", "span_id"],
             "properties": {"category": {"type": "string", "enum": sorted(CATEGORIES)},
-                           "quote": {"type": "string"}, "reason": {"type": "string"}}}
+                           "span_id": {"type": "integer", "minimum": 1}}}
     schema = {"type": "object", "required": ["items"], "additionalProperties": False,
               "properties": {"items": {"type": "array", "maxItems": 30, "items": item}}}
 
@@ -136,7 +137,7 @@ async def live(case_id: str, request: Request, model: str = "medgemma:27b"):
     # Only the tunnel can reach this container over its dedicated Docker network.
     visitor = request.headers.get("cf-connecting-ip") or request.client.host
     try:
-        out = await run_in_threadpool(reader.live_read, c, visitor, model=selected)
+        out = await run_in_threadpool(reader.live_read, c, visitor, model=selected, verifier=read_catalogue)
     except reader.Busy:
         raise HTTPException(429, "The model is busy or your demo quota is reached. Try later.")
     except Exception:
