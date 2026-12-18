@@ -172,6 +172,9 @@ function showModel(reading, model) {
   ui.set($("modelheading"), (reading.source ? "Saved: " : "Live: ") + (reading.model || model.name));
   const box = $("model"); box.replaceChildren();
   if (!reading.available) { box.append(label("p", "empty", reading.reason || "No model reading.")); return; }
+  if (reading.verification_incomplete) {
+    box.append(label("p", "status", "Incomplete model review. Check the full source and independent rules."));
+  }
   if (!reading.items.length) box.append(label("p", "empty", "No verified model items. This does not rule out a required follow-up; review the report and rules."));
   for (const it of reading.items) {
     const d = el("div", "item");
@@ -184,9 +187,9 @@ function showModel(reading, model) {
   }
   const extra = [];
   if (reading.not_actionable) extra.push(`${reading.not_actionable} quoted item(s) removed: the quote itself said not needed, conditional or routine screening`);
-  if (reading.dropped) extra.push(`${reading.dropped} item(s) discarded: no exact quote`);
-  if (extra.length) box.append(label("p", "meta", extra.join(". ") + "."));
-  ui.source($("modelmeta"), `${reading.source || "live reading"} · ${reading.model || model.name} · ${(!reading.model || reading.model === model.name) ? model.quantization : ""} · prompt ${model.prompt_version} · ${reading.read_at || ""}${reading.seconds ? " · " + reading.seconds + " s" : ""}`);
+  if (reading.dropped) extra.push(`${reading.dropped} item(s) withheld by evidence checks`);
+  for (const message of extra) box.append(label("p", "meta", message + "."));
+  ui.source($("modelmeta"), `${reading.source || "live reading"} · ${reading.model || model.name} · ${(!reading.model || reading.model === model.name) ? model.quantization : ""} · prompt ${reading.prompt_version || model.prompt_version} · ${reading.read_at || ""}${reading.seconds ? " · " + reading.seconds + " s" : ""}`);
 }
 
 async function openCase(id) {
