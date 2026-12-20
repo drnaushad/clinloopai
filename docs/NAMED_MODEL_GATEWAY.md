@@ -1,7 +1,11 @@
 # Persistent synthetic catalogue gateway
 
-Pending operator provisioning. The public app still points at the temporary service.
-Keep the previous project intact during qualification. This stack serves only fixed
+The public research site uses https://models.clinloopai.app. The named
+connector joins the existing synthetic network and routes to the
+upstream service public-models. Both hostnames share the same quota and
+single worker during migration. Keep the existing project and connector
+running through verification. For a new installation use the standalone
+Compose instructions below. Do not start a duplicate backend on this host. This stack serves only fixed
 synthetic catalogue IDs. Never route to Ollama, a clinical API, or a host port.
 
 1. An authorized domain operator provisions HTTPS for models.clinloopai.app on

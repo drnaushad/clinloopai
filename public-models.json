@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "base_url": "https://secondary-legitimate-cancellation-communities.trycloudflare.com",
+  "base_url": "https://models.clinloopai.app",
   "model": "medgemma:27b",
   "scope": "fixed synthetic radiology and pathology report text only",
-  "temporary_tunnel": true,
+  "temporary_tunnel": false,
   "models": [
     "medgemma:27b",
     "medgemma:4b",
