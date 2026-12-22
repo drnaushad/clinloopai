@@ -56,3 +56,24 @@ test('incomplete review and its actual prompt version remain visible with no ret
  assert.match(messages[0],/Incomplete model review/);assert.match(messages.join(' '),/withheld/);
  assert.match(nodes.modelmeta.textContent,/prompt current/);
 });
+test('distinct cards, collapsed corroboration and unresolved source remain separate',()=>{
+ const elements=[];
+ function el(tag,style,text){
+   const node={tag,style,text,children:[],append(...items){this.children.push(...items);},
+     setAttribute(k,v){this[k]=v;}};
+   elements.push(node);return node;
+ }
+ const nodes={modelmeta:{},model:{replaceChildren(){},append(){}},modelheading:{}};
+ const c={ui,label:el,el,$:id=>nodes[id]};vm.createContext(c);
+ vm.runInContext(html.slice(html.indexOf('function showModel('),html.indexOf('async function openCase(')),c);
+ const entry={agreement:'model only',category:'imaging_followup'};
+ c.showModel({available:true,items:[
+   {...entry,quote:'소견: 병변 A',supporting_spans:[{quote:'결론: 병변 A'}]},
+   {...entry,quote:'병변 B'}],verification_incomplete:true,review_spans:[{quote:'<unknown> 병변'}]},
+   {name:'synthetic'});
+ assert.equal(elements.filter(e=>e.style==='item').length,2);
+ const details=elements.filter(e=>e.tag==='details');
+ assert.equal(details.length,1);assert.equal(details[0].open,undefined);
+ assert.deepEqual(elements.filter(e=>e['data-source-evidence']==='').map(e=>e.text),
+   ['“소견: 병변 A”','결론: 병변 A','“병변 B”','<unknown> 병변']);
+});
