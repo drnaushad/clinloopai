@@ -1,6 +1,8 @@
 /** English/Korean interface copy only; source evidence is not a translation target. */
 (function(root,copy){
 if(typeof module==='object'&&module.exports)module.exports=copy;else root.ClinLoopInterfaceCopy=copy;})(typeof window==='undefined'?this:window, {
+  "Repeated source wording": "반복된 원문 표현",
+  "Unresolved source passages. Check each against the report.": "확인이 필요한 원문 구절입니다. 각 구절을 보고서와 대조하세요.",
   "Incomplete model review. Check the full source and independent rules.": "모델 검토가 불완전합니다. 전체 원문과 독립적인 규칙 결과를 확인하세요.",
   "{0} item(s) withheld by evidence checks.": "근거 검증 과정에서 항목 {0}건을 보류했습니다.",
   "Live models unavailable": "실시간 모델을 사용할 수 없습니다",

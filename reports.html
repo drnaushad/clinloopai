@@ -154,7 +154,9 @@ function showReport(text, items) {
   const box = $("report"); box.replaceChildren();
   const marks = [];
   for (const it of items) {
-    const i = text.toLowerCase().indexOf(it.quote.toLowerCase());
+    const i = Number.isInteger(it.source_start)
+      ? Array.from(text).slice(0, it.source_start).join("").length
+      : text.toLowerCase().indexOf(it.quote.toLowerCase());
     if (i >= 0) marks.push([i, i + it.quote.length]);
   }
   marks.sort((a, b) => a[0] - b[0]);
@@ -182,8 +184,24 @@ function showModel(reading, model) {
              label("span", "tag t-rule", it.category.replace(/_/g, " ")));
     d.append(label("div", "meta", "Original source (unchanged)"));
     const quote=el("div", "quote", "“" + it.quote + "”");quote.setAttribute("data-source-evidence", "");d.append(quote);
+    for (const other of it.supporting_spans || []) {
+      const repeated = el("details");
+      repeated.append(label("summary", "meta", "Repeated source wording"));
+      const original = el("div", "quote", other.quote);
+      original.setAttribute("data-source-evidence", "");
+      repeated.append(original);
+      d.append(repeated);
+    }
     if (it.reason) { const reason=el("div", "meta", it.reason);reason.setAttribute("data-source-evidence", "");d.append(reason); }
     box.append(d);
+  }
+  if (reading.review_spans?.length) {
+    box.append(label("p", "status", "Unresolved source passages. Check each against the report."));
+    for (const span of reading.review_spans) {
+      const evidence = el("div", "quote", span.quote);
+      evidence.setAttribute("data-source-evidence", "");
+      box.append(evidence);
+    }
   }
   const extra = [];
   if (reading.not_actionable) extra.push(`${reading.not_actionable} quoted item(s) removed: the quote itself said not needed, conditional or routine screening`);
