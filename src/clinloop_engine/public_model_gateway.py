@@ -61,6 +61,7 @@ def model_adapter(name: str):
         return generate_clinical_text(prompt, model=name, temperature=0.0,
                                       max_tokens=1500 if name.startswith("deepseek-") else 600,
                                       system_prompt=system, output_schema=schema)
+    call.compact_catalogue = name == "medllama2:latest"
     return call
 
 
