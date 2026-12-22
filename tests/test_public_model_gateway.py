@@ -97,6 +97,18 @@ class TestPublicModelGateway(unittest.TestCase):
             data = r.json()
             self.assertTrue(data['verification_incomplete'])
             self.assertFalse(data['clinical_use_authorized'])
-            self.assertEqual(data['prompt_version'], 'catalogue-lines-v7')
+            self.assertEqual(data['prompt_version'], 'catalogue-instances-v8')
             self.assertEqual(data['dropped'], 1)
             self.assertEqual([i['quote'] for i in data['items']], [finding])
+
+    def test_live_separate_findings(self):
+        sample = dict(g.reader.case('M008'), text='Left pneumothorax.\nRight pneumothorax.')
+        answer = {'model':'exaone4.5:33b','text':'{"items":[{"category":"critical_finding","span_id":1},{"category":"critical_finding","span_id":2}]}'}
+        with patch.object(g.reader, 'case', return_value=sample), patch('src.clinloop_engine.local_llm_engine.generate_clinical_text', return_value=answer) as generate:
+            r=self.client.post(self.path+'?model=exaone4.5%3A33b',headers={'cf-connecting-ip':'192.0.2.71'})
+            self.assertEqual(r.status_code,200)
+            self.assertEqual(generate.call_count,1)
+            data=r.json()
+            self.assertEqual(len(set(it['mention_id'] for it in data['items'])),2)
+            self.assertFalse(data['authorizes_closure'])
+            self.assertTrue(all(it['human_review_required'] for it in data['items']))
