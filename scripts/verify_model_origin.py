@@ -30,7 +30,7 @@ def verify(session):
     expected = json.loads((ROOT / "public-models.json").read_text())["models"]
     if (registry.get("validated_for_clinical_use") is not False or
             registry.get("input") != "fixed synthetic report text only" or
-            registry.get("prompt_version") != "catalogue-lines-v5" or
+            registry.get("prompt_version") != "catalogue-lines-v6" or
             [item["name"] for item in registry["models"]] != expected or
             any(item["installed"] is not True for item in registry["models"])):
         raise ValueError("Incomplete or unexpected model deployment")
