@@ -18,3 +18,12 @@ def test_separate_negative(suffix):
 def test_do_not_override_negation(t):
     _,r=select(t,[(C,1)])
     assert not r['items'] and r['verification_incomplete']
+
+@pytest.mark.parametrize('tail',[
+    'not visualized.', 'Not confirmed on review.', 'was not identified.',
+    'is excluded.', 'has been ruled out.', 'not demonstrated.',
+    '정정: 해당 소견은 없음.', '재평가 후 배제함.', 'Correction: normal study.',
+    'amended report: finding retracted.', '없습니다.', '관찰되지 않음.'])
+def test_negative_continuation(tail):
+    _,r=select('Acute pulmonary embolism\r\n\n'+tail,[(C,1)])
+    assert not r['items'] and r['verification_incomplete'] and r['dropped']==1
