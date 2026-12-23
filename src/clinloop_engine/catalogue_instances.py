@@ -8,7 +8,7 @@ from . import catalogue_evidence as v7
 from .breast_extraction import _laterality
 from .second_reader import CATEGORIES, PROMPT, read_report
 
-VERSION = "catalogue-instances-v9"
+VERSION = "catalogue-instances-v9.1"
 _LABEL = re.compile(
     r"(?<!\w)(lesion|specimen|병변|검체)\s+([a-z]|[0-9]{1,4})\s*[:：]", re.I
 )
@@ -195,7 +195,6 @@ def read_instances(text, model):
                 screened.append((cat, idx, "context"))
                 continue
             key = cat, idx
-            verified[key] = item
             evidence[key] = dict(
                 category=cat,
                 span_id=idx,
@@ -205,6 +204,14 @@ def read_instances(text, model):
                 human_review_required=True,
                 identity_verified=False,
             )
+            # A generic alert is a review signal, never independent evidence
+            # for another diagnosis. Keep the exact source for reconciliation.
+            if cat == "critical_finding" and {
+                f["id"] for f in v7._critical_findings(line)
+            } == {"explicit_critical"}:
+                evidence[key]["reason"] = "generic_alert"
+                continue
+            verified[key] = item
             choice = f"{cat} @ {idx}"
             if not compact:
                 anchor = json.dumps(
@@ -213,15 +220,15 @@ def read_instances(text, model):
                 choice += f" {anchor} | {json.dumps(line,ensure_ascii=False)}"
             choices.append(choice)
         instructions = v7.COMPACT_INSTRUCTIONS if compact else v7.INSTRUCTIONS
-        if len({cat for cat, _ in evidence}) < len(evidence):
+        if len({cat for cat, _ in verified}) < len(verified):
             instructions = (
                 _MULTI
                 + "Return category and integer span_id from the report. Exclude uncertain, historical and negative statements. Empty items are valid.\n"
             )
         # Restrict attention to actual source IDs. Do not renumber or
         # automatically accept a candidate the model did not select.
-        if len(evidence) >= 2:
-            allowed = ", ".join(f"{cat}@{idx}" for cat, idx in sorted(evidence))
+        if len(verified) >= 2:
+            allowed = ", ".join(f"{cat}@{idx}" for cat, idx in sorted(verified))
             instructions += (
                 "Check each allowed pair independently, including the last one. "
                 "Use only the integer AFTER @ as span_id. A heading is never evidence. "
@@ -313,7 +320,7 @@ def read_instances(text, model):
             for it in kept
             if it["category"] == cat and relation(it, evidence[key]) == "repeat"
         ]
-        if len(matches) == 1 and key not in selected:
+        if len(matches) == 1 and key not in selected and key in verified:
             matches[0]["supporting_spans"].append(dict(evidence[key], proposed=False))
         else:
             review.append(dict(evidence[key], proposed=key in selected))

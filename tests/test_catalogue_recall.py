@@ -83,3 +83,16 @@ def test_surrounding_context(text):
     n = 1 if text.startswith("생검") else 2
     r = check(text, (B, n), (I, n))
     assert not r["items"] and r["verification_incomplete"]
+
+
+def test_separate_generic_alert_never_counts_as_another_target():
+    text = "Critical result delivered.\nAcute right pneumothorax."
+    for pairs in [[(C, 2)], [(C, 1), (C, 2)]]:
+        result = check(text, *pairs)
+        assert [i["span_id"] for i in result["items"]] == [2]
+        assert result["verification_incomplete"]
+        assert result["review_spans"][0]["quote"] == text.splitlines()[0]
+        assert result["review_spans"][0]["reason"] == "generic_alert"
+    assert check("Critical result.", (C, 1))["items"] == []
+    combined = check("Critical result: acute pneumothorax.", (C, 1))
+    assert len(combined["items"]) == 1
