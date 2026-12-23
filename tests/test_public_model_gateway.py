@@ -97,7 +97,7 @@ class TestPublicModelGateway(unittest.TestCase):
             data = r.json()
             self.assertTrue(data['verification_incomplete'])
             self.assertFalse(data['clinical_use_authorized'])
-            self.assertEqual(data['prompt_version'], 'catalogue-instances-v8')
+            self.assertEqual(data['prompt_version'], 'catalogue-instances-v9')
             self.assertEqual(data['dropped'], 1)
             self.assertEqual([i['quote'] for i in data['items']], [finding])
 

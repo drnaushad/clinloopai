@@ -8,7 +8,7 @@ from . import catalogue_evidence as v7
 from .breast_extraction import _laterality
 from .second_reader import CATEGORIES, PROMPT, read_report
 
-VERSION = "catalogue-instances-v8"
+VERSION = "catalogue-instances-v9"
 _LABEL = re.compile(
     r"(?<!\w)(lesion|specimen|병변|검체)\s+([a-z]|[0-9]{1,4})\s*[:：]", re.I
 )
@@ -59,8 +59,42 @@ def _relation(cat, a, b):
     return "unknown"
 
 
+# Additional complete clauses only. Never drop free-form text to find a verb.
+_KO_ADVICE = re.compile(
+    r"(?:(?:(?:유방|간|갑상선|폐|신장)\s*)?(?:병변|종괴|결절)"
+    r"(?:\s+(?:[A-Za-z]|[0-9]{1,4}))?\s*[:：]\s*)?"
+    r"(?:(?:중심부\s*바늘|코어|조직)\s*)?생검(?:을)?\s*"
+    r"(?:권고|권장)(?:함|합니다)?[.]?"
+)
+_TARGET_REPEAT = re.compile(
+    r"(?:(?:renal|hepatic|liver|pulmonary|lung|thyroid|breast|kidney)\s+)?"
+    r"(?:lesion|mass|nodule)\s+(?:[a-z]|[0-9]{1,4})(?:\s*[:：]\s*|\s+requires\s+)"
+    r"(repeat\s+(?:CT|MRI|ultrasound)\s+in\s+[1-9][0-9]?\s+"
+    r"(?:days?|weeks?|months?|years?)[.]?)",
+    re.I,
+)
+_QUALIFIER = re.compile(
+    r"(?:\b(?:if|unless|conditional|optional|cancelled|retracted|withdrawn|"
+    r"previously|only if|depending on|provided that|consider|instead of|or)\b"
+    r"|경우|취소|철회|과거|조건부|또는|필요시|시행하지|보류)",
+    re.I,
+)
+
+
+def _additional(category, line):
+    if v7._VETO.search(line):
+        return False
+    body = _SECTION.sub("", line.strip())
+    if category == "biopsy_or_workup":
+        return bool(_KO_ADVICE.fullmatch(body))
+    if category == "imaging_followup":
+        match = _TARGET_REPEAT.fullmatch(body)
+        return bool(match and v7.supported(category, match[1]))
+    return False
+
+
 def _supports(category, line):
-    if v7.supported(category, line):
+    if v7.supported(category, line) or _additional(category, line):
         return True
     # The modality recognizer expects an imperative at sentence start.
     # Only strip a complete label, never a modifier or assertion.
@@ -118,6 +152,11 @@ def read_instances(text, model):
     compact = getattr(model, "compact_catalogue", False) is True
     evidence, verified, selected, rejected = {}, {}, set(), []
     screened = []
+    rejected_proposals = []
+
+    def reject(cat, idx, reason):
+        rejected.append(reason)
+        rejected_proposals.append(dict(category=cat, span_id=idx, reason=reason))
 
     def generate(prompt, _system):
         if prompt != PROMPT + text:
@@ -141,6 +180,16 @@ def read_instances(text, model):
                 )
                 screened.append((cat, idx, "denial" if direct else "context"))
                 continue
+            if _additional(cat, line) and not v7.supported(cat, line):
+                # Fail closed on surrounding qualifications, even across a line break.
+                before = text[:start].rstrip().splitlines()
+                after = text[start + len(line) :].lstrip().splitlines()
+                if any(
+                    _QUALIFIER.search(s) or v7._VETO.search(s)
+                    for s in before[-1:] + after[:1]
+                ):
+                    screened.append((cat, idx, "context"))
+                    continue
             item = _verified(text, cat, start, line)
             if item is None:
                 screened.append((cat, idx, "context"))
@@ -168,6 +217,17 @@ def read_instances(text, model):
             instructions = (
                 _MULTI
                 + "Return category and integer span_id from the report. Exclude uncertain, historical and negative statements. Empty items are valid.\n"
+            )
+        # Restrict attention to actual source IDs. Do not renumber or
+        # automatically accept a candidate the model did not select.
+        if len(evidence) >= 2:
+            allowed = ", ".join(f"{cat}@{idx}" for cat, idx in sorted(evidence))
+            instructions += (
+                "Check each allowed pair independently, including the last one. "
+                "Use only the integer AFTER @ as span_id. A heading is never evidence. "
+                "Do not use the list position. Omit unsupported pairs. "
+                "각 후보를 독립적으로 확인하고 @ 뒤의 원문 번호만 사용하세요.\n"
+                f"Allowed pairs: {allowed}\n"
             )
         response = model(
             instructions
@@ -202,9 +262,9 @@ def read_instances(text, model):
                 raise ValueError("Invalid source selection")
             key = cat, idx
             if key not in verified:
-                rejected.append("unsupported_or_context")
+                reject(cat, idx, "unsupported_or_context")
             elif key in selected:
-                rejected.append("duplicate_proposal")
+                reject(cat, idx, "duplicate_proposal")
             else:
                 selected.add(key)
         # Only verified, selected mentions are reconciled below. Returning no
@@ -232,7 +292,7 @@ def read_instances(text, model):
         previous = [it for it in kept if it["category"] == cat]
         relations = [relation(it, span) for it in previous]
         if "unknown" in relations or relations.count("repeat") > 1:
-            rejected.append("unresolved_identity")
+            reject(cat, idx, "unresolved_identity")
             continue
         if "repeat" in relations:
             previous[relations.index("repeat")]["supporting_spans"].append(span)
@@ -266,6 +326,7 @@ def read_instances(text, model):
             {k[0] for k in evidence} - {k[0] for k in retained}
         ),
         rejection_reasons=rejected,
+        rejected_proposals=rejected_proposals,
         prompt_version=VERSION,
         clinical_use_authorized=False,
         selection_format="compact" if compact else "anchored",
