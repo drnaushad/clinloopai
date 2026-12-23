@@ -77,3 +77,15 @@ test('distinct cards, collapsed corroboration and unresolved source remain separ
  assert.deepEqual(elements.filter(e=>e['data-source-evidence']==='').map(e=>e.text),
    ['“소견: 병변 A”','결론: 병변 A','“병변 B”','<unknown> 병변']);
 });
+test('one review notice retains all unresolved quotes and the rejection count',()=>{
+ const messages=[], nodes={modelmeta:{},model:{replaceChildren(){},append(e){messages.push(e);}},modelheading:{}};
+ const c={ui,label:(_tag,style,text)=>({style,text}),el:(_tag,style,text)=>({style,text,setAttribute(){}}),$:id=>nodes[id]};
+ vm.createContext(c);vm.runInContext(html.slice(html.indexOf('function showModel('),html.indexOf('async function openCase(')),c);
+ c.showModel({available:true,items:[],verification_incomplete:true,dropped:2,review_spans:[{quote:'검체 A'},{quote:'Specimen B'}]},{name:'synthetic'});
+ const status=messages.filter(m=>m.style==='status');
+ assert.equal(status.length,1);
+ assert.match(status[0].text,/Incomplete model review/);
+ assert.match(status[0].text,/each unresolved/);
+ assert.deepEqual(messages.filter(m=>m.style==='quote').map(m=>m.text),['검체 A','Specimen B']);
+ assert(messages.some(m=>m.text.includes('2 item(s) withheld')));
+});

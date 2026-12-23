@@ -175,7 +175,10 @@ function showModel(reading, model) {
   const box = $("model"); box.replaceChildren();
   if (!reading.available) { box.append(label("p", "empty", reading.reason || "No model reading.")); return; }
   if (reading.verification_incomplete) {
-    box.append(label("p", "status", "Incomplete model review. Check the full source and independent rules."));
+    const notice = reading.review_spans?.length
+      ? "Incomplete model review. Check each unresolved passage against the full report and independent rules."
+      : "Incomplete model review. Check the full source and independent rules.";
+    box.append(label("p", "status", notice));
   }
   if (!reading.items.length) box.append(label("p", "empty", "No verified model items. This does not rule out a required follow-up; review the report and rules."));
   for (const it of reading.items) {
@@ -196,7 +199,7 @@ function showModel(reading, model) {
     box.append(d);
   }
   if (reading.review_spans?.length) {
-    box.append(label("p", "status", "Unresolved source passages. Check each against the report."));
+    if (!reading.verification_incomplete) box.append(label("p", "status", "Unresolved source passages. Check each against the report."));
     for (const span of reading.review_spans) {
       const evidence = el("div", "quote", span.quote);
       evidence.setAttribute("data-source-evidence", "");
