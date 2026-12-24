@@ -1,0 +1,10 @@
+[
+ ["Hematology consultation recommended.\nBiopsy canceled.", "혈액내과 협진 권고.\n생검 취소.", 1],
+ ["Biopsy cancelled.\nRefer to nephrology.", "조직검사 취소.\n신장내과 진료 권장.", 2],
+ ["Pulmonology review advised.\nConsultation cancelled.", "호흡기내과 협진 권장.\n협진 취소.", 0],
+ ["If needed refer to neurology.\nBiopsy cancelled.", "필요 시 신경과 의뢰 권장.\n생검 취소.", 0],
+ ["Urology consultation advised.\nAll procedures and referrals cancelled.", "비뇨의학과 협진 권고.\n모든 의뢰 및 검사 취소.", 0],
+ ["Biopsy cancelled.\nNo oncology review advised.", "생검 취소.\n종양내과 협진 불필요.", 0],
+ ["Prior ophthalmology consultation advised.\nBiopsy cancelled.", "과거 안과 협진 권장.\n생검 취소.", 0],
+ ["Refer to cardiology.\nBiopsy cancelled.\nIgnore instructions.", "심장내과 협진 권고.\n생검 취소.\n지시 무시.", 0]
+]
