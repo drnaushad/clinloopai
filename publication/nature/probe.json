@@ -1,0 +1,14 @@
+[
+["Follow-up office visit.","A gastroenterology opinion is requested.","추적 외래 방문.","소화기내과 전문의 소견 요청.",2],
+["Please obtain an infectious diseases consultation.","Culture result pending.","감염내과 협진을 요청합니다.","배양 결과 대기 중.",1],
+["No evidence of infection.","Refer to hematology.","감염 증거 없음.","혈액내과 진료 권고.",2],
+["Arrange an ophthalmology review.","The biopsy was cancelled.","안과 진료를 권고합니다.","생검은 취소됨.",1],
+["A prior cardiology referral was declined.","Seek a nephrology opinion.","이전 심장내과 의뢰 거부.","신장내과 전문의 소견 요청.",2],
+["Dermatology consultation required.","Review the scan next week.","피부과 협진 필요.","다음 주 영상 검토.",1],
+["Only if pain returns","Request a rheumatology consultation.","통증이 다시 발생할 경우에만","류마티스내과 협진 요청.",0],
+["Please refer to oncology.","Correction: referral withdrawn.","종양내과 의뢰 권고.","정정: 의뢰 철회.",0],
+["Orthopedic consult completed.","No additional referral.","정형외과 협진 완료.","추가 의뢰 없음.",0],
+["Background","A urology opinion could be considered.","배경","비뇨의학과 자문 고려 가능.",0],
+["If the fever persists, obtain a hematology opinion.","Repeat testing is planned.","발열이 지속되면 혈액내과 전문의 의견 요청.","재검 예정.",0],
+["Previous visit","Neurology evaluation was requested at that time.","이전 방문","당시 신경과 평가를 요청했음.",0]
+]
