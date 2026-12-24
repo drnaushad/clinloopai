@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.join(ROOT, ".."))
 
 TOKENS = {"admin": "test-admin-token-0123456789", "clinician": "test-clinician-token-012345",
           "navigator": "test-navigator-token-01234", "viewer": "test-viewer-token-0123456789"}
-os.environ["CLINLOOP_API_TOKENS"] = ",".join(f"{t}:{role}.user:{role}" for role, t in TOKENS.items())
+TEST_ACCOUNTS = ",".join(f"{t}:{role}.user:{role}" for role, t in TOKENS.items())
 
 from test_second_reader import NOW, PATIENT, UNUSUAL, FakeModel, loops, report  # noqa: E402
 
@@ -132,7 +132,14 @@ class TestQualityReview(unittest.TestCase):
 
     def test_endpoints_counts_for_all_quotes_for_the_team_verdicts_by_clinicians(self):
         from fastapi.testclient import TestClient
-        from src.clinloop_engine import clinical_api
+        from src.clinloop_engine import clinical_api, auth
+        # Auth loads its accounts at import. Scope the synthetic fixture to
+        # this test even when a graph test has already imported the module.
+        with mock.patch.dict(os.environ, {"CLINLOOP_API_TOKENS": TEST_ACCOUNTS}):
+            accounts = auth._load_tokens()
+        mapping = mock.patch.object(auth, "_TOKENS", accounts)
+        mapping.start()
+        self.addCleanup(mapping.stop)
         from tests.legacy_api_fixture import app
         clinical_api.set_store(self.store)
         client = TestClient(app)

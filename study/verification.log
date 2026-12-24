@@ -1,0 +1,26 @@
+........................................................................ [ 22%]
+........................................................................ [ 45%]
+........................................................................ [ 67%]
+...............................................................F........ [ 90%]
+...............................                                          [100%]
+=================================== FAILURES ===================================
+_ TestQualityReview.test_endpoints_counts_for_all_quotes_for_the_team_verdicts_by_clinicians _
+
+self = <test_second_reader_silent.TestQualityReview testMethod=test_endpoints_counts_for_all_quotes_for_the_team_verdicts_by_clinicians>
+
+    def test_endpoints_counts_for_all_quotes_for_the_team_verdicts_by_clinicians(self):
+        from fastapi.testclient import TestClient
+        from src.clinloop_engine import clinical_api
+        from tests.legacy_api_fixture import app
+        clinical_api.set_store(self.store)
+        client = TestClient(app)
+        summary = client.get("/api/v1/quality/second-reader", headers=_h("viewer")).json()
+>       self.assertEqual(summary["total"]["n"], 1)
+E       KeyError: 'total'
+
+tests/test_second_reader_silent.py:140: KeyError
+------------------------------ Captured log call -------------------------------
+WARNING  clinloop.digital_signature:digital_signature.py:20 CLINLOOP_SIGNING_KEY not set; using an ephemeral signing key for this process.
+=========================== short test summary info ============================
+FAILED tests/test_second_reader_silent.py::TestQualityReview::test_endpoints_counts_for_all_quotes_for_the_team_verdicts_by_clinicians
+1 failed, 318 passed in 9.01s

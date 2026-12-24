@@ -1,0 +1,494 @@
+{
+ "development": {
+  "metrics": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.9090909090909091,
+   "f1": 0.9523809523809523
+  },
+  "ledger": [
+   {
+    "id": "xen0",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ],
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko0",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ],
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen1",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko1",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen2",
+    "tp": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko2",
+    "tp": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen3",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko3",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen4",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko4",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen5",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko5",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen6",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko6",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen7",
+    "tp": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko7",
+    "tp": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen8",
+    "tp": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko8",
+    "tp": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen9",
+    "tp": [],
+    "fp": [],
+    "fn": [
+     [
+      "specialist_referral",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "xko9",
+    "tp": [],
+    "fp": [],
+    "fn": [
+     [
+      "specialist_referral",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "xen10",
+    "tp": [
+     [
+      "critical_finding",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko10",
+    "tp": [
+     [
+      "critical_finding",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen11",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko11",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen12",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko12",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen13",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko13",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen14",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ],
+     [
+      "specialist_referral",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko14",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ],
+     [
+      "specialist_referral",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xen15",
+    "tp": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "xko15",
+    "tp": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   }
+  ]
+ },
+ "fresh": {
+  "metrics": {
+   "tp": 10,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "ledger": [
+   {
+    "id": "0en",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "0ko",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "1en",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "1ko",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "2en",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "2ko",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "3en",
+    "tp": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "3ko",
+    "tp": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "4en",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "4ko",
+    "tp": [
+     [
+      "abnormal_pathology",
+      1
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "5en",
+    "tp": [
+     [
+      "critical_finding",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "5ko",
+    "tp": [
+     [
+      "critical_finding",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "6en",
+    "tp": [
+     [
+      "critical_finding",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "6ko",
+    "tp": [
+     [
+      "critical_finding",
+      2
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "7en",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "7ko",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "8en",
+    "tp": [
+     [
+      "specialist_referral",
+      1
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "8ko",
+    "tp": [
+     [
+      "specialist_referral",
+      1
+     ]
+    ],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "9en",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   },
+   {
+    "id": "9ko",
+    "tp": [],
+    "fp": [],
+    "fn": []
+   }
+  ]
+ }
+}
