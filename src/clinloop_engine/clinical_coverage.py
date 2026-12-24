@@ -100,6 +100,10 @@ def _event_time(r):
 def _temporal_check(original,event,document,as_of):
     issued=_time(original.get('issued'));completed=_event_time(event)
     if completed<issued or completed>as_of:fail('rejected','temporal_invalidity')
+    if event['resourceType']=='Communication':
+        received=_time(event.get('received'))
+        if received<completed or received>as_of:fail('rejected','receipt_temporal_invalidity')
+        completed=received
     if document.get('issued') and _time(document['issued'])>as_of:fail('rejected','evidence_not_yet_available')
     if event['resourceType']=='Procedure' and document['resourceType']=='DiagnosticReport':
         if _time(document.get('issued'))<completed:fail('conflicting','report_predates_sampling')
@@ -141,7 +145,11 @@ def _milestone_check(o,c,event,ctx):
         if status!='completed':fail('rejected','milestone_not_completed')
         if codes(event,'milestone')!={required}:fail('rejected','wrong_milestone')
         if kind=='Communication' and required!='patient_informed':fail('unsupported','unsupported_communication_milestone')
-        if required=='patient_informed' and kind=='Communication' and ('Patient/'+o.patient.local_id) not in refs(event.get('recipient')):fail('unresolved','patient_recipient_unverified')
+        if kind=='Communication':
+            # A group-level receipt cannot attest delivery to this individual.
+            recipients=event.get('recipient')
+            if recipients!=[{'reference':'Patient/'+o.patient.local_id}]:
+                fail('unresolved','patient_recipient_unverified')
 
 
 def _orders(r,ctx,patient):
