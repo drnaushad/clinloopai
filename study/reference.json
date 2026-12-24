@@ -1,0 +1,210 @@
+{
+ "en1": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko1": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en2": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko2": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en3": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko3": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en4": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko4": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en5": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko5": [
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en6": [
+  [
+   "imaging_followup",
+   2
+  ],
+  [
+   "specialist_referral",
+   3
+  ]
+ ],
+ "ko6": [
+  [
+   "imaging_followup",
+   2
+  ],
+  [
+   "specialist_referral",
+   3
+  ]
+ ],
+ "en7": [
+  [
+   "abnormal_pathology",
+   1
+  ],
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko7": [
+  [
+   "abnormal_pathology",
+   1
+  ],
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en8": [
+  [
+   "biopsy_or_workup",
+   1
+  ],
+  [
+   "biopsy_or_workup",
+   2
+  ]
+ ],
+ "ko8": [
+  [
+   "biopsy_or_workup",
+   1
+  ],
+  [
+   "biopsy_or_workup",
+   2
+  ]
+ ],
+ "en9": [
+  [
+   "critical_finding",
+   2
+  ]
+ ],
+ "ko9": [
+  [
+   "critical_finding",
+   2
+  ]
+ ],
+ "en10": [
+  [
+   "critical_finding",
+   2
+  ],
+  [
+   "critical_finding",
+   3
+  ]
+ ],
+ "ko10": [
+  [
+   "critical_finding",
+   2
+  ],
+  [
+   "critical_finding",
+   3
+  ]
+ ],
+ "en11": [
+  [
+   "imaging_followup",
+   2
+  ]
+ ],
+ "ko11": [
+  [
+   "imaging_followup",
+   2
+  ]
+ ],
+ "en12": [
+  [
+   "abnormal_pathology",
+   1
+  ],
+  [
+   "abnormal_pathology",
+   2
+  ]
+ ],
+ "ko12": [
+  [
+   "abnormal_pathology",
+   1
+  ],
+  [
+   "abnormal_pathology",
+   2
+  ]
+ ],
+ "en13": [],
+ "ko13": [],
+ "en14": [],
+ "ko14": [],
+ "en15": [],
+ "ko15": [],
+ "en16": [],
+ "ko16": [],
+ "en17": [],
+ "ko17": [],
+ "en18": [],
+ "ko18": [],
+ "en19": [],
+ "ko19": [],
+ "en20": [],
+ "ko20": [],
+ "en21": [],
+ "ko21": [],
+ "en22": [],
+ "ko22": [],
+ "en23": [],
+ "ko23": [],
+ "en24": [],
+ "ko24": []
+}
