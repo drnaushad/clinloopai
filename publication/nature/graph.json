@@ -1,0 +1,125 @@
+{
+ "metrics": {
+  "window": {
+   "tp": 240,
+   "wrong_target_sets": 1760,
+   "fp": 1760
+  },
+  "history": {
+   "tp": 240,
+   "wrong_target_sets": 1560,
+   "fp": 1360,
+   "tn": 400
+  },
+  "current_performance": {
+   "tp": 240,
+   "wrong_target_sets": 1340,
+   "fp": 960,
+   "tn": 800
+  },
+  "join": {
+   "tp": 240,
+   "wrong_target_sets": 0,
+   "tn": 1760
+  },
+  "graph": {
+   "tp": 240,
+   "wrong_target_sets": 0,
+   "tn": 1760
+  }
+ },
+ "errors": {
+  "window": {
+   "intact": 40,
+   "no_review": 80,
+   "wrong_patient": 80,
+   "wrong_site": 80,
+   "wrong_episode": 80,
+   "wrong_action": 80,
+   "other_target": 80,
+   "unknown_target": 80,
+   "pre_index": 80,
+   "late": 80,
+   "future_record": 80,
+   "withdrawn": 80,
+   "replaced": 80,
+   "reconfirmed": 40,
+   "duplicate": 40,
+   "contradictory": 80,
+   "missing_version": 80,
+   "out_of_order": 80,
+   "mislinked": 80,
+   "shipping_only": 80,
+   "alternative": 40,
+   "withdraw_all": 80,
+   "future_void": 40,
+   "earlier_arrives_late": 40,
+   "same_target_wrong_specimen": 80
+  },
+  "history": {
+   "intact": 40,
+   "no_review": 80,
+   "wrong_patient": 80,
+   "wrong_site": 80,
+   "wrong_episode": 80,
+   "wrong_action": 40,
+   "other_target": 40,
+   "unknown_target": 40,
+   "pre_index": 40,
+   "late": 80,
+   "future_record": 80,
+   "withdrawn": 80,
+   "replaced": 80,
+   "reconfirmed": 40,
+   "duplicate": 40,
+   "contradictory": 80,
+   "missing_version": 80,
+   "out_of_order": 80,
+   "mislinked": 80,
+   "shipping_only": 40,
+   "alternative": 40,
+   "withdraw_all": 80,
+   "future_void": 40,
+   "earlier_arrives_late": 40,
+   "same_target_wrong_specimen": 80
+  },
+  "current_performance": {
+   "intact": 20,
+   "no_review": 80,
+   "wrong_patient": 80,
+   "wrong_site": 80,
+   "wrong_episode": 80,
+   "wrong_action": 20,
+   "other_target": 20,
+   "unknown_target": 20,
+   "pre_index": 20,
+   "late": 80,
+   "future_record": 80,
+   "withdrawn": 80,
+   "replaced": 80,
+   "reconfirmed": 20,
+   "duplicate": 20,
+   "contradictory": 80,
+   "missing_version": 80,
+   "out_of_order": 80,
+   "mislinked": 80,
+   "shipping_only": 20,
+   "alternative": 20,
+   "withdraw_all": 80,
+   "future_void": 20,
+   "earlier_arrives_late": 20,
+   "same_target_wrong_specimen": 80
+  }
+ },
+ "checks": {
+  "prefixes": 14860,
+  "trajectories": 2000,
+  "recomputed_buckets": 13528,
+  "ambiguous_key_histories": 160
+ },
+ "masked_facts": {
+  "lost": 2940,
+  "alternative": 3000
+ },
+ "ledger": "86f75e50c50dd42fb2f4f32c1d2740f433c815498f4ed72a761af1d9736e5981"
+}

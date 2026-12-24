@@ -1,0 +1,367 @@
+{
+ "source": "PubMed",
+ "date": "2026-12-25",
+ "sort": "relevance",
+ "limitations": "Nine targeted queries. Up to eight records per query selected for metadata, deduplicated by PMID. Narrative screening by relevance, no independent screening or full-text systematic review.",
+ "queries": [
+  {
+   "query": "(\"follow-up recommendations\" AND radiology AND (matching OR tracking))",
+   "total_count": 24,
+   "pmids": [
+    "30860895",
+    "31206047",
+    "40008833",
+    "36759382",
+    "34565635",
+    "35606263",
+    "41101429",
+    "38147905",
+    "26262328",
+    "36287622"
+   ]
+  },
+  {
+   "query": "(hypergraph AND longitudinal AND electronic health records)",
+   "total_count": 0,
+   "pmids": []
+  },
+  {
+   "query": "(clinical natural language processing AND assertion AND (negation OR conditional))",
+   "total_count": 11,
+   "pmids": [
+    "37925211",
+    "40550201",
+    "34455090",
+    "39322813",
+    "21597105",
+    "21515542",
+    "19025695",
+    "42146755",
+    "21724741",
+    "22586067"
+   ]
+  },
+  {
+   "query": "(\"electronic health records\" AND (\"temporal reasoning\" OR \"temporal relation extraction\"))",
+   "total_count": 38,
+   "pmids": [
+    "37128360",
+    "41820673",
+    "31627021",
+    "23564629",
+    "33862232",
+    "38531680",
+    "32673788",
+    "40355506",
+    "32505419",
+    "25717416"
+   ]
+  },
+  {
+   "query": "(patient safety AND (\"amended reports\" OR \"corrected reports\") AND (pathology OR radiology))",
+   "total_count": 0,
+   "pmids": []
+  },
+  {
+   "query": "hypergraph[Title/Abstract] AND (EHR OR clinical)",
+   "total_count": 127,
+   "pmids": [
+    "37350881",
+    "41407925",
+    "42008547",
+    "39051411",
+    "39522133",
+    "34534697",
+    "41702177",
+    "41337102",
+    "37255863",
+    "40775959"
+   ]
+  },
+  {
+   "query": "\"corrected\" AND \"pathology reports\" AND amendment",
+   "total_count": 2,
+   "pmids": [
+    "22771639",
+    "24926086"
+   ]
+  },
+  {
+   "query": "\"follow-up\" AND \"closed loop\" AND radiology",
+   "total_count": 53,
+   "pmids": [
+    "30779667",
+    "36287625",
+    "26335982",
+    "29874687",
+    "36424307",
+    "34374592",
+    "33454260",
+    "37000450",
+    "40947281",
+    "42688391"
+   ]
+  },
+  {
+   "query": "clinical language models simulated patients diagnostic performance",
+   "total_count": 347,
+   "pmids": [
+    "40205050",
+    "39609823",
+    "38965432",
+    "27885969",
+    "42310457",
+    "39910272",
+    "41820673",
+    "41044135",
+    "41481915",
+    "39150749"
+   ]
+  }
+ ],
+ "records": {
+  "19025695": {
+   "title": "The BioScope corpus: biomedical texts annotated for uncertainty, negation and their scopes.",
+   "doi": "10.1186/1471-2105-9-S11-S9",
+   "selected": false
+  },
+  "21515542": {
+   "title": "MITRE system for clinical assertion status classification.",
+   "doi": "10.1136/amiajnl-2011-000164",
+   "selected": false
+  },
+  "21597105": {
+   "title": "Hybrid methods for improving information access in clinical documents: concept, assertion, and relation identification.",
+   "doi": "10.1136/amiajnl-2011-000154",
+   "selected": false
+  },
+  "22771639": {
+   "title": "Study of parameters to ensure quality control in histopathology reporting: a meta-analysis at a tertiary care center.",
+   "doi": "10.4103/0377-4929.97857",
+   "selected": false
+  },
+  "23564629": {
+   "title": "Evaluating temporal relations in clinical text: 2012 i2b2 Challenge.",
+   "doi": "10.1136/amiajnl-2013-001628",
+   "selected": true
+  },
+  "24926086": {
+   "title": "Are amended surgical pathology reports getting to the correct responsible care provider?",
+   "doi": "10.1309/AJCPY55EVINJCLGX",
+   "selected": true
+  },
+  "26335982": {
+   "title": "Does integrating nonurgent, clinically significant radiology alerts within the electronic health record impact closed-loop communication and follow-up?",
+   "doi": "10.1093/jamia/ocv105",
+   "selected": false
+  },
+  "27885969": {
+   "title": "36th International Symposium on Intensive Care and Emergency Medicine : Brussels, Belgium. 15-18 March 2016.",
+   "doi": "10.1186/s13054-016-1208-6",
+   "selected": false
+  },
+  "29874687": {
+   "title": "Semiautomated System for Nonurgent, Clinically Significant Pathology Results.",
+   "doi": "10.1055/s-0038-1654700",
+   "selected": false
+  },
+  "30779667": {
+   "title": "Adoption of a Closed-Loop Communication Tool to Establish and Execute a Collaborative Follow-Up Plan for Incidental Pulmonary Nodules.",
+   "doi": "10.2214/AJR.18.20692",
+   "selected": true
+  },
+  "30860895": {
+   "title": "Automated Tracking of Follow-Up Imaging Recommendations.",
+   "doi": "10.2214/AJR.18.20586",
+   "selected": true
+  },
+  "31206047": {
+   "title": "Process improvement for follow-up radiology report recommendations of lung nodules.",
+   "doi": "10.1136/bmjoq-2018-000370",
+   "selected": false
+  },
+  "31627021": {
+   "title": "Associative attention networks for temporal relation extraction from electronic health records.",
+   "doi": "10.1016/j.jbi.2019.103309",
+   "selected": false
+  },
+  "32673788": {
+   "title": "Extraction of temporal relations from clinical free text: A systematic review of current approaches.",
+   "doi": "10.1016/j.jbi.2020.103488",
+   "selected": true
+  },
+  "33454260": {
+   "title": "Topological Data Analysis of Coronary Plaques Demonstrates the Natural History of Coronary Atherosclerosis.",
+   "doi": "10.1016/j.jcmg.2020.11.009",
+   "selected": false
+  },
+  "33862232": {
+   "title": "Review of Temporal Reasoning in the Clinical Domain for Timeline Extraction: Where we are and where we need to be.",
+   "doi": "10.1016/j.jbi.2021.103784",
+   "selected": false
+  },
+  "34374592": {
+   "title": "Electronic Health Record Closed-Loop Communication Program for Unexpected Nonemergent Findings.",
+   "doi": "10.1148/radiol.2021210057",
+   "selected": false
+  },
+  "34455090": {
+   "title": "Unified concept and assertion detection using contextual multi-task learning in a clinical decision support system.",
+   "doi": "10.1016/j.jbi.2021.103898",
+   "selected": false
+  },
+  "34534697": {
+   "title": "Ranking sets of morbidities using hypergraph centrality.",
+   "doi": "10.1016/j.jbi.2021.103916",
+   "selected": false
+  },
+  "34565635": {
+   "title": "Closing the Compliance Loop on Follow-Up Imaging Recommendations: Comparing Radiologists' and Administrators' Attitudes.",
+   "doi": "10.1067/j.cpradiol.2021.08.003",
+   "selected": false
+  },
+  "35606263": {
+   "title": "Novel Quality Measure Set: Closing the Completion Loop on Radiology Follow-up Recommendations for Noncritical Actionable Incidental Findings.",
+   "doi": "10.1016/j.jacr.2022.03.017",
+   "selected": false
+  },
+  "36287625": {
+   "title": "Predictors of Completion of Clinically Necessary Radiologist-Recommended Follow-Up Imaging: Assessment Using an Automated Closed-Loop Communication and Tracking Tool.",
+   "doi": "10.2214/AJR.22.28378",
+   "selected": false
+  },
+  "36424307": {
+   "title": "Improving GAN Learning Dynamics for Thyroid Nodule Segmentation.",
+   "doi": "10.1016/j.ultrasmedbio.2022.09.010",
+   "selected": false
+  },
+  "36759382": {
+   "title": "The FIND Program: Improving Follow-up of Incidental Imaging Findings.",
+   "doi": "10.1007/s10278-023-00780-6",
+   "selected": false
+  },
+  "37000450": {
+   "title": "Development and Assessment of an Information Technology Intervention to Improve the Clarity of Radiologist Follow-up Recommendations.",
+   "doi": "10.1001/jamanetworkopen.2023.6178",
+   "selected": true
+  },
+  "37128360": {
+   "title": "Temporal Cohort Logic.",
+   "selected": false
+  },
+  "37350881": {
+   "title": "Hypergraph Transformers for EHR-based Clinical Predictions.",
+   "selected": true
+  },
+  "37925211": {
+   "title": "Negation and speculation processing: A study on cue-scope labelling and assertion classification in Spanish clinical text.",
+   "doi": "10.1016/j.artmed.2023.102682",
+   "selected": true
+  },
+  "38147905": {
+   "title": "Financial Impact of a Radiology Safety Net Program for Resolution of Clinically Necessary Follow-up Imaging Recommendations.",
+   "doi": "10.1016/j.jacr.2023.12.016",
+   "selected": false
+  },
+  "38531680": {
+   "title": "Multimodal learning for temporal relation extraction in clinical texts.",
+   "doi": "10.1093/jamia/ocae059",
+   "selected": false
+  },
+  "38965432": {
+   "title": "Evaluation and mitigation of the limitations of large language models in clinical decision-making.",
+   "doi": "10.1038/s41591-024-03097-1",
+   "selected": false
+  },
+  "39051411": {
+   "title": "Network meta-analysis: Looping back.",
+   "doi": "10.1002/jrsm.1743",
+   "selected": false
+  },
+  "39322813": {
+   "title": "A Large Language Model to Detect Negated Expressions in Radiology Reports.",
+   "doi": "10.1007/s10278-024-01274-9",
+   "selected": false
+  },
+  "39522133": {
+   "title": "Interactive multi-hypergraph inferring and channel-enhanced and attribute-enhanced learning for drug-related side effect prediction.",
+   "doi": "10.1016/j.compbiomed.2024.109321",
+   "selected": false
+  },
+  "39609823": {
+   "title": "Large language models improve clinical decision making of medical students through patient simulation and structured feedback: a randomized controlled trial.",
+   "doi": "10.1186/s12909-024-06399-7",
+   "selected": false
+  },
+  "39910272": {
+   "title": "GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial.",
+   "doi": "10.1038/s41591-024-03456-y",
+   "selected": false
+  },
+  "40008833": {
+   "title": "Follow-Up Recommendations: AJR Podcast Series on Diagnostic Excellence and Error, Episode 9.",
+   "doi": "10.2214/AJR.25.32830",
+   "selected": false
+  },
+  "40205050": {
+   "title": "Towards conversational diagnostic artificial intelligence.",
+   "doi": "10.1038/s41586-025-08866-7",
+   "selected": true
+  },
+  "40355506": {
+   "title": "Automated generation of discharge summaries: leveraging large language models with clinical data.",
+   "doi": "10.1038/s41598-025-01618-7",
+   "selected": false
+  },
+  "40550201": {
+   "title": "SSMT-PANBERT: A single-stage multitask model for phenotype extraction and assertion negation detection in unstructured clinical text.",
+   "doi": "10.1016/j.compbiomed.2025.110651",
+   "selected": false
+  },
+  "41044135": {
+   "title": "Creative experiences and brain clocks.",
+   "doi": "10.1038/s41467-025-64173-9",
+   "selected": false
+  },
+  "41101429": {
+   "title": "The Potential Role of Artificial Intelligence in Systematic Follow-Up Recommendation Tracking and Outcome Assessment.",
+   "doi": "10.1016/j.jacr.2025.10.019",
+   "selected": false
+  },
+  "41337102": {
+   "title": "Hypergraph Regularized Dynamic Model Enhances Seizure Onset Detection and Epileptogenic Zone Localization.",
+   "doi": "10.1109/EMBC58623.2025.11254062",
+   "selected": false
+  },
+  "41407925": {
+   "title": "High-parameter spatial multi-omics through histology-anchored integration.",
+   "doi": "10.1038/s41592-025-02926-6",
+   "selected": false
+  },
+  "41702177": {
+   "title": "A hypergraph-based model for tumor prognosis using local and global information fusion on H&E-stained histology images.",
+   "doi": "10.1016/j.media.2026.103991",
+   "selected": false
+  },
+  "41820673": {
+   "title": "A clinical environment simulator for dynamic AI evaluation.",
+   "doi": "10.1038/s41591-026-04252-6",
+   "selected": true
+  },
+  "42008547": {
+   "title": "Clinician-deployable deep hypergraph model integrating clinical and CT radiomics predicts immunotherapy outcomes in NSCLC.",
+   "doi": "10.1371/journal.pdig.0001361",
+   "selected": false
+  },
+  "42146755": {
+   "title": "OEMA: ontology-enhanced multi-agent collaboration framework for zero-shot clinical named entity recognition.",
+   "doi": "10.1093/jamiaopen/ooag049",
+   "selected": false
+  },
+  "42310457": {
+   "title": "Towards autonomous medical artificial intelligence agents.",
+   "doi": "10.1038/s41586-026-10675-5",
+   "selected": true
+  }
+ }
+}
