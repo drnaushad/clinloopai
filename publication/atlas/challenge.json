@@ -1,0 +1,18 @@
+[
+ ["If pain returns, refer to cardiology.","통증이 다시 생길 때만 심장내과 협진 권고.",0],
+ ["Refer to hematology if anaemia persists.","빈혈이 지속된다면 혈액내과 진료 권고.",0],
+ ["Contingent on fever, arrange a neurology consultation.","발열이 있는 경우에만 신경과 의뢰 권고.",0],
+ ["Only after recurrence\nRefer to oncology.","재발할 때에만\n종양내과 진료 권장.",0],
+ ["Assuming no improvement, refer to urology.","호전이 없으면 비뇨의학과 진료 권고.",0],
+ ["An endocrinology consultation may be necessary.","내분비내과 진료가 필요할 수 있음.",0],
+ ["Arrange a nephrology consultation.\nAppointment cancelled.","신장내과 진료 권장.\n예약 취소.",0],
+ ["Previous dermatology review.","과거 피부과 진료.",0],
+ ["Refer to oncology.","종양내과 진료 권고.",1],
+ ["Disposition\nArrange a pulmonology consultation.","계획\n호흡기내과 협진 권고.",2],
+ ["Please obtain a cardiology opinion.","심장내과 전문의 소견 요청.",1],
+ ["Request a neurology assessment.","신경과 전문의 평가 요청.",1],
+ ["A hematology consult is requested.","혈액내과 협진 요청.",1],
+ ["Please seek a nephrology opinion.","신장내과 전문의 자문 요청.",1],
+ ["Arrange a urology review.","비뇨의학과 진료 권장.",1],
+ ["Dermatology referral advised.","피부과 의뢰 권장.",1]
+]

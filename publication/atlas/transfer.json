@@ -1,0 +1,1154 @@
+[
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-6da36337380c9a76049fe6b50c2d7a935d19433eb1bf06f6072117d77f652ffc",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 0,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-e55021072f16331f5b126aed7b538324cd0083fcda5e6732d06577bf71da6fa8",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-c6420eb3b29edd4ccaf44c1b0d1b8d65bdc9e645ae7c2196a3a8abdf87d3126a",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 1,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-84c924df31ae91f401bb7ebc5f0ebc9f1c69e63b9e75887bfcdc98f90f380a2a",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-8c479249a52f6bc17ca67b11287ed47aae75decdadc16168a60f04338f2001a2",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 2,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-9d2d739a76d3b2b87a1f68565addeef8095ee6fa360ab488c1f8c7cc6bb120b5",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-86f384296fd610ffb55c10729036f1a72f2003880d2ad8eef7c3ddee9e89cc04",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 3,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-9d1dcd6e68fa2ed4ccd40f9d43b5f38399a6ba783ab6ff58ce973ebf514e28eb",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-1173f92da30fb7d46671d84411ff392746c5b9693f4402e292a0c9f495624084",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 4,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-14f9c83301b2ca60b83af312694b9691468a930ea1980a7cfbd3ccba420d7235",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-52c18bb2eeadd13557d12064670502be7a48c7fa213e3b38cd0e54b469a494b8",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 5,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-89f79ebaf13efe18cfd5ddb366e8cd82db02f330037d1ef8fe38eb10cbf04a60",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-2db971b760e9aec980e0d43bab17c08e9803f8e19649ed8ba40a8e4d83d18e44",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 6,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-d98d7635a639dca5c29de056fe897ecd88f1384d05679e71e8c0c00a9e66e7db",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "full",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "en",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-34e7e5af16a97639a2c55325f73c42a9398ef7207037959b3a283fec98dde21a",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "full",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "supported",
+  "covered": 2,
+  "missing": 0
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "incomplete",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "unsupported",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "wrong_episode",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "conflicting",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "retraction",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "one_target",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "wrong_target",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "partial",
+  "covered": 1,
+  "missing": 1
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "shipping",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "rejected",
+  "covered": 0,
+  "missing": 2
+ },
+ {
+  "site": 7,
+  "language": "ko",
+  "mode": "unknown_time",
+  "id": "ObligationInstance-v1-4e81a734366b00d61c3428f0ab0f960230a7c828ec444afa8f0a54e70349901e",
+  "status": "unresolved",
+  "covered": 0,
+  "missing": 2
+ }
+]

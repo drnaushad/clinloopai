@@ -1,0 +1,64 @@
+{
+  "obligations": 100000,
+  "events": 1000000,
+  "bytes": 37736448,
+  "integrity": "ok",
+  "families": {
+    "both": 10000,
+    "only_a": 10000,
+    "only_b": 10000,
+    "wrong_target": 10000,
+    "wrong_episode": 10000,
+    "generic": 10000,
+    "correction": 10000,
+    "late": 10000,
+    "duplicate": 10000,
+    "retracted": 10000
+  },
+  "write_s": 1.54,
+  "scan_s": 0.403,
+  "restart_s": 0.4,
+  "first": {
+    "counts": {
+      "window": {
+        "tp": 20000,
+        "fp": 80000
+      },
+      "union": {
+        "tp": 20000,
+        "tn": 70000,
+        "fp": 10000
+      },
+      "current": {
+        "tp": 20000,
+        "tn": 80000
+      }
+    },
+    "target_errors": {},
+    "pages": 200,
+    "sha256": "0c8302a621a17534e714ba3d536d2314e10c8bfa769002e6c591d661ad1fe4b1",
+    "p95_page_ms": 1.66
+  },
+  "reopen": {
+    "counts": {
+      "window": {
+        "tp": 20000,
+        "fp": 80000
+      },
+      "union": {
+        "tp": 20000,
+        "tn": 70000,
+        "fp": 10000
+      },
+      "current": {
+        "tp": 20000,
+        "tn": 80000
+      }
+    },
+    "target_errors": {},
+    "pages": 289,
+    "sha256": "0c8302a621a17534e714ba3d536d2314e10c8bfa769002e6c591d661ad1fe4b1",
+    "p95_page_ms": 1.139
+  },
+  "rss_kib": 20224
+}
