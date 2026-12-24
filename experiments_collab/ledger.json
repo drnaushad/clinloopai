@@ -1,0 +1,6060 @@
+[
+ {
+  "id": "en-01",
+  "arm": "deterministic",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "lead",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "specialists",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "hybrid",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "medgemma:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "medgemma2:26b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "exaone4.5:33b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "exaone3.5:7.8b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "qwen3.8:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "qwen3.5:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "qwen3.5:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "qwen2.5:14b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "deepseek-r1:32b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "deepseek-r1:70b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-01",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "deterministic",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "lead",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "specialists",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "hybrid",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "medgemma:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "medgemma2:26b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "exaone4.5:33b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "exaone3.5:7.8b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "qwen3.8:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "qwen3.5:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "qwen3.5:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "qwen2.5:14b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "deepseek-r1:32b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "deepseek-r1:70b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-01",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-02",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-02",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-02",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko-02",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-02",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-02",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-03",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-03",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-03",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-03",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-03",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko-03",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-03",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "llama3:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-03",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "biopsy_or_workup",
+    2
+   ],
+   [
+    "biopsy_or_workup",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-04",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "biopsy_or_workup",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-04",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-04",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-04",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "biopsy_or_workup",
+    2
+   ],
+   [
+    "biopsy_or_workup",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko-04",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "llama3:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-04",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-05",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "en-05",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-05",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-05",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "en-05",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "ko-05",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-05",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-05",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-05",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "ko-05",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    1
+   ]
+  ]
+ },
+ {
+  "id": "en-06",
+  "arm": "deterministic",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "lead",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "specialists",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "hybrid",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "medgemma:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "medgemma2:26b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "exaone4.5:33b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "exaone3.5:7.8b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "qwen3.8:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "qwen3.5:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "qwen3.5:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "qwen2.5:14b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "deepseek-r1:32b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "deepseek-r1:70b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-06",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "deterministic",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "lead",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "specialists",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "hybrid",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "medgemma:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "medgemma2:26b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "exaone4.5:33b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-06",
+  "arm": "qwen3.8:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "qwen3.5:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "qwen3.5:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "qwen2.5:14b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "deepseek-r1:32b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "deepseek-r1:70b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-06",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-07",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-07",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-07",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-07",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-07",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko-07",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko-07",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-07",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-07",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-07",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-08",
+  "arm": "deterministic",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "lead",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "specialists",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-08",
+  "arm": "hybrid",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "medgemma:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-08",
+  "arm": "medgemma2:26b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "exaone4.5:33b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-08",
+  "arm": "qwen3.8:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "qwen3.5:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "qwen3.5:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "qwen2.5:14b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "deepseek-r1:32b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "deepseek-r1:70b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-08",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-08",
+  "arm": "deterministic",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "lead",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "specialists",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "hybrid",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "medgemma:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-08",
+  "arm": "medgemma2:26b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "medllama2:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "exaone4.5:33b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-08",
+  "arm": "qwen3.8:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "qwen3.5:27b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "qwen3.5:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "qwen2.5:14b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "deepseek-r1:32b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "deepseek-r1:70b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-08",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-09",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-09",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-09",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-10",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-10",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-11",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-11",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-12",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-12",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-13",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-13",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-14",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "deterministic",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "lead",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "specialists",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "hybrid",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "medgemma:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "medgemma:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "medgemma2:26b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "medgemma2:e4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "medllama2:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "exaone4.5:33b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "exaone3.5:7.8b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "qwen3.8:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "qwen3.5:27b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "qwen3.5:4b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "qwen2.5:14b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "deepseek-r1:32b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "deepseek-r1:70b",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "llama3:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-14",
+  "arm": "llama3.1:latest",
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en-15",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "medgemma:4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-15",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "llama3:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-15",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko-15",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "medgemma2:e4b",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-15",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "llama3:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-15",
+  "arm": "llama3.1:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "graph_anchored",
+  "tp": 0,
+  "fp": 0,
+  "fn": 2,
+  "extras": [],
+  "misses": [
+   [
+    "imaging_followup",
+    3
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-16",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "en-16",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en-16",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-16",
+  "arm": "deterministic",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "lead",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "specialists",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "graph_anchored",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-16",
+  "arm": "hybrid",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "medgemma:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "medgemma:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "medgemma2:26b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "medgemma2:e4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "medllama2:latest",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "exaone4.5:33b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "exaone3.5:7.8b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "qwen3.8:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "qwen3.5:27b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "qwen3.5:4b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "qwen2.5:14b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "deepseek-r1:32b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "deepseek-r1:70b",
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "extras": [],
+  "misses": []
+ },
+ {
+  "id": "ko-16",
+  "arm": "llama3:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko-16",
+  "arm": "llama3.1:latest",
+  "tp": 1,
+  "fp": 0,
+  "fn": 1,
+  "extras": [],
+  "misses": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ }
+]

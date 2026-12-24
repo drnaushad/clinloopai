@@ -1,0 +1,2796 @@
+[
+ {
+  "id": "en-01",
+  "source_hash": "7ce92660cdd60976a3c286431fd7e64f710a571a37c3e0f210bb35117912fa4d",
+  "model_failures": [],
+  "model_warnings": {},
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "Acute pulmonary embolism in right middle lobar branch.",
+    "source_start": 10,
+    "source_end": 64,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "03c1eed247f4247bdc252299c63bde05d9276b1a56824c398c9afae97bee6147"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-01",
+  "source_hash": "abd0988ea8ffc5ecf5f23312cf315d0d2905624cf2c1c28d22c733629f6e5c4d",
+  "model_failures": [],
+  "model_warnings": {},
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "우중엽 분지 급성 폐색전증.",
+    "source_start": 9,
+    "source_end": 24,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "4ba593a1a369dc3f835e7407d1ee019f15c01a86df9abfbf1777b64b15cd2797"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-02",
+  "source_hash": "12f224c2e64ea2b2c7a1af027d713487e1be41c41fba51d37cf9b27e2968fdd2",
+  "model_failures": [],
+  "model_warnings": {
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "Small right apical pneumothorax.",
+    "source_start": 10,
+    "source_end": 42,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "critical_finding",
+    "span_id": 3,
+    "quote": "Left anterior pneumothorax.",
+    "source_start": 43,
+    "source_end": 70,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "109fab9f4fc2ce0f2fb268068eefeb882f8ce4762917e1c0e37ad56f3671eb40"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-02",
+  "source_hash": "25b0805a42ef043cd81e0cb4d3729397a04b1891f66ba58dc4806f5b0bd4939d",
+  "model_failures": [],
+  "model_warnings": {
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "우측 폐첨부 소량 기흉.",
+    "source_start": 6,
+    "source_end": 19,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "critical_finding",
+    "span_id": 3,
+    "quote": "좌측 전방 기흉.",
+    "source_start": 20,
+    "source_end": 29,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "d2ef0f0314dd85e631e9c34e864cdfc9c5875860a315dbfcc7d04c40ed1e2bc3"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-03",
+  "source_hash": "cabbe3e49cafb5b33d496b2df08490f7d14508c302a895d9adb83ebe7bcdc17c",
+  "model_failures": [],
+  "model_warnings": {
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "specialist_referral",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "specialist_referral",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ],
+     [
+      "abnormal_pathology",
+      3
+     ]
+    ]
+   },
+   "exaone4.5:33b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ],
+     [
+      "abnormal_pathology",
+      3
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "abnormal_pathology",
+    "span_id": 2,
+    "quote": "Specimen J: invasive carcinoma.",
+    "source_start": 19,
+    "source_end": 50,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "llama3.1:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "abnormal_pathology",
+    "span_id": 3,
+    "quote": "Specimen R: malignant lymphoma.",
+    "source_start": 51,
+    "source_end": 82,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "fbd97183510f1a3500efe93cbfb891e119659e52206c7125d4ae7ec2375a8338"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-03",
+  "source_hash": "5374d23938b9195a0eaa7f50a59f5a4b8dfb3e435307004ab5f1f1adae986481",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "abnormal_pathology",
+    "span_id": 2,
+    "quote": "검체 J: 침윤성 선암.",
+    "source_start": 6,
+    "source_end": 19,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "abnormal_pathology",
+    "span_id": 3,
+    "quote": "검체 R: 악성 림프종.",
+    "source_start": 20,
+    "source_end": 33,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "d7263a864c800324da92587817e12d9ed6bb3abdfef89a8afc5d99aac3915f92"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-04",
+  "source_hash": "97e3742b56d0a86fdb33db4e63760280ec90a094f817dac42b08deb00e0a9840",
+  "model_failures": [],
+  "model_warnings": {
+   "medllama2:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "biopsy_or_workup",
+      3
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "biopsy_or_workup",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "biopsy_or_workup",
+    "span_id": 2,
+    "quote": "Lesion B: core biopsy recommended.",
+    "source_start": 24,
+    "source_end": 58,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "biopsy_or_workup",
+    "span_id": 3,
+    "quote": "Lesion 5: biopsy advised.",
+    "source_start": 59,
+    "source_end": 84,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "01d809d1c5b0342ebb87b9ff4fc4a77696655634093038202063560c79bcebc5",
+   "8de8f02306a1a67eaae192ae7d032d849b65e2ad18fe01c8c6f64b330b2b9399"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-04",
+  "source_hash": "67a2926c1df7acc98c53646b0fff2056fa79f10e125a9ef32dee33490724d234",
+  "model_failures": [],
+  "model_warnings": {},
+  "evidence": [
+   {
+    "category": "biopsy_or_workup",
+    "span_id": 2,
+    "quote": "병변 B: 코어 생검 권고.",
+    "source_start": 10,
+    "source_end": 25,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "biopsy_or_workup",
+    "span_id": 3,
+    "quote": "병변 5: 생검 권장.",
+    "source_start": 26,
+    "source_end": 38,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-05",
+  "source_hash": "0773bea29d1e8ec100de294048ca08cdfc2581606acd8dda235aff6c72874130",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "imaging_followup",
+      1
+     ]
+    ]
+   },
+   "medllama2:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "imaging_followup",
+      1
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "imaging_followup",
+      1
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "imaging_followup",
+    "span_id": 1,
+    "quote": "Liver nodule 5: repeat MRI in 9 weeks.",
+    "source_start": 0,
+    "source_end": 38,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "medgemma2:26b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "specialist_referral",
+    "span_id": 2,
+    "quote": "Refer to hepatology.",
+    "source_start": 39,
+    "source_end": 59,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-05",
+  "source_hash": "2784eb77376c0fd27a0648d0646b52ac998d0463a1310f063a804274679a0af2",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "imaging_followup",
+      1
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "imaging_followup",
+      1
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "imaging_followup",
+    "span_id": 1,
+    "quote": "간 결절 5: 9주 후 추적 MRI 권고.",
+    "source_start": 0,
+    "source_end": 23,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   },
+   {
+    "category": "specialist_referral",
+    "span_id": 2,
+    "quote": "간담도내과 진료 권고.",
+    "source_start": 24,
+    "source_end": 36,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "fb1fcd4694cc3f04de680056bb0c64bb51862a21cfb6dc43e67dd355fb6c63e6"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-06",
+  "source_hash": "486897fb7c5950c216cb2164daff2b5d56ee724664a5fc946794b139cfdd2a35",
+  "model_failures": [],
+  "model_warnings": {},
+  "evidence": [
+   {
+    "category": "imaging_followup",
+    "span_id": 2,
+    "quote": "Repeat CT in 11 weeks.",
+    "source_start": 17,
+    "source_end": 39,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "4f006a6e53dee0ea21b4b3643c4c53b82d14234704e50dff0aa2fb5813c4f0d9"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-06",
+  "source_hash": "4624b656f0fbb9677cfa1cf8f0f46aeca0cf82a917cd9c233da1ab10a8e6c86b",
+  "model_failures": [],
+  "model_warnings": {
+   "exaone3.5:7.8b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "imaging_followup",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "imaging_followup",
+    "span_id": 2,
+    "quote": "11주 후 추적 CT 권고.",
+    "source_start": 4,
+    "source_end": 19,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "7f65f327ce66e2e5f7bed3561b34a04aaa963298d66d1dd0c9a7013ae0a88554"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-07",
+  "source_hash": "38d9cd5a7a02844edd34a2ee84204499bdb5ae81bcb0c3e92f060116b5f4c4bc",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      3
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "abnormal_pathology",
+    "span_id": 2,
+    "quote": "Specimen 4: adenocarcinoma.",
+    "source_start": 12,
+    "source_end": 39,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   },
+   {
+    "category": "specialist_referral",
+    "span_id": 3,
+    "quote": "Refer to oncology.",
+    "source_start": 40,
+    "source_end": 58,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "2633f962764319ee77ca56007512a4dad32783a1c950b236ebae02bb54ce182c"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-07",
+  "source_hash": "3c8a596ba32b54307d3e086d07dc8bf1eba03ca81ea1d985e4b4e330184eae8d",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      3
+     ]
+    ]
+   },
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "abnormal_pathology",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "abnormal_pathology",
+    "span_id": 2,
+    "quote": "검체 4: 선암.",
+    "source_start": 6,
+    "source_end": 15,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "medgemma2:26b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   },
+   {
+    "category": "specialist_referral",
+    "span_id": 3,
+    "quote": "종양내과 진료 권장.",
+    "source_start": 16,
+    "source_end": 27,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "a19ea4ef8ee215f95ecde860ed13c2f84d92724deb87de416aacef28725f56ae"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-08",
+  "source_hash": "dfb085832da47fc9d6b1fec7bad51bd578393339f871b81e3c1046c9b13cdba2",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:27b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ],
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medgemma2:26b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medllama2:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "exaone4.5:33b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "exaone3.5:7.8b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ],
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen3.8:27b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen3.5:27b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen3.5:4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen2.5:14b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "deepseek-r1:32b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "deepseek-r1:70b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ],
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "Acute subdural hematoma over right tentorium.",
+    "source_start": 9,
+    "source_end": 54,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone4.5:33b",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [
+   {
+    "category": "critical_finding",
+    "span_id": 3,
+    "quote": "Critical finding.",
+    "source_start": 55,
+    "source_end": 72,
+    "human_review_required": true,
+    "identity_verified": false,
+    "reason": "generic_alert",
+    "proposed": false
+   }
+  ],
+  "screened": [],
+  "review_only_edge_ids": [
+   "50ff200f95133b5d5c84bbfce2c5d652a1cb4a79691a8ceada165c668a2046ff"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-08",
+  "source_hash": "9d47be10e4b08402dcc36320c2ba667a9feeb67d2dc55070e81d9ebfa67c0af6",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:27b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ],
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medgemma2:26b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "medllama2:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "exaone4.5:33b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "exaone3.5:7.8b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ],
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen3.8:27b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen3.5:27b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen3.5:4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "qwen2.5:14b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "deepseek-r1:32b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "deepseek-r1:70b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ],
+     [
+      "critical_finding",
+      3
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "우측 소뇌천막 급성 경막하출혈.",
+    "source_start": 5,
+    "source_end": 22,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone4.5:33b",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   }
+  ],
+  "unresolved": [
+   {
+    "category": "critical_finding",
+    "span_id": 3,
+    "quote": "위급 소견.",
+    "source_start": 23,
+    "source_end": 29,
+    "human_review_required": true,
+    "identity_verified": false,
+    "reason": "generic_alert",
+    "proposed": false
+   }
+  ],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "54c6df722980619cf793eb9cec5792df7325e7e315e289ee2f2c6c0c6db94da7"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-09",
+  "source_hash": "7f15eb6cf2e602554bd12749d83c9856049cf903f5cc1215142f1279a9d849da",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-09",
+  "source_hash": "cea4fac44f79814726b2bc5070e44aaefe508807f6db79fa60d1545309bfe61b",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen3.5:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-10",
+  "source_hash": "5b145cbc74ba602b00911532a944c0f6d321c97ecc9c09d26dbc654ab3e9b573",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "8a42127b74f16bc53bd1cf4961f11e6fd2c415440cc4b638864de729ac04d08d"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-10",
+  "source_hash": "46cd70437b1e9c4ceb5489971150e618c725bd321dc6352d7d38d3200a28febb",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 3,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "8b44aa552f2be462a9ee55fcc967b3c86e5a08dded0a55f78ee25e601cca9883"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-11",
+  "source_hash": "0ecc986dee868a84aa083fb7cc3a0d9f4ce22d7960b8be6f2950a6fce4e9b57b",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:27b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medgemma2:26b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "biopsy_or_workup",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "exaone4.5:33b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "exaone3.5:7.8b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen3.8:27b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen3.5:27b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen3.5:4b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "deepseek-r1:32b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "deepseek-r1:70b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "biopsy_or_workup",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [
+   [
+    "biopsy_or_workup",
+    2,
+    "context"
+   ]
+  ],
+  "review_only_edge_ids": [
+   "07b08d8e3c1b6f13f31c98fa2c7926f16366b93cf92f358d7217a502429db1dd"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-11",
+  "source_hash": "c1cbc0c9d08cb308e764f50c9201de96eda7b93afd0028ed4ab12caaceda85c4",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:27b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medgemma2:26b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "biopsy_or_workup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "imaging_followup",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "exaone4.5:33b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "exaone3.5:7.8b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen3.8:27b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen3.5:27b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen3.5:4b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "deepseek-r1:32b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "deepseek-r1:70b": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [
+   [
+    "biopsy_or_workup",
+    2,
+    "context"
+   ]
+  ],
+  "review_only_edge_ids": [
+   "382015b80e8714799fb48aa7526a3f93eada9b78fb174140bd18708327971d7f"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-12",
+  "source_hash": "d3b1f961a89210518320583e84e1cf4dbef5303cf312177c5cd109504937092e",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-12",
+  "source_hash": "073c7ad08cbf5d6aca8b22d5340eddb91dd7c08b31c220b2575b9f65c677782f",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:27b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "758f2c9311464e28f5cc926f6919dafc8ad96bb49383f63855d922c21cbd380a"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-13",
+  "source_hash": "756c90954b4cdb15ebad46d6a08b9464aa31634b22151c0efbd07c359cb6aee0",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:27b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medgemma2:e4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen3.5:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "deepseek-r1:32b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "25a79ecb873d75806148bdf98eaa6482dbb6653be587b346c59830cc5cb45422"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-13",
+  "source_hash": "ae47ea254d4f2511dc19e0c0c2076519033e77f7b22fc72bb2f959e81f283d88",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medgemma2:e4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "medllama2:latest": {
+    "rejected": [
+     {
+      "category": "imaging_followup",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     },
+     {
+      "category": "imaging_followup",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen3.5:4b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "qwen2.5:14b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 2,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "cf0b49fe87902b4721d14423bd7ca5fc551e81e1e3e431a090b64197ee6e5a10"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-14",
+  "source_hash": "706864482f554f986929d311bdaa340671261115fc2317a68b155866456c7ae2",
+  "model_failures": [
+   "medllama2:latest"
+  ],
+  "model_warnings": {
+   "deepseek-r1:32b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "f9ca01e3576b91f78084e1ded2e7432426305c82ff76b7a3a811b5b5d4845e28"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-14",
+  "source_hash": "212db7642b5896d2ac0e033e72f9e2e24027b5ea6a50e40474f3f9c355ebd70e",
+  "model_failures": [],
+  "model_warnings": {
+   "deepseek-r1:32b": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   },
+   "llama3.1:latest": {
+    "rejected": [
+     {
+      "category": "critical_finding",
+      "span_id": 1,
+      "reason": "unsupported_or_context"
+     }
+    ],
+    "unresolved": []
+   }
+  },
+  "evidence": [],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "af8288b3e160e9ff1090cd5c45e5a6a8ce99761fd37ea060eaa55fd077dada3e"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-15",
+  "source_hash": "a94afd89c0813d647a5dba8dc35875463f4fdd48354977442b61f76c0cdb1837",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma:4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "Acute subdural hematoma at the vertex.",
+    "source_start": 11,
+    "source_end": 49,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "critical_finding",
+    "span_id": 3,
+    "quote": "Large left pneumothorax.",
+    "source_start": 50,
+    "source_end": 74,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "7dc6a7fa0c325a30cba33c96d05653e3d775b7cec82dd561ef9b7a3af8a84ff3"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-15",
+  "source_hash": "440e079835a915910f06937b2f045a60d13aabed2d15fa373645c63f1f62f319",
+  "model_failures": [],
+  "model_warnings": {
+   "medgemma2:e4b": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "critical_finding",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "critical_finding",
+    "span_id": 2,
+    "quote": "두정부 급성 경막하출혈.",
+    "source_start": 7,
+    "source_end": 20,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "critical_finding",
+    "span_id": 3,
+    "quote": "좌측 다량 기흉.",
+    "source_start": 21,
+    "source_end": 30,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [
+   "03a12238c32fdc20e7e93d3a3bdb8e31b5757f4b60604b4b255bcfee890524e7"
+  ],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "en-16",
+  "source_hash": "09764b138e0f8ee2287b2e82913c2c96372227728ec00b84d47e917375a919a0",
+  "model_failures": [],
+  "model_warnings": {
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "imaging_followup",
+    "span_id": 3,
+    "quote": "Lung lesion 3: repeat CT in 10 weeks.",
+    "source_start": 44,
+    "source_end": 81,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   },
+   {
+    "category": "specialist_referral",
+    "span_id": 2,
+    "quote": "Refer to pulmonology.",
+    "source_start": 22,
+    "source_end": 43,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ },
+ {
+  "id": "ko-16",
+  "source_hash": "a0e05041fae6b97e05941d406738d5a20dcac17b771ae353eaae8e86895dc26c",
+  "model_failures": [],
+  "model_warnings": {
+   "llama3:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ]
+   },
+   "llama3.1:latest": {
+    "rejected": [],
+    "unresolved": [
+     [
+      "specialist_referral",
+      2
+     ]
+    ]
+   }
+  },
+  "evidence": [
+   {
+    "category": "imaging_followup",
+    "span_id": 3,
+    "quote": "폐 병변 3: 10주 후 추적 CT 권고.",
+    "source_start": 19,
+    "source_end": 42,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "llama3.1:latest",
+     "llama3:latest",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": true
+   },
+   {
+    "category": "specialist_referral",
+    "span_id": 2,
+    "quote": "호흡기내과 협진 권고.",
+    "source_start": 6,
+    "source_end": 18,
+    "human_review_required": true,
+    "identity_verified": false,
+    "proposed": false,
+    "models": [
+     "deepseek-r1:32b",
+     "deepseek-r1:70b",
+     "exaone3.5:7.8b",
+     "exaone4.5:33b",
+     "medgemma2:26b",
+     "medgemma2:e4b",
+     "medgemma:27b",
+     "medgemma:4b",
+     "medllama2:latest",
+     "qwen2.5:14b",
+     "qwen3.5:27b",
+     "qwen3.5:4b",
+     "qwen3.8:27b"
+    ],
+    "selected": true,
+    "linked": false
+   }
+  ],
+  "unresolved": [],
+  "screened": [],
+  "review_only_edge_ids": [],
+  "source_linked_edge_ids": [
+   "9fb57a14013ca9374fa0618e8851f45e8ea42cd2b6d158a8e3dc941f1ad6387c"
+  ],
+  "human_review_required": true,
+  "authorizes_closure": false,
+  "clinical_use_authorized": false,
+  "whole_care_pathway_complete": false
+ }
+]

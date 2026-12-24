@@ -1,0 +1,606 @@
+{
+ "arms": {
+  "deterministic": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "lead": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "specialists": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "graph_anchored": {
+   "all": {
+    "tp": 9,
+    "fp": 0,
+    "fn": 25,
+    "precision": 1.0,
+    "recall": 0.2647058823529412,
+    "f1": 0.4186046511627907
+   },
+   "en": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 14,
+    "precision": 1.0,
+    "recall": 0.17647058823529413,
+    "f1": 0.3
+   },
+   "ko": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.35294117647058826,
+    "f1": 0.5217391304347826
+   }
+  },
+  "hybrid": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "medgemma:27b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "medical",
+   "available": 32,
+   "tokens": 710,
+   "median_seconds": 1.19725
+  },
+  "medgemma:4b": {
+   "all": {
+    "tp": 28,
+    "fp": 0,
+    "fn": 6,
+    "precision": 1.0,
+    "recall": 0.8235294117647058,
+    "f1": 0.9032258064516129
+   },
+   "en": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.8235294117647058,
+    "f1": 0.9032258064516129
+   },
+   "ko": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.8235294117647058,
+    "f1": 0.9032258064516129
+   },
+   "role": "medical",
+   "available": 32,
+   "tokens": 986,
+   "median_seconds": 0.4935
+  },
+  "medgemma2:26b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "medical",
+   "available": 32,
+   "tokens": 690,
+   "median_seconds": 0.4757
+  },
+  "medgemma2:e4b": {
+   "all": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.8823529411764706,
+    "f1": 0.9375
+   },
+   "en": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9411764705882353,
+    "f1": 0.9696969696969697
+   },
+   "ko": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.8235294117647058,
+    "f1": 0.9032258064516129
+   },
+   "role": "medical",
+   "available": 32,
+   "tokens": 1045,
+   "median_seconds": 0.5241
+  },
+  "medllama2:latest": {
+   "all": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.8823529411764706,
+    "f1": 0.9375
+   },
+   "en": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.7647058823529411,
+    "f1": 0.8666666666666667
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "medical",
+   "available": 31,
+   "tokens": 1234,
+   "median_seconds": 0.45294999999999996
+  },
+  "exaone4.5:33b": {
+   "all": {
+    "tp": 32,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.9411764705882353,
+    "f1": 0.9696969696969697
+   },
+   "en": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.8823529411764706,
+    "f1": 0.9375
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "language",
+   "available": 32,
+   "tokens": 846,
+   "median_seconds": 4.31165
+  },
+  "exaone3.5:7.8b": {
+   "all": {
+    "tp": 31,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.9117647058823529,
+    "f1": 0.9538461538461539
+   },
+   "en": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9411764705882353,
+    "f1": 0.9696969696969697
+   },
+   "ko": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.8823529411764706,
+    "f1": 0.9375
+   },
+   "role": "language",
+   "available": 32,
+   "tokens": 898,
+   "median_seconds": 0.3111
+  },
+  "qwen3.8:27b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "structure",
+   "available": 32,
+   "tokens": 829,
+   "median_seconds": 1.1377
+  },
+  "qwen3.5:27b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "structure",
+   "available": 32,
+   "tokens": 560,
+   "median_seconds": 1.17
+  },
+  "qwen3.5:4b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "structure",
+   "available": 32,
+   "tokens": 614,
+   "median_seconds": 1.5312999999999999
+  },
+  "qwen2.5:14b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "structure",
+   "available": 32,
+   "tokens": 1013,
+   "median_seconds": 0.6924
+  },
+  "deepseek-r1:32b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "reasoning",
+   "available": 32,
+   "tokens": 865,
+   "median_seconds": 2.57445
+  },
+  "deepseek-r1:70b": {
+   "all": {
+    "tp": 34,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "role": "reasoning",
+   "available": 32,
+   "tokens": 863,
+   "median_seconds": 22.8262
+  },
+  "llama3:latest": {
+   "all": {
+    "tp": 24,
+    "fp": 0,
+    "fn": 10,
+    "precision": 1.0,
+    "recall": 0.7058823529411765,
+    "f1": 0.8275862068965517
+   },
+   "en": {
+    "tp": 11,
+    "fp": 0,
+    "fn": 6,
+    "precision": 1.0,
+    "recall": 0.6470588235294118,
+    "f1": 0.7857142857142857
+   },
+   "ko": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.7647058823529411,
+    "f1": 0.8666666666666667
+   },
+   "role": "control",
+   "available": 32,
+   "tokens": 726,
+   "median_seconds": 0.3064
+  },
+  "llama3.1:latest": {
+   "all": {
+    "tp": 26,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.7647058823529411,
+    "f1": 0.8666666666666667
+   },
+   "en": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.7647058823529411,
+    "f1": 0.8666666666666667
+   },
+   "ko": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.7647058823529411,
+    "f1": 0.8666666666666667
+   },
+   "role": "control",
+   "available": 32,
+   "tokens": 1168,
+   "median_seconds": 0.41910000000000003
+  }
+ },
+ "recall_delta_95_descriptive": {
+  "lead": [
+   0.0,
+   0.0
+  ],
+  "deterministic": [
+   0.0,
+   0.0
+  ],
+  "graph_anchored": [
+   0.5,
+   0.9047619047619048
+  ]
+ },
+ "requests": 480,
+ "available": 479,
+ "incomplete": 129,
+ "tokens": 13047,
+ "seconds": 1259.8530000000005,
+ "edges": 27,
+ "unlinked_edges": 18,
+ "review_only": 2
+}
