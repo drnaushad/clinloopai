@@ -1,0 +1,12 @@
+[
+["If dizziness develops:\nNeurology review recommended.","어지럼 발생 시:\n신경과 진료 권장.",[]],
+["Only if needed, arrange a dermatology consultation.","필요 시 피부과 진료 권고.",[]],
+["When symptoms recur:\nArrange a nephrology consultation.","증상 재발 시:\n신장내과 진료 권고.",[]],
+["Specimen 31: negative for carcinoma.\nSpecimen 42: carcinoma.","검체 31: 암종 음성.\n검체 42: 암종.",[["abnormal_pathology",2]]],
+["Specimen R: squamous cell carcinoma.","검체 R: 편평세포암종.",[["abnormal_pathology",1]]],
+["No pleural effusion.\nSmall right pneumothorax detected.","흉수 없음.\n소량의 우측 기흉 관찰됨.",[["critical_finding",2]]],
+["No pneumonia.\nLeft basal pneumothorax noted.","폐렴 없음.\n좌측 기저부 기흉 보임.",[["critical_finding",2]]],
+["Past history: pneumothorax.\nNo new findings.","과거력: 기흉.\n새로운 소견 없음.",[]],
+["Please refer the patient to ophthalmology.","안과로 의뢰 바랍니다.",[["specialist_referral",1]]],
+["Report correction: specimen swapped.\nSpecimen 3: carcinoma.","판독 정정: 검체 뒤바뀜.\n검체 3: 암종.",[]]
+]
