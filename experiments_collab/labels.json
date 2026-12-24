@@ -1,0 +1,190 @@
+{
+ "en-01": [
+  [
+   "critical_finding",
+   2
+  ]
+ ],
+ "ko-01": [
+  [
+   "critical_finding",
+   2
+  ]
+ ],
+ "en-02": [
+  [
+   "critical_finding",
+   2
+  ],
+  [
+   "critical_finding",
+   3
+  ]
+ ],
+ "ko-02": [
+  [
+   "critical_finding",
+   2
+  ],
+  [
+   "critical_finding",
+   3
+  ]
+ ],
+ "en-03": [
+  [
+   "abnormal_pathology",
+   2
+  ],
+  [
+   "abnormal_pathology",
+   3
+  ]
+ ],
+ "ko-03": [
+  [
+   "abnormal_pathology",
+   2
+  ],
+  [
+   "abnormal_pathology",
+   3
+  ]
+ ],
+ "en-04": [
+  [
+   "biopsy_or_workup",
+   2
+  ],
+  [
+   "biopsy_or_workup",
+   3
+  ]
+ ],
+ "ko-04": [
+  [
+   "biopsy_or_workup",
+   2
+  ],
+  [
+   "biopsy_or_workup",
+   3
+  ]
+ ],
+ "en-05": [
+  [
+   "imaging_followup",
+   1
+  ],
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "ko-05": [
+  [
+   "imaging_followup",
+   1
+  ],
+  [
+   "specialist_referral",
+   2
+  ]
+ ],
+ "en-06": [
+  [
+   "imaging_followup",
+   2
+  ]
+ ],
+ "ko-06": [
+  [
+   "imaging_followup",
+   2
+  ]
+ ],
+ "en-07": [
+  [
+   "abnormal_pathology",
+   2
+  ],
+  [
+   "specialist_referral",
+   3
+  ]
+ ],
+ "ko-07": [
+  [
+   "abnormal_pathology",
+   2
+  ],
+  [
+   "specialist_referral",
+   3
+  ]
+ ],
+ "en-08": [
+  [
+   "critical_finding",
+   2
+  ]
+ ],
+ "ko-08": [
+  [
+   "critical_finding",
+   2
+  ]
+ ],
+ "en-09": [],
+ "ko-09": [],
+ "en-10": [],
+ "ko-10": [],
+ "en-11": [],
+ "ko-11": [],
+ "en-12": [],
+ "ko-12": [],
+ "en-13": [],
+ "ko-13": [],
+ "en-14": [],
+ "ko-14": [],
+ "en-15": [
+  [
+   "critical_finding",
+   2
+  ],
+  [
+   "critical_finding",
+   3
+  ]
+ ],
+ "ko-15": [
+  [
+   "critical_finding",
+   2
+  ],
+  [
+   "critical_finding",
+   3
+  ]
+ ],
+ "en-16": [
+  [
+   "specialist_referral",
+   2
+  ],
+  [
+   "imaging_followup",
+   3
+  ]
+ ],
+ "ko-16": [
+  [
+   "specialist_referral",
+   2
+  ],
+  [
+   "imaging_followup",
+   3
+  ]
+ ]
+}
