@@ -1,0 +1,847 @@
+{
+ "scoped": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 3,
+    "fp": 0,
+    "fn": 1,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 1,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 0,
+  "tokens": {},
+  "median_seconds": null
+ },
+ "deepseek-r1:70b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 2,
+    "fp": 6,
+    "fn": 2,
+    "negative": 4,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 3,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 3,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 2,
+   "ko1": 2,
+   "en2": 2,
+   "ko2": 2,
+   "en3": 2,
+   "ko3": 2
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 434
+  },
+  "median_seconds": 2.8301
+ },
+ "deepseek-r1:32b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 2,
+    "fp": 6,
+    "fn": 2,
+    "negative": 4,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 3,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 3,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   }
+  },
+  "answers": {
+   "en0": 1,
+   "ko0": 1,
+   "en1": 1,
+   "ko1": 1,
+   "en2": 1,
+   "ko2": 1,
+   "en3": 1,
+   "ko3": 1
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 437
+  },
+  "median_seconds": 0.1691
+ },
+ "medgemma:27b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 3,
+    "fp": 1,
+    "fn": 1,
+    "negative": 4,
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 1,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 2
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 489
+  },
+  "median_seconds": 0.23120000000000002
+ },
+ "qwen2.5:14b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 2,
+    "fp": 0,
+    "fn": 2,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 645
+  },
+  "median_seconds": 0.06595000000000001
+ },
+ "medgemma2:e4b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 3,
+    "fp": 4,
+    "fn": 1,
+    "negative": 4,
+    "precision": 0.42857142857142855,
+    "recall": 0.75,
+    "f1": 0.5454545454545454
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 2,
+    "fp": 1,
+    "fn": 0,
+    "negative": 2,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 3,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.25,
+    "recall": 0.5,
+    "f1": 0.3333333333333333
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 2,
+   "ko1": 2,
+   "en2": 1,
+   "ko2": 2,
+   "en3": 0,
+   "ko3": 2
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 489
+  },
+  "median_seconds": 0.0776
+ },
+ "medgemma2:26b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 3,
+    "fp": 0,
+    "fn": 1,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 1,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 521
+  },
+  "median_seconds": 0.0942
+ },
+ "qwen3.5:27b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 1,
+    "fp": 0,
+    "fn": 3,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 0,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 507
+  },
+  "median_seconds": 0.23005
+ },
+ "qwen3.8:27b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 2,
+    "fp": 0,
+    "fn": 2,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   }
+  },
+  "answers": {
+   "en0": 0,
+   "ko0": 0,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 1,
+   "ko2": 1,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 507
+  },
+  "median_seconds": 0.3319
+ },
+ "exaone3.5:7.8b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 1,
+    "fp": 0,
+    "fn": 3,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 0,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 674
+  },
+  "median_seconds": 0.032299999999999995
+ },
+ "qwen3.5:4b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 3,
+    "fp": 0,
+    "fn": 1,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 1,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 507
+  },
+  "median_seconds": 0.057800000000000004
+ },
+ "llama3:latest": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 0,
+    "fp": 0,
+    "fn": 4,
+    "negative": 4,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "answers": {
+   "en0": 0,
+   "ko0": 0,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 490
+  },
+  "median_seconds": 0.043
+ },
+ "medllama2:latest": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 0,
+    "fp": 0,
+    "fn": 4,
+    "negative": 4,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "answers": {
+   "en0": 0,
+   "ko0": 0,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 647
+  },
+  "median_seconds": 0.0383
+ },
+ "llama3.1:latest": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 0,
+    "fp": 0,
+    "fn": 4,
+    "negative": 4,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "answers": {
+   "en0": 0,
+   "ko0": 0,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 490
+  },
+  "median_seconds": 0.0509
+ },
+ "medgemma:4b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 3,
+    "fp": 3,
+    "fn": 1,
+    "negative": 4,
+    "precision": 0.5,
+    "recall": 0.75,
+    "f1": 0.6
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 2,
+    "fp": 1,
+    "fn": 0,
+    "negative": 2,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 2,
+    "fn": 1,
+    "negative": 2,
+    "precision": 0.3333333333333333,
+    "recall": 0.5,
+    "f1": 0.4
+   }
+  },
+  "answers": {
+   "en0": 2,
+   "ko0": 2,
+   "en1": 2,
+   "ko1": 0,
+   "en2": 1,
+   "ko2": 2,
+   "en3": 0,
+   "ko3": 2
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 489
+  },
+  "median_seconds": 0.0626
+ },
+ "exaone4.5:33b": {
+  "metrics": {
+   "all": {
+    "docs": 8,
+    "available": 8,
+    "tp": 1,
+    "fp": 0,
+    "fn": 3,
+    "negative": 4,
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4
+   },
+   "en": {
+    "docs": 4,
+    "available": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "negative": 2,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "ko": {
+    "docs": 4,
+    "available": 4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "negative": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+   }
+  },
+  "answers": {
+   "en0": 0,
+   "ko0": 2,
+   "en1": 0,
+   "ko1": 0,
+   "en2": 0,
+   "ko2": 0,
+   "en3": 0,
+   "ko3": 0
+  },
+  "calls": 8,
+  "tokens": {
+   "eval_count": 16,
+   "prompt_eval_count": 463
+  },
+  "median_seconds": 0.65655
+ }
+}
