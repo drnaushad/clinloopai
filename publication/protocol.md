@@ -1,0 +1,3 @@
+# Bilingual target-identity verification extension
+
+Freeze before execution. Use exactly two existing T07 synthetic cases (one per language). Same source and patient within each trajectory. Test index-only, A alone, then A and B, then correction withdrawing B. Require the same obligation identity, exact missing target, no clinical closure and deterministic reordering. Challenge each supported trajectory with a generic procedure, another side, another target, a pre-index time, a future time and a voided result. Each must lose full support. Compare with an intentionally weak control accepting any completed procedure in window. The control is a mechanism probe only. No accuracy estimates or independent patient counts. Retain failures and stop on an unsafe transition.
