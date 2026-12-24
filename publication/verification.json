@@ -1,0 +1,25 @@
+{
+  "source": "9186e9dafc7f681c71da75ab08af54ad32dced30",
+  "synthetic_only": true,
+  "initial_failures": 6,
+  "focused_pass": 43,
+  "selected_pass": 598,
+  "checksums_replayed": 8,
+  "benchmark_completed": true,
+  "stdio": [
+    "release_status OK",
+    "synthetic_evidence OK"
+  ],
+  "sha256": {
+    "../verified-run.log": "e050316454066ea165f6d8848ced9fc81acb37f61961edf9f589e6df2c72f193",
+    "../new-replay.log": "95883e2fb6e96078ce4ee71405711209071849223e5abd16354d54ac4a619982",
+    "../red.log": "84e4ec900fdc3362aa0fad40a552f63d4327c40a34a2aeeaa74850d3ebe108c8",
+    "../green.log": "54bdb786279c3b37cca65799ed49fd7d2fc03accfb3d687cd29528c4a2956c62",
+    "publication/rehearsal.json": "257e6fa3a35852682be036cda8bbd7f00bad83ae4778bc20f0b707af106d78ad",
+    "publication/scope_cases.json": "5e9e09651c748ef650ac02f8a8f12c57bed05cfb2c0f328a8415a24b94bcfc8c",
+    "src/clinloop_engine/clinical_coverage.py": "5b43943d25ae9a49ea6ac18e2f333e0b131b0f201908ce8fa003b58271b492b7"
+  },
+  "log_scope": "local sibling logs outside git",
+  "independent_validation": false,
+  "clinical_authorization": false
+}

@@ -1,5 +1,7 @@
 # Publication priorities
 
+[25 December verification and remaining external gates](STATUS.md)
+
 Status as of 24 December 2026. Research only. All phases require independent review. This register has no authority to grant access.
 
 |Phase|Completed locally|Open decision or evidence|
