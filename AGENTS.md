@@ -1,3 +1,9 @@
+# 24 December 2026 · Research checkpoint
+
+[Publication review](publication/README.md) · [P0–P3 evidence and unresolved gates](publication/ROADMAP.md). Synthetic experiments only. No clinical authorization, independent external validation or Nature submission. Earlier dated sections remain historical.
+
+For evidence replay use the local clinloop-replay skill. For manuscript and readiness audits use clinloop-publication. Keep study/ and experiments_collab/ frozen. Run bash publication/reproduce.sh in place of the in-tree benchmark when retaining evidence. Keep private material outside the checkout and use only public terms in literature queries.
+
 # ClinLoop AI — Antigravity Agent Guidelines & Rules
 
 ## 1. Project Overview

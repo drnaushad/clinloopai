@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+python -B publication/gate.py
+while read -r ref commit remote previous; do
+  case "$remote" in
+    refs/heads/main|refs/heads/gh-pages|refs/tags/*) echo 'Research checkout excludes release refs.' >&2; exit 1 ;;
+  esac
+  test "$commit" = "$(git rev-parse HEAD)" || exit 1
+  git diff --quiet 8296bc1c9a2705f489f62428a372d17eab71c2ea "$commit" -- study experiments_collab || exit 1
+done

@@ -1,0 +1,16 @@
+{
+  "scope": "planning only, no clinical permissions",
+  "countries": ["KR", "US"],
+  "sites_enrolled": 0,
+  "gates": {
+    "local_principal_investigators": "pending",
+    "institutional_ethics_determinations": "pending",
+    "privacy_security_regulatory_reviews": "pending",
+    "data_use_and_site_custody_agreements": "pending",
+    "independent_annotation_and_adjudication": "pending",
+    "statistician_signoff_and_registration": "pending",
+    "retrospective_external_holdout": "pending",
+    "silent_pilot_and_independent_monitoring": "pending",
+    "controlled_clinical_benefit": "pending"
+  }
+}

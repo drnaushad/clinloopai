@@ -1,3 +1,7 @@
+# 24 December 2026 · Research checkpoint
+
+[Publication review](../../publication/README.md) · [P0–P3 evidence and unresolved gates](../../publication/ROADMAP.md). Synthetic experiments only. No clinical authorization, independent external validation or Nature submission. Earlier dated sections remain historical.
+
 # 2026-12-10 bounded scientific completion checkpoint
 
 - [x] Reproduced and repaired explicit episode/deadline regression (diagnostic 6/9 → 7/9); fresh synthetic rules results unchanged: 10 TP / 1 FP / 1 FN.

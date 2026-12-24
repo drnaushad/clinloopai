@@ -1,0 +1,5 @@
+[mcp_servers.clinloop_evidence]
+command = "python"
+args = ["-B", "-m", "publication.server"]
+enabled = true
+enabled_tools = ["synthetic_evidence", "release_status"]

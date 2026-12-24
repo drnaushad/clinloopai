@@ -1,0 +1,41 @@
+{
+  "query": "(\"follow-up imaging\" AND \"radiology reports\" AND (language model OR NLP))",
+  "records": [
+    {
+      "title": "Automatic Fully-Contextualized Recommendation Extraction from Radiology Reports.",
+      "doi": "10.1007/s10278-021-00423-8"
+    },
+    {
+      "title": "Automated Detection of Radiology Reports that Require Follow-up Imaging Using Natural Language Processing Feature Engineering and Machine Learning Classification.",
+      "doi": "10.1007/s10278-019-00271-7"
+    },
+    {
+      "title": "Focal cystic pancreatic lesions: assessing variation in radiologists' management recommendations.",
+      "doi": "10.1148/radiol.10100970"
+    },
+    {
+      "title": "Revenue and Cost Analysis of a System Utilizing Natural Language Processing and a Nurse Coordinator for Radiology Follow-up Recommendations.",
+      "doi": "10.1067/j.cpradiol.2023.05.008"
+    },
+    {
+      "title": "Factors associated with radiologists' adherence to Fleischner Society guidelines for management of pulmonary nodules.",
+      "doi": "10.1016/j.jacr.2012.03.009"
+    },
+    {
+      "title": "GPT-4o for Automated Determination of Follow-up Examinations Based on Radiology Reports from Clinical Routine.",
+      "doi": "10.1038/s41598-026-40317-9"
+    },
+    {
+      "title": "Context-informed personalized segmentation from radiology reports: A fully automated framework for long-term liver tumor follow-up.",
+      "doi": "10.1002/mp.70624"
+    },
+    {
+      "title": "Patient and lesion characteristics associated with follow-up completion for pancreatic cystic lesions detected on MRI.",
+      "doi": "10.1007/s00261-025-05230-1"
+    },
+    {
+      "title": "Setting of adrenal incidentaloma detection impacts rate of indicated workup.",
+      "doi": "10.1016/j.surg.2026.110821"
+    }
+  ]
+}

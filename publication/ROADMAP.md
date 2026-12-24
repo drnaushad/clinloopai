@@ -1,0 +1,23 @@
+# Publication priorities
+
+Status as of 24 December 2026. Research only. All phases require independent review. This register has no authority to grant access.
+
+|Phase|Completed locally|Open decision or evidence|
+|---|---|---|
+|P0 Evidence integrity|Replayed both historical experiments, checked pinned input and output files, reconciled denominators and added review gates. The research filter contained all nine historical and ten new negative-report edges.|Legacy raw rules still emit those edges. Of 22 fresh edges only two qualified. Qualify a less conservative target-aware mapping on external data before adoption. No production fix is claimed.|
+|P0 Independent discovery|Unrestricted line proposals, guarded grammar and two-reader comparison are recorded. The expanded rules beat the hybrid by one correct mention.|Current hybrid cannot exceed the expanded verifier’s discovery set. Evaluate novel candidate discovery using independently authored semantics and blinded adjudication. Do not adapt these references.|
+|P1 Causal and longitudinal testing|Two languages, 22 synthetic evidence states and reverse-order replay. Sampling support correctly reopens after withdrawing target B. Incomplete and conflicting evidence remain reviewable.|Generalization to independent patient histories, multiple institutions, subsequent pathology, notification and actual clinical workload remains unknown.|
+|P1 Comparisons and statistics|Frozen paired local inference, lexical example retrieval, single readers, rule ablations, descriptive intervals and sample size scenarios.|Independent statistician must confirm the primary contrast, power, error tolerances, observation window and preregistration. Retrieval is a small comparator. Do not pool these cohorts.|
+|P2 External validation|Site synopsis, reviewer process, pending gate register and handoff checklist prepared.|No sites enrolled. Site leadership must authorize ethics, privacy, security, independent data custody, bilingual clinician labeling and external testing in each participating country.|
+|P3 Clinical utility and dissemination|Reproducible engineering draft, figures, failure analyses and journal comparison prepared.|Prospective silent evaluation, safety oversight, controlled outcome study, human author verification, disclosures and submission remain pending.|
+
+## Site handoff
+
+Start with one nonurgent, explicitly recommended breast sampling pathway. Use the [study synopsis](../study/SITE_PLAN.md), [T21 protocol](../docs/T21_CLINICAL_VALIDATION_PROTOCOL.md), [analysis plan](../docs/T21_STATISTICAL_ANALYSIS_PLAN.md) and [silent-pilot checklist](../docs/T21_SITE_AND_SILENT_PILOT.md). Track site decisions outside the repository under institutional custody. [Local register](site_register.json) contains no participant information.
+
+- Site investigator and privacy leads define intended use and local access, retention, export and withdrawal terms before any clinical acquisition.
+- Site custodian freezes consecutive patient episodes, document families, temporal cutoff and unseen templates before releasing any aggregate. Record incomplete external follow-up as unknown.
+- Two blinded specialty readers and an independent adjudicator establish lesion-specific evidence. Hold aggregate scores for incomplete reference ascertainment.
+- Statistical lead compares unsupported closure per patient with unresolved sampling obligations, with paired constraints for correct completion recognition, coverage and review minutes. Include the strongest rules-only alternative and current workflow.
+- A safety board reviews unauthorized data access, wrong-patient links, unsupported closure, data corruption or output reaching care. Halt study activity on any such event pending independent restart authorization.
+- Only an approved controlled evaluation can estimate effects on time to follow-up and patient outcomes. A system that always abstains cannot establish safety or clinical usefulness.

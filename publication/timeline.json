@@ -1,0 +1,232 @@
+{
+  "en": {
+    "index": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "unsupported",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": false
+    },
+    "a": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "partial",
+      "covered_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05"
+      ],
+      "missing_mentions": [
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": true
+    },
+    "b": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "partial",
+      "covered_mentions": [
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05"
+      ],
+      "any_procedure_control": true
+    },
+    "both": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "supported",
+      "covered_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "missing_mentions": [],
+      "any_procedure_control": true
+    },
+    "withdraw_b": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "partial",
+      "covered_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05"
+      ],
+      "missing_mentions": [
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": true
+    },
+    "generic": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "unresolved",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": true
+    },
+    "other_side": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": true
+    },
+    "other_target": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": true
+    },
+    "earlier": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": false
+    },
+    "future": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": false
+    },
+    "void": {
+      "obligation_id": "ObligationInstance-v1-e9def00474120d4ee591e98f1f2f2538c4fa658528ba5a30ff42aff148ae0ac2",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-155f1fbcf973889673a9f73852414c11171584ac695659ee7771e4e5be391a05",
+        "FindingMention-v1-9f4192ad7c8a04c1ee9e680081af5b346085ae2d39e71772f48467773a5636cd"
+      ],
+      "any_procedure_control": false
+    }
+  },
+  "ko": {
+    "index": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "unsupported",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": false
+    },
+    "a": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "partial",
+      "covered_mentions": [
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08"
+      ],
+      "any_procedure_control": true
+    },
+    "b": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "partial",
+      "covered_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08"
+      ],
+      "missing_mentions": [
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": true
+    },
+    "both": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "supported",
+      "covered_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "missing_mentions": [],
+      "any_procedure_control": true
+    },
+    "withdraw_b": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "partial",
+      "covered_mentions": [
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08"
+      ],
+      "any_procedure_control": true
+    },
+    "generic": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "unresolved",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": true
+    },
+    "other_side": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": true
+    },
+    "other_target": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": true
+    },
+    "earlier": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": false
+    },
+    "future": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": false
+    },
+    "void": {
+      "obligation_id": "ObligationInstance-v1-f1e3841985480c0ed8a6fd2af4b1ddb0585681b4b72aa6dab7bec536e6b0951c",
+      "status": "rejected",
+      "covered_mentions": [],
+      "missing_mentions": [
+        "FindingMention-v1-5a1bf43df0f07cbae86ac057c34dbf2195b913730eebde7e3285ffe1b15eea08",
+        "FindingMention-v1-9363b825c924f22097711fec28ac2aa51351636bcf5bca27dabdda9adcb678d9"
+      ],
+      "any_procedure_control": false
+    }
+  }
+}
