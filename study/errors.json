@@ -1,0 +1,4682 @@
+[
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en1",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko1",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en2",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko2",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en3",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko3",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en4",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko4",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en5",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko5",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en6",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko6",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ],
+   [
+    "specialist_referral",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en7",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko7",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "specialist_referral",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en8",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko8",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "biopsy_or_workup",
+    1
+   ],
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en9",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko9",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en10",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ],
+   [
+    "abnormal_pathology",
+    3
+   ]
+  ],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko10",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "critical_finding",
+    2
+   ],
+   [
+    "critical_finding",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en11",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko11",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "second",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en12",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "ko12",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": [
+   [
+    "abnormal_pathology",
+    1
+   ],
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ]
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en13",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko13",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en14",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko14",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en15",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ],
+   [
+    "specialist_referral",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko15",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en16",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko16",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "biopsy_or_workup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en17",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko17",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en18",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko18",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en19",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko19",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en20",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "specialist_referral",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko20",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en21",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [
+   [
+    "imaging_followup",
+    2
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko21",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "abnormal_pathology",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en22",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [
+   [
+    "critical_finding",
+    1
+   ]
+  ],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko22",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en23",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko23",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "en24",
+  "lang": "en",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "lead",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "rag",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "second",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "catalogue",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "guarded",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "extended",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "hybrid",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ },
+ {
+  "id": "ko24",
+  "lang": "ko",
+  "arm": "anchored",
+  "tp": [],
+  "fp": [],
+  "fn": []
+ }
+]

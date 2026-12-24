@@ -1,0 +1,282 @@
+{
+ "results": {
+  "lead": {
+   "all": {
+    "tp": 21,
+    "fp": 21,
+    "fn": 13,
+    "precision": 0.5,
+    "recall": 0.6176470588235294,
+    "f1": 0.5526315789473685
+   },
+   "ko": {
+    "tp": 11,
+    "fp": 9,
+    "fn": 6,
+    "precision": 0.55,
+    "recall": 0.6470588235294118,
+    "f1": 0.5945945945945946
+   },
+   "en": {
+    "tp": 10,
+    "fp": 12,
+    "fn": 7,
+    "precision": 0.45454545454545453,
+    "recall": 0.5882352941176471,
+    "f1": 0.5128205128205128
+   }
+  },
+  "rag": {
+   "all": {
+    "tp": 19,
+    "fp": 17,
+    "fn": 15,
+    "precision": 0.5277777777777778,
+    "recall": 0.5588235294117647,
+    "f1": 0.5428571428571428
+   },
+   "ko": {
+    "tp": 5,
+    "fp": 6,
+    "fn": 12,
+    "precision": 0.45454545454545453,
+    "recall": 0.29411764705882354,
+    "f1": 0.35714285714285715
+   },
+   "en": {
+    "tp": 14,
+    "fp": 11,
+    "fn": 3,
+    "precision": 0.56,
+    "recall": 0.8235294117647058,
+    "f1": 0.6666666666666666
+   }
+  },
+  "second": {
+   "all": {
+    "tp": 28,
+    "fp": 24,
+    "fn": 6,
+    "precision": 0.5384615384615384,
+    "recall": 0.8235294117647058,
+    "f1": 0.6511627906976745
+   },
+   "ko": {
+    "tp": 14,
+    "fp": 12,
+    "fn": 3,
+    "precision": 0.5384615384615384,
+    "recall": 0.8235294117647058,
+    "f1": 0.6511627906976745
+   },
+   "en": {
+    "tp": 14,
+    "fp": 12,
+    "fn": 3,
+    "precision": 0.5384615384615384,
+    "recall": 0.8235294117647058,
+    "f1": 0.6511627906976745
+   }
+  },
+  "catalogue": {
+   "all": {
+    "tp": 23,
+    "fp": 2,
+    "fn": 11,
+    "precision": 0.92,
+    "recall": 0.6764705882352942,
+    "f1": 0.7796610169491526
+   },
+   "ko": {
+    "tp": 10,
+    "fp": 1,
+    "fn": 7,
+    "precision": 0.9090909090909091,
+    "recall": 0.5882352941176471,
+    "f1": 0.7142857142857143
+   },
+   "en": {
+    "tp": 13,
+    "fp": 1,
+    "fn": 4,
+    "precision": 0.9285714285714286,
+    "recall": 0.7647058823529411,
+    "f1": 0.8387096774193549
+   }
+  },
+  "guarded": {
+   "all": {
+    "tp": 23,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.6764705882352942,
+    "f1": 0.8070175438596491
+   },
+   "ko": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 7,
+    "precision": 1.0,
+    "recall": 0.5882352941176471,
+    "f1": 0.7407407407407407
+   },
+   "en": {
+    "tp": 13,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.7647058823529411,
+    "f1": 0.8666666666666667
+   }
+  },
+  "extended": {
+   "all": {
+    "tp": 33,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9705882352941176,
+    "f1": 0.9850746268656716
+   },
+   "ko": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9411764705882353,
+    "f1": 0.9696969696969697
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "hybrid": {
+   "all": {
+    "tp": 32,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.9411764705882353,
+    "f1": 0.9696969696969697
+   },
+   "ko": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 2,
+    "precision": 1.0,
+    "recall": 0.8823529411764706,
+    "f1": 0.9375
+   },
+   "en": {
+    "tp": 17,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "anchored": {
+   "all": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 32,
+    "precision": 1.0,
+    "recall": 0.058823529411764705,
+    "f1": 0.1111111111111111
+   },
+   "ko": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 16,
+    "precision": 1.0,
+    "recall": 0.058823529411764705,
+    "f1": 0.1111111111111111
+   },
+   "en": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 16,
+    "precision": 1.0,
+    "recall": 0.058823529411764705,
+    "f1": 0.1111111111111111
+   }
+  }
+ },
+ "paired_hybrid_recall_delta": {
+  "catalogue": [
+   0.08823529411764706,
+   0.5
+  ],
+  "extended": [
+   -0.08823529411764706,
+   0.0
+  ],
+  "guarded": [
+   0.08823529411764706,
+   0.5
+  ],
+  "lead": [
+   0.13636363636363635,
+   0.5
+  ],
+  "rag": [
+   0.14583333333333334,
+   0.65
+  ]
+ },
+ "historical": {
+  "all": 27,
+  "active": 3,
+  "negative_raw": 9,
+  "negative_active": 0,
+  "review_edges": 24
+ },
+ "fresh": {
+  "all": 22,
+  "active": 2,
+  "negative_raw": 10,
+  "negative_active": 0,
+  "review_edges": 20
+ },
+ "counterfactual": {
+  "one_procedure_both": "supported",
+  "only_a": "partial",
+  "wrong_target": "rejected",
+  "wrong_side": "rejected",
+  "generic_biopsy": "unresolved",
+  "cancelled": "rejected",
+  "earlier_episode": "rejected",
+  "future_performed": "rejected",
+  "amended_conflict": "conflicting",
+  "korean": "supported",
+  "missing_date": "unresolved",
+  "unknown_action": "unresolved"
+ },
+ "review": 42,
+ "failures": {
+  "rag": 12,
+  "lead": 8
+ },
+ "attempts": 144,
+ "tokens": 4340,
+ "seconds": 387.53696545006824,
+ "power": {
+  "0.1": {
+   "independent_pairs": 417
+  },
+  "0.2": {
+   "independent_pairs": 837
+  },
+  "0.3": {
+   "independent_pairs": 1257
+  }
+ },
+ "zero_harm_n": 598
+}
