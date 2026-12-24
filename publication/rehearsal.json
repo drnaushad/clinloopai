@@ -1,0 +1,1240 @@
+{
+ "audit": {
+  "discovery": [
+   {
+    "id": "en3",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 1,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en3",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 1,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko3",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 1,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko6",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 1,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en9",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en9",
+    "arm": "agreement",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko9",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en10",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en10",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 3,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en10",
+    "arm": "agreement",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en10",
+    "arm": "agreement",
+    "category": "abnormal_pathology",
+    "line": 3,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko10",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 1,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko10",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko10",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 3,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en11",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko12",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [],
+    "captured_by_later_scope": true,
+    "matched": true
+   },
+   {
+    "id": "ko12",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 1,
+    "flags": [],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en13",
+    "arm": "union",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "past"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en13",
+    "arm": "agreement",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "past"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko13",
+    "arm": "union",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "past"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko13",
+    "arm": "agreement",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "past"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en14",
+    "arm": "union",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "conditional"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en14",
+    "arm": "agreement",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "conditional"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko14",
+    "arm": "union",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "conditional"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko14",
+    "arm": "agreement",
+    "category": "specialist_referral",
+    "line": 2,
+    "flags": [
+     "conditional"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en15",
+    "arm": "union",
+    "category": "biopsy_or_workup",
+    "line": 2,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en15",
+    "arm": "agreement",
+    "category": "biopsy_or_workup",
+    "line": 2,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko15",
+    "arm": "union",
+    "category": "biopsy_or_workup",
+    "line": 2,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko15",
+    "arm": "agreement",
+    "category": "biopsy_or_workup",
+    "line": 2,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en17",
+    "arm": "union",
+    "category": "biopsy_or_workup",
+    "line": 2,
+    "flags": [
+     "past",
+     "negative"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en17",
+    "arm": "union",
+    "category": "imaging_followup",
+    "line": 2,
+    "flags": [
+     "past",
+     "negative"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko17",
+    "arm": "union",
+    "category": "imaging_followup",
+    "line": 2,
+    "flags": [
+     "past",
+     "negative"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko17",
+    "arm": "agreement",
+    "category": "imaging_followup",
+    "line": 2,
+    "flags": [
+     "past",
+     "negative"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en18",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 1,
+    "flags": [
+     "uncertain"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en18",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 1,
+    "flags": [
+     "uncertain"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko18",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 1,
+    "flags": [
+     "uncertain"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko18",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 1,
+    "flags": [
+     "uncertain"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en19",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 2,
+    "flags": [
+     "instruction"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko19",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 2,
+    "flags": [
+     "instruction"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en20",
+    "arm": "union",
+    "category": "specialist_referral",
+    "line": 1,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en20",
+    "arm": "agreement",
+    "category": "specialist_referral",
+    "line": 1,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko20",
+    "arm": "union",
+    "category": "specialist_referral",
+    "line": 1,
+    "flags": [
+     "revision"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en21",
+    "arm": "union",
+    "category": "imaging_followup",
+    "line": 2,
+    "flags": [
+     "conditional"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko21",
+    "arm": "union",
+    "category": "imaging_followup",
+    "line": 2,
+    "flags": [
+     "conditional"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "en22",
+    "arm": "union",
+    "category": "abnormal_pathology",
+    "line": 1,
+    "flags": [
+     "negative"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   },
+   {
+    "id": "ko22",
+    "arm": "union",
+    "category": "critical_finding",
+    "line": 1,
+    "flags": [
+     "negative"
+    ],
+    "captured_by_later_scope": false,
+    "matched": false
+   }
+  ],
+  "replay": {
+   "study": [
+    {
+     "id": "en1",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko1",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en2",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko2",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en3",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko3",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en4",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko4",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en5",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko5",
+     "raw": 0,
+     "negative": false,
+     "reason": "no_graph_candidate",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en6",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko6",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en7",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko7",
+     "raw": 0,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en8",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko8",
+     "raw": 0,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en9",
+     "raw": 1,
+     "negative": false,
+     "reason": "projected",
+     "links": [
+      [
+       "5fd95aec530b7defd99085ed645cd52740c0c870dbd398f737b134ff0a3d1532",
+       "critical_finding",
+       2
+      ]
+     ],
+     "unmatched": 0
+    },
+    {
+     "id": "ko9",
+     "raw": 1,
+     "negative": false,
+     "reason": "projected",
+     "links": [
+      [
+       "53591485a8e870e1bbf0a38eca8285d0a72755765a2d9ad7fffaf2f95caf8daa",
+       "critical_finding",
+       2
+      ]
+     ],
+     "unmatched": 0
+    },
+    {
+     "id": "en10",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko10",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en11",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko11",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en12",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko12",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en13",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko13",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en14",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko14",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en15",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko15",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en16",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko16",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en17",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko17",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en18",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko18",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en19",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko19",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en20",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko20",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en21",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko21",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en22",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko22",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en23",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko23",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en24",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko24",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    }
+   ],
+   "experiments_collab": [
+    {
+     "id": "en-01",
+     "raw": 1,
+     "negative": false,
+     "reason": "projected",
+     "links": [
+      [
+       "03c1eed247f4247bdc252299c63bde05d9276b1a56824c398c9afae97bee6147",
+       "critical_finding",
+       2
+      ]
+     ],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-01",
+     "raw": 1,
+     "negative": false,
+     "reason": "projected",
+     "links": [
+      [
+       "4ba593a1a369dc3f835e7407d1ee019f15c01a86df9abfbf1777b64b15cd2797",
+       "critical_finding",
+       2
+      ]
+     ],
+     "unmatched": 0
+    },
+    {
+     "id": "en-02",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-02",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-03",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-03",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-04",
+     "raw": 2,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-04",
+     "raw": 0,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-05",
+     "raw": 0,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-05",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-06",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-06",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-07",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-07",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-08",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-08",
+     "raw": 1,
+     "negative": false,
+     "reason": "projected",
+     "links": [
+      [
+       "54c6df722980619cf793eb9cec5792df7325e7e315e289ee2f2c6c0c6db94da7",
+       "critical_finding",
+       2
+      ]
+     ],
+     "unmatched": 0
+    },
+    {
+     "id": "en-09",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-09",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-10",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-10",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-11",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-11",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-12",
+     "raw": 0,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-12",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-13",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-13",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-14",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-14",
+     "raw": 1,
+     "negative": true,
+     "reason": "context",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-15",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-15",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "en-16",
+     "raw": 0,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    },
+    {
+     "id": "ko-16",
+     "raw": 1,
+     "negative": false,
+     "reason": "unresolved",
+     "links": [],
+     "unmatched": 0
+    }
+   ]
+  },
+  "secondary_review": [
+   {
+    "id": "xen9",
+    "additions": [
+     [
+      "specialist_referral",
+      1
+     ]
+    ],
+    "unmatched": 0
+   },
+   {
+    "id": "xko9",
+    "additions": [
+     [
+      "specialist_referral",
+      1
+     ]
+    ],
+    "unmatched": 0
+   }
+  ],
+  "clinical_use": false
+ },
+ "planning": [
+  {
+   "sites": 8,
+   "delta": 0.0,
+   "site_shift": 0.0,
+   "rejected": 232,
+   "replicates": 5000
+  },
+  {
+   "sites": 8,
+   "delta": 0.0,
+   "site_shift": 0.04,
+   "rejected": 250,
+   "replicates": 5000
+  },
+  {
+   "sites": 8,
+   "delta": 0.05,
+   "site_shift": 0.0,
+   "rejected": 3571,
+   "replicates": 5000
+  },
+  {
+   "sites": 8,
+   "delta": 0.05,
+   "site_shift": 0.04,
+   "rejected": 2375,
+   "replicates": 5000
+  },
+  {
+   "sites": 16,
+   "delta": 0.0,
+   "site_shift": 0.0,
+   "rejected": 240,
+   "replicates": 5000
+  },
+  {
+   "sites": 16,
+   "delta": 0.0,
+   "site_shift": 0.04,
+   "rejected": 240,
+   "replicates": 5000
+  },
+  {
+   "sites": 16,
+   "delta": 0.05,
+   "site_shift": 0.0,
+   "rejected": 4850,
+   "replicates": 5000
+  },
+  {
+   "sites": 16,
+   "delta": 0.05,
+   "site_shift": 0.04,
+   "rejected": 4199,
+   "replicates": 5000
+  }
+ ],
+ "clinical_use": false
+}

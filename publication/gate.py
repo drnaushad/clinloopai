@@ -10,6 +10,14 @@ PINS = {
 }
 
 
+SUPPLEMENT = {
+    "publication/rehearsal.json": "257e6fa3a35852682be036cda8bbd7f00bad83ae4778bc20f0b707af106d78ad",
+    "publication/scope_cases.json": "5e9e09651c748ef650ac02f8a8f12c57bed05cfb2c0f328a8415a24b94bcfc8c",
+    "publication/timeline.json": "4cca60921a3c5cdf555f5e570ae7c9ff9dba40ec1e734d3d338b102eba5adeb5",
+    "publication/site_register.json": "189b306223eaabcee9754b2ed3b73c7d035afc342e6ebade141d2885b7181b7a",
+}
+
+
 def require(ok):
     if not ok:
         raise ValueError("Unverified research input")
@@ -17,13 +25,20 @@ def require(ok):
 
 def checked(name, expected):
     p = ROOT / name
-    require(not p.is_symlink() and p.resolve() == p and p.stat().st_size < 8_000_000)
+    require(
+        p.is_file()
+        and not p.is_symlink()
+        and p.resolve() == p
+        and p.stat().st_size < 8_000_000
+    )
     data = p.read_bytes()
     require(hashlib.sha256(data).hexdigest() == expected)
     return data
 
 
 def verify():
+    for path, digest in SUPPLEMENT.items():
+        checked(path, digest)
     inputs = {}
     for folder, h in PINS.items():
         for line in checked(folder + "/SHA256SUMS", h).decode().splitlines():
@@ -77,10 +92,9 @@ def staged():
     for name in filter(None, files):
         path = Path(name)
         require(path.parts[0] not in PINS)
-        if name == "publication/timeline.json":
+        if name in SUPPLEMENT:
             require(
-                hashlib.sha256(git("show", ":" + name)).hexdigest()
-                == "4cca60921a3c5cdf555f5e570ae7c9ff9dba40ec1e734d3d338b102eba5adeb5"
+                hashlib.sha256(git("show", ":" + name)).hexdigest() == SUPPLEMENT[name]
             )
         if not git("ls-files", "--stage", "--", name):
             continue
