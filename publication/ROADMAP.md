@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Synthetic extension](atlas/MANUSCRIPT.md) completed locally on 25 December. The scale projection and FHIR snapshots are separate experiments. The original referral reader scored F1 0.595. The secondary proposal remains review-only. Blank independent review packets are ready. External decisions below remain open.
+
 [25 December verification and remaining external gates](STATUS.md)
 
 Status as of 24 December 2026. Research only. All phases require independent review. This register has no authority to grant access.

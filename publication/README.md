@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Synthetic benchmark, 15-model comparison and methods manuscript](atlas/README.md)
+
 [25 December verification and remaining external gates](STATUS.md)
 
 **Hold submission to Nature and Nature Medicine.** The engineering draft supports a methods discussion. The available evidence cannot establish externally generalizable accuracy, a benefit from model collaboration, or clinical utility. See [publication priorities](ROADMAP.md).
