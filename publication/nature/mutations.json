@@ -1,0 +1,112 @@
+{
+ "wrong_site": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "wrong_patient": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "wrong_episode": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "wrong_action": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "replaced": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "out_of_order": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "same_target_wrong_specimen": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "future_void": {
+  "original": [
+   "A",
+   "B"
+  ],
+  "mutation": [
+   "A"
+  ],
+  "detected": true
+ },
+ "withdrawn": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "pre_index": {
+  "original": [
+   "A"
+  ],
+  "mutation": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "alternative": {
+  "original": [
+   "A",
+   "B"
+  ],
+  "mutation": [
+   "B"
+  ],
+  "detected": true
+ }
+}

@@ -1,0 +1,1019 @@
+{
+ "summary": {
+  "slots": 12,
+  "decisions": 144,
+  "enrolled": 0,
+  "approved": false,
+  "synthetic_only": true
+ },
+ "design": [
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 0
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 1
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 2
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 3
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 4
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 5
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 6
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 7
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 8
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 9
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 10
+  },
+  {
+   "language": "en",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 11
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 0
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 1
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 2
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 3
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 4
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 5
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 6
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 7
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 8
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 9
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 10
+  },
+  {
+   "language": "en",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 11
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 0
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 1
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 2
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 3
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 4
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 5
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 6
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 7
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 8
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 9
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 10
+  },
+  {
+   "language": "en",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 11
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 0
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 1
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 2
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 3
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 4
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 5
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 6
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 7
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 8
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 9
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 10
+  },
+  {
+   "language": "en",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 11
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 0
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 1
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 2
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 3
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 4
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 5
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 6
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 7
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 8
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 9
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 10
+  },
+  {
+   "language": "en",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 11
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 0
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 1
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 2
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 3
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 4
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 5
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 6
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 7
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 8
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 9
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 10
+  },
+  {
+   "language": "en",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 11
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 0
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 1
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 2
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 3
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 4
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 5
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 6
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 1,
+   "arm": "model",
+   "scenario": 7
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 8
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 9
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 10
+  },
+  {
+   "language": "ko",
+   "slot": 0,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 11
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 0
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 1
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 2
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 0,
+   "arm": "unaided",
+   "scenario": 3
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 4
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 5
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 6
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 7
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 8
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 9
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 10
+  },
+  {
+   "language": "ko",
+   "slot": 1,
+   "period": 2,
+   "arm": "model",
+   "scenario": 11
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 0
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 1
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 2
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 0,
+   "arm": "model",
+   "scenario": 3
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 4
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 5
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 6
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 7
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 8
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 9
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 10
+  },
+  {
+   "language": "ko",
+   "slot": 2,
+   "period": 2,
+   "arm": "evidence_view",
+   "scenario": 11
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 0
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 1
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 2
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 0,
+   "arm": "model",
+   "scenario": 3
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 4
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 5
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 6
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 1,
+   "arm": "evidence_view",
+   "scenario": 7
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 8
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 9
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 10
+  },
+  {
+   "language": "ko",
+   "slot": 3,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 11
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 0
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 1
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 2
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 3
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 4
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 5
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 6
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 1,
+   "arm": "unaided",
+   "scenario": 7
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 8
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 9
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 10
+  },
+  {
+   "language": "ko",
+   "slot": 4,
+   "period": 2,
+   "arm": "model",
+   "scenario": 11
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 0
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 1
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 2
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 0,
+   "arm": "evidence_view",
+   "scenario": 3
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 4
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 5
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 6
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 1,
+   "arm": "model",
+   "scenario": 7
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 8
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 9
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 10
+  },
+  {
+   "language": "ko",
+   "slot": 5,
+   "period": 2,
+   "arm": "unaided",
+   "scenario": 11
+  }
+ ]
+}
