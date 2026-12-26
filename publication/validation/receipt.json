@@ -1,0 +1,14 @@
+{
+  "tested_source": "2ffbdb24604a03664d92d77712ff7b29e8dfac07",
+  "selected_tests_passed": 642,
+  "historical_replay_checks": 8,
+  "clinical_results_available": false,
+  "independent_ClinLoopAI_labels": 0,
+  "scale_digest": "0c8302a621a17534e714ba3d536d2314e10c8bfa769002e6c591d661ad1fe4b1",
+  "local_logs": {
+    "validation-suite.log": "8e3de09cd610c8c1c62e3a05d68de6b1df3050a74cb5b7bccf68e1f9a7911d2c",
+    "validation-replay.log": "386887c60b61dac97cbed0c1ccb7dc6374513e33d62bf4e2e2464ea480638c03",
+    "v-scale.json": "dc8ce0f6fd215367f060ac6a29951e7cb87ba86403da4b3328aa508e174812ea",
+    "v-atlas-pins.log": "6f1acf21b19f04013cd1b9ad72d1ccdadb541175987439fa372765e0393c85db"
+  }
+}

@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[External-source and conventional benchmark validation](validation/README.md)
+
 [N01–N10 synthetic study, verification and remaining requirements](nature/README.md)
 
 [Synthetic benchmark, 15-model comparison and methods manuscript](atlas/README.md)
