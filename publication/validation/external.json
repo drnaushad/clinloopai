@@ -1,0 +1,13 @@
+{
+ "attribution": "Joshua Yi Min Tung, Sunil Ravinder Gill, Gerald Gui Ren Sng, Daniel Yan Zheng Lim, Yuhe Ke, Ting Fang Tan, Liyuan Jin, Kabilan Elangovan, Jasmine Chiat Ling Ong, Hairil Rizal Abdullah, Daniel Shu Wei Ting and Tsung Wen Chong. Comparison of the Quality of Discharge Letters Written by Large Language Models and Junior Clinicians: Single-Blinded Study. Journal of Medical Internet Research 2024;26:e57721. Table 1.",
+ "url":"https://www.jmir.org/2024/1/e57721/",
+ "license":"https://creativecommons.org/licenses/by/4.0/",
+ "changes":"Fictional case facts paraphrased, abbreviated and translated by the project. No original notes, case-specific annotations or author endorsements. These adaptations are not independent clinician text.",
+ "cases":[
+ ["A man with prostate enlargement initially chose surveillance after a raised PSA. Urinary retention occurred after a later prostate biopsy.","전립선 비대와 PSA 상승으로 처음에는 경과 관찰을 선택했고 이후 전립선 생검 후 요폐가 발생했다."],
+ ["Behavioral measures did not control overactive bladder symptoms. Several medicines caused side effects.","과민성 방광 증상이 행동 요법으로 조절되지 않았고 여러 약물로 부작용이 발생했다."],
+ ["During a stone evaluation an unexpected pancreatic finding led to a surgical referral.","결석 평가 중 췌장 병변이 우연히 발견되어 외과로 의뢰되었다."],
+ ["After unsuccessful medical treatment for a ureteral stone, endoscopic treatment followed. High blood pressure was noted around the procedure.","요관 결석의 약물 치료 실패 후 내시경 치료를 받았고 시술 전후 고혈압이 관찰되었다."],
+ ["An ECG finding prompted referral to a cardiologist before starting medication for erectile dysfunction.","심전도 이상으로 발기부전 약물 치료 시작 전 심장내과에 의뢰되었다."]
+ ]
+}
