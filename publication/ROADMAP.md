@@ -1,5 +1,7 @@
 # Publication priorities
 
+[26 December N01–N10 checkpoint](nature/README.md) covers 720 local calls and the separate 2,000-trajectory experiment. Independent evaluation and submission remain pending.
+
 [Synthetic extension](atlas/MANUSCRIPT.md) completed locally on 25 December. The scale projection and FHIR snapshots are separate experiments. The original referral reader scored F1 0.595. The secondary proposal remains review-only. Blank independent review packets are ready. External decisions below remain open.
 
 [25 December verification and remaining external gates](STATUS.md)

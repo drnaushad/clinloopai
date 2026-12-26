@@ -1,0 +1,16 @@
+{
+  "source": "1cfad9943cf3135852261e084c4265a91537cf31",
+  "python": "3.11.7",
+  "tests_selected_passed": 636,
+  "historical_checksums": 8,
+  "synthetic_requests": 720,
+  "models": 15,
+  "enrolled": 0,
+  "submission": false,
+  "clinical_use": false,
+  "local_logs": {
+    "n-replay.log": "cb8eb7fc8f5d0bc33965a285364a6090cf63ed95d93cb921c1cf1ac9c1da3a14",
+    "n-infer.log": "b23b7f08b36f34bf2254ce04dff18544c6e5bcda13723f351cc0787adcd51612",
+    "n-tests.log": "49abe6bea70f487e99093992904041de254dc5df9c3ab3e2fcd8b9a6b207dc3b"
+  }
+}
