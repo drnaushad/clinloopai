@@ -1,0 +1,58 @@
+{
+  "scope": "Fictional single-writer research only",
+  "clinical_use": false,
+  "source": "94cd899e7485b84b09f3f4a13b3bd5f3523cba78",
+  "tested_files": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bench.py": "04fc4a7c833f2df4efea9d68d42ed1d22dcb1becbd5dcf90c5e04b2aca38d0e0",
+    "challenge.py": "ca148ef885fdce6ab7590da6e6cd2b077de9bf1f2acf9477b9a465ec1ce1e803",
+    "check.py": "da3a5fba9b60030a6b1c990add4310c5afe24e870cdd832d211587319d158df1",
+    "dev.py": "b2767d7536ffa81f9185040509e7768ef9bac8cc0c5f7af6d17985f8608b1958",
+    "engine.py": "707328bc947363842c33feca933a40014f73d0c62c4d7c14faa7d7ab691f0bcb",
+    "report.py": "140d2721e757274e91ed4989b9e476a427940fbfa0c28a8cfe269647923d9c86",
+    "stress.py": "1af7665b7c161f3f6c3f4836c41ab828909dad07d774e410503be023c7b0fd1b",
+    "test_compact.py": "5d23315282f560ed9c0d3929437dd73a9cd1b2e5e23545e6e205a1b56a707090"
+  },
+  "suite": "684 passed in 41.94s",
+  "ledgers": [
+    "atlas/bilingual.json identical",
+    "atlas/comparison.json identical",
+    "atlas/review.json identical",
+    "atlas/transfer.json identical",
+    "nature/outcomes.json identical",
+    "nature/graph.json identical",
+    "nature/mutations.json identical",
+    "nature/schedule.json identical",
+    "validation/design.json identical",
+    "validation/excerpts.json identical",
+    "indexed/verification.json identical",
+    "indexed/mutations.json identical",
+    "One million event replay and restart identical"
+  ],
+  "replay": [
+    "results.json: OK",
+    "errors.json: OK",
+    "cases_scored.json: OK",
+    "development.json: OK",
+    "responses.jsonl: OK",
+    "metrics.json: OK",
+    "ledger.json: OK",
+    "traces.json: OK"
+  ],
+  "timeline_identical": true,
+  "mutants": 14,
+  "primary_pass": true,
+  "summary": {
+    "histories": 42961,
+    "targets": 147361,
+    "prefixes": 1005979,
+    "full": 5230,
+    "masks": 977123
+  },
+  "limitations": [
+    "full export cost",
+    "dense alternative peak above tables",
+    "traced allocation excludes prebuilt inputs and process RSS",
+    "no clinical inference or independent human validation"
+  ]
+}

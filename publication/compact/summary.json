@@ -1,0 +1,552 @@
+{
+ "initial": {
+  "histories": {
+   "histories": 38865,
+   "targets": 133025,
+   "prefixes": 906991,
+   "full": 4737,
+   "masks": 880936
+  },
+  "mutants": 12,
+  "benchmark_prefixes": 246496,
+  "cells": {
+   "1024": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 4250040,
+      "FrontierGraph": 4710408,
+      "CompactGraph": 4138928
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9738562460588607,
+      0.974534244739311,
+      0.9733953424751223
+     ],
+     "median_ratio": 0.9738562460588607
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 25.284349,
+      "FrontierGraph": 23.372828,
+      "CompactGraph": 23.478051
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9285606285532604,
+      0.9374554801701708,
+      0.9321317490360039
+     ],
+     "median_ratio": 0.9321317490360039
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 21.741181,
+      "FrontierGraph": 20.184504,
+      "CompactGraph": 20.17618
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9266508890136259,
+      0.9344787687795008,
+      0.9280167438926155
+     ],
+     "median_ratio": 0.9280167438926155
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 0.161371,
+      "CompactGraph": 0.736649
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      4.478691958282467,
+      4.660837759294519,
+      4.41308020416477
+     ],
+     "median_ratio": 4.478691958282467
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 4766096,
+      "CompactGraph": 4313584
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.9050011505714505,
+      0.9050560458706665,
+      0.9041670754356349
+     ],
+     "median_ratio": 0.9050011505714505
+    }
+   },
+   "4096": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 17166088,
+      "FrontierGraph": 19042552,
+      "CompactGraph": 16751544
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9758509917926553,
+      0.9758902451798259,
+      0.9759964965703316
+     ],
+     "median_ratio": 0.9758902451798259
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 138.141445,
+      "FrontierGraph": 132.818096,
+      "CompactGraph": 133.824101
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9253953779624117,
+      0.9326407726515383,
+      0.9760007444275526
+     ],
+     "median_ratio": 0.9326407726515383
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 107.069532,
+      "FrontierGraph": 95.698659,
+      "CompactGraph": 98.985328
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9097286145918839,
+      0.9054716331439648,
+      0.9642398302624009
+     ],
+     "median_ratio": 0.9097286145918839
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 0.888716,
+      "CompactGraph": 4.309484
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      5.124183127533924,
+      4.689898272285082,
+      4.849112652410895
+     ],
+     "median_ratio": 4.849112652410895
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 19288448,
+      "CompactGraph": 17488776
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.90624963549625,
+      0.90669689961577,
+      0.9077157016329488
+     ],
+     "median_ratio": 0.90669689961577
+    }
+   },
+   "6144": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 25234360,
+      "FrontierGraph": 28145504,
+      "CompactGraph": 24387552
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9664687418489752,
+      0.9664422636436986,
+      0.9662601832092904
+     ],
+     "median_ratio": 0.9664422636436986
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 262.342721,
+      "FrontierGraph": 266.373141,
+      "CompactGraph": 240.944969
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.918435884485623,
+      0.9693025979566325,
+      0.9316223930365463
+     ],
+     "median_ratio": 0.9316223930365463
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 182.551521,
+      "FrontierGraph": 185.488332,
+      "CompactGraph": 165.084091
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.8926505575376716,
+      0.9234901652608695,
+      0.9184785673891923
+     ],
+     "median_ratio": 0.9184785673891923
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 1.495902,
+      "CompactGraph": 7.759282
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      5.1870256206623155,
+      5.337974723263313,
+      5.0961923558173075
+     ],
+     "median_ratio": 5.1870256206623155
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 28782008,
+      "CompactGraph": 25728976
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.8938192249741996,
+      0.8939256774579453,
+      0.8934264423391304
+     ],
+     "median_ratio": 0.8938192249741996
+    }
+   },
+   "alternatives": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 4549920,
+      "FrontierGraph": 5387968,
+      "CompactGraph": 4576488
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      1.0058392235467877
+     ],
+     "median_ratio": 1.0058392235467877
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 23.260296,
+      "FrontierGraph": 20.643131,
+      "CompactGraph": 19.737096
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.8485315922032979
+     ],
+     "median_ratio": 0.8485315922032979
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 23.56449,
+      "FrontierGraph": 20.718565,
+      "CompactGraph": 20.09851
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.8529151278045908
+     ],
+     "median_ratio": 0.8529151278045908
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 0.085092,
+      "CompactGraph": 1.069277
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      12.566128425703944
+     ],
+     "median_ratio": 12.566128425703944
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 5400304,
+      "CompactGraph": 4827432
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.8939185645845122
+     ],
+     "median_ratio": 0.8939185645845122
+    }
+   },
+   "discordant": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 4549648,
+      "FrontierGraph": 4925960,
+      "CompactGraph": 4445168
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.977035586049734
+     ],
+     "median_ratio": 0.977035586049734
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 2215.149474,
+      "FrontierGraph": 19.621687,
+      "CompactGraph": 18.782178
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.008478966417595348
+     ],
+     "median_ratio": 0.008478966417595348
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 2198.245414,
+      "FrontierGraph": 19.042224,
+      "CompactGraph": 18.239591
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.008297340635325444
+     ],
+     "median_ratio": 0.008297340635325444
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 0.001781,
+      "CompactGraph": 0.00217
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      1.2184166198764739
+     ],
+     "median_ratio": 1.2184166198764739
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 4926336,
+      "CompactGraph": 4445760
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.9024475797022371
+     ],
+     "median_ratio": 0.9024475797022371
+    }
+   }
+  },
+  "clinical_use": false,
+  "primary_pass": true
+ },
+ "adaptive": {
+  "histories": {
+   "histories": 42961,
+   "targets": 147361,
+   "prefixes": 1005979,
+   "full": 5230,
+   "masks": 977123
+  },
+  "mutants": 12,
+  "benchmark_prefixes": 163863,
+  "cells": {
+   "7168": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 29065616,
+      "FrontierGraph": 32925840,
+      "CompactGraph": 28585704
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9834630281277572,
+      0.9834886692234563,
+      0.9836219702369667
+     ],
+     "median_ratio": 0.9834886692234563
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 352.918613,
+      "FrontierGraph": 323.878628,
+      "CompactGraph": 300.077039
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.8502726349545072,
+      0.8574169694109224,
+      0.9087412239347843
+     ],
+     "median_ratio": 0.8574169694109224
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 235.58562,
+      "FrontierGraph": 214.396106,
+      "CompactGraph": 192.049674
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.796160657641676,
+      0.8192733028442059,
+      0.7815586643935698
+     ],
+     "median_ratio": 0.796160657641676
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 1.765945,
+      "CompactGraph": 8.87243
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      5.029266052965717,
+      5.14758974713978,
+      4.75146847721758
+     ],
+     "median_ratio": 5.029266052965717
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 33560600,
+      "CompactGraph": 30110760
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.8978906081671071,
+      0.8972056518655804,
+      0.8973252229100348
+     ],
+     "median_ratio": 0.8973252229100348
+    }
+   },
+   "alternatives": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 5059872,
+      "FrontierGraph": 5957312,
+      "CompactGraph": 5086440
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      1.0052507257100576
+     ],
+     "median_ratio": 1.0052507257100576
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 27.003439,
+      "FrontierGraph": 22.80801,
+      "CompactGraph": 23.117599
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.8560983288091565
+     ],
+     "median_ratio": 0.8560983288091565
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 25.102774,
+      "FrontierGraph": 21.252553,
+      "CompactGraph": 21.304328
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.8486842131471207
+     ],
+     "median_ratio": 0.8486842131471207
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 0.0902,
+      "CompactGraph": 1.145397
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      12.69841463414634
+     ],
+     "median_ratio": 12.69841463414634
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 5970672,
+      "CompactGraph": 5368800
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.8991952664624685
+     ],
+     "median_ratio": 0.8991952664624685
+    }
+   },
+   "discordant": {
+    "peak": {
+     "medians": {
+      "OrderedTables": 5059600,
+      "FrontierGraph": 5464584,
+      "CompactGraph": 4955120
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.9793501462566211
+     ],
+     "median_ratio": 0.9793501462566211
+    },
+    "stream": {
+     "medians": {
+      "OrderedTables": 2768.910419,
+      "FrontierGraph": 21.603683,
+      "CompactGraph": 21.488502
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.007760634599280621
+     ],
+     "median_ratio": 0.007760634599280621
+    },
+    "final": {
+     "medians": {
+      "OrderedTables": 2770.681106,
+      "FrontierGraph": 20.467432,
+      "CompactGraph": 20.621991
+     },
+     "control": "OrderedTables",
+     "ratios": [
+      0.007442931976308067
+     ],
+     "median_ratio": 0.007442931976308067
+    },
+    "export_ms": {
+     "medians": {
+      "FrontierGraph": 0.002625,
+      "CompactGraph": 0.002318
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.8830476190476191
+     ],
+     "median_ratio": 0.8830476190476191
+    },
+    "export_peak": {
+     "medians": {
+      "FrontierGraph": 5464960,
+      "CompactGraph": 4955712
+     },
+     "control": "FrontierGraph",
+     "ratios": [
+      0.9068157863918491
+     ],
+     "median_ratio": 0.9068157863918491
+    }
+   }
+  },
+  "clinical_use": false,
+  "primary_pass": true
+ }
+}
