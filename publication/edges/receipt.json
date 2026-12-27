@@ -1,0 +1,49 @@
+{
+  "baseline": "d2a96af80eba5f0652e037c48595f4291d6a2903",
+  "freeze": "31c66fcd1bd399077d8bb3ebb13f49663f2b166e",
+  "tested_engine": "3b65ddfbab6ec69882c65ca57b5c9afcb141100f",
+  "primary_pass": true,
+  "clinical_use": false,
+  "replay": [
+    "results.json: OK",
+    "errors.json: OK",
+    "cases_scored.json: OK",
+    "development.json: OK",
+    "responses.jsonl: OK",
+    "metrics.json: OK",
+    "ledger.json: OK",
+    "traces.json: OK"
+  ],
+  "ledgers": [
+    "atlas/bilingual.json identical",
+    "atlas/comparison.json identical",
+    "atlas/review.json identical",
+    "atlas/transfer.json identical",
+    "nature/outcomes.json identical",
+    "nature/graph.json identical",
+    "nature/mutations.json identical",
+    "nature/schedule.json identical",
+    "validation/design.json identical",
+    "validation/excerpts.json identical",
+    "indexed/verification.json identical",
+    "indexed/mutations.json identical",
+    "One million event replay and restart identical"
+  ],
+  "suite": "711 passed in 42.55s",
+  "timeline_identical": true,
+  "mutants_detected": 22,
+  "counts": {
+    "histories": 73681,
+    "targets": 254885,
+    "full": 8863,
+    "prefixes": 1747959,
+    "masks": 1697668
+  },
+  "benchmark_updates": 470522,
+  "limits": [
+    "synthetic only",
+    "traced allocations, single writer",
+    "higher dense costs vs DirectTables",
+    "slower dense proof export"
+  ]
+}

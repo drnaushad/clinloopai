@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Dense update and ordered path study](edges/README.md)
+
 [Dense graph memory and exact path verification](factored/README.md)
 
 [Verified evidence paths and dense memory study](witness/README.md)
