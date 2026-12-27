@@ -1,0 +1,50 @@
+{
+  "baseline": "5e45baebe6cf46eea1a1aeb251d1cf0c6c919363",
+  "freeze": "c9b9c0a4e5a6ef7290d8bb7142397d228d362c63",
+  "engine": "8abedbe54adcb167e619c759310419261c56b0b1",
+  "primary_pass": true,
+  "clinical_use": false,
+  "replay": [
+    "results.json: OK",
+    "errors.json: OK",
+    "cases_scored.json: OK",
+    "development.json: OK",
+    "responses.jsonl: OK",
+    "metrics.json: OK",
+    "ledger.json: OK",
+    "traces.json: OK"
+  ],
+  "ledgers": [
+    "atlas/bilingual.json identical",
+    "atlas/comparison.json identical",
+    "atlas/review.json identical",
+    "atlas/transfer.json identical",
+    "nature/outcomes.json identical",
+    "nature/graph.json identical",
+    "nature/mutations.json identical",
+    "nature/schedule.json identical",
+    "validation/design.json identical",
+    "validation/excerpts.json identical",
+    "indexed/verification.json identical",
+    "indexed/mutations.json identical",
+    "One million event replay and restart identical"
+  ],
+  "suite": "700 passed in 42.52s",
+  "timeline_identical": true,
+  "mutants_detected": 18,
+  "permutations": 720,
+  "counts": {
+    "histories": 61393,
+    "targets": 211877,
+    "full": 7398,
+    "prefixes": 1451424,
+    "masks": 1409732
+  },
+  "benchmark_updates": 319946,
+  "limits": [
+    "synthetic structured events",
+    "single writer",
+    "traced allocations only",
+    "residual dense overhead relative to FactoredTables"
+  ]
+}

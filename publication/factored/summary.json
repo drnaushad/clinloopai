@@ -1,0 +1,408 @@
+{
+ "histories": {
+  "histories": 61393,
+  "targets": 211877,
+  "full": 7398,
+  "prefixes": 1451424,
+  "masks": 1409732
+ },
+ "benchmark_updates": 319946,
+ "clinical_use": false,
+ "mixed": {
+  "peak": {
+   "medians": {
+    "PartitionTables": 16919864,
+    "WitnessGraph": 16447400,
+    "FactoredTables": 15448552,
+    "FactoredGraph": 14822832
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.8799315244419191,
+     0.8760609423338155,
+     0.8752575542130896
+    ],
+    "WitnessGraph": [
+     0.9032142999809666,
+     0.901226455245206,
+     0.9008896524758451
+    ],
+    "FactoredTables": [
+     0.9616287372177933,
+     0.9594965275709982,
+     0.958923281944407
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.8760609423338155,
+    "WitnessGraph": 0.901226455245206,
+    "FactoredTables": 0.9594965275709982
+   }
+  },
+  "stream": {
+   "medians": {
+    "PartitionTables": 474.468174,
+    "WitnessGraph": 475.89689999999996,
+    "FactoredTables": 441.73168499999997,
+    "FactoredGraph": 433.576397
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.9237027834874336,
+     0.905213034793297,
+     0.8901935371217101
+    ],
+    "WitnessGraph": [
+     0.9209296656481688,
+     0.8725101450442012,
+     0.9153019085778226
+    ],
+    "FactoredTables": [
+     0.9921578819957187,
+     0.9556798308232016,
+     1.0139567650064751
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.905213034793297,
+    "WitnessGraph": 0.9153019085778226,
+    "FactoredTables": 0.9921578819957187
+   }
+  },
+  "final": {
+   "medians": {
+    "PartitionTables": 262.550929,
+    "WitnessGraph": 263.363714,
+    "FactoredTables": 222.195067,
+    "FactoredGraph": 220.27782150000002
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.8491625635418154,
+     0.8004602852326544,
+     0.7999810124457796
+    ],
+    "WitnessGraph": [
+     0.838164692711204,
+     0.8439886294320169,
+     0.7975121356315623
+    ],
+    "FactoredTables": [
+     1.0058648877531837,
+     0.9545576945987497,
+     0.9452764223608978
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.8004602852326544,
+    "WitnessGraph": 0.838164692711204,
+    "FactoredTables": 0.9545576945987497
+   }
+  },
+  "first_ms": {
+   "medians": {
+    "WitnessGraph": 1.578532,
+    "FactoredGraph": 1.429107
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.8675503569138922,
+     0.8922561213926894,
+     1.1506742225174174
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.8922561213926894
+   }
+  },
+  "ms": {
+   "medians": {
+    "WitnessGraph": 1.465076,
+    "FactoredGraph": 1.415879
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.9463117229998085,
+     0.9664201720593335,
+     1.0049183930652883
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.9664201720593335
+   }
+  },
+  "peak_with_export": {
+   "medians": {
+    "WitnessGraph": 17234520,
+    "FactoredGraph": 15609976
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.9068600470474718,
+     0.9057389471827472,
+     0.9054273649206596
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.9057389471827472
+   }
+  }
+ },
+ "dense": {
+  "peak": {
+   "medians": {
+    "PartitionTables": 6949616,
+    "WitnessGraph": 7032144,
+    "FactoredTables": 6163264,
+    "FactoredGraph": 6141864
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.9581134099669556,
+     0.8837702687457839,
+     0.892977051303435
+    ],
+    "WitnessGraph": [
+     0.865356186761244,
+     0.8733984969591067,
+     0.8701150084607222
+    ],
+    "FactoredTables": [
+     1.097170049062458,
+     0.9965278138337089,
+     1.0153833281270919
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.892977051303435,
+    "WitnessGraph": 0.8701150084607222,
+    "FactoredTables": 1.0153833281270919
+   }
+  },
+  "stream": {
+   "medians": {
+    "PartitionTables": 91.9763615,
+    "WitnessGraph": 88.966477,
+    "FactoredTables": 71.7713815,
+    "FactoredGraph": 69.6549875
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.8368608685714183,
+     0.7573140137751591,
+     0.8451214795156835
+    ],
+    "WitnessGraph": [
+     0.7992263484167278,
+     0.7829352116528118,
+     0.8071213596364331
+    ],
+    "FactoredTables": [
+     1.0598342523297608,
+     0.9705120069341288,
+     1.0858635749983856
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.8368608685714183,
+    "WitnessGraph": 0.7992263484167278,
+    "FactoredTables": 1.0598342523297608
+   }
+  },
+  "final": {
+   "medians": {
+    "PartitionTables": 88.8999195,
+    "WitnessGraph": 86.06226000000001,
+    "FactoredTables": 70.2381505,
+    "FactoredGraph": 69.838716
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.8114902118210046,
+     0.7855880679397017,
+     0.8907766403183025
+    ],
+    "WitnessGraph": [
+     0.7815937749070144,
+     0.8114906115642326,
+     0.8237162359624974
+    ],
+    "FactoredTables": [
+     1.0551812593521521,
+     0.9943131404065089,
+     1.1223866720577296
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.8114902118210046,
+    "WitnessGraph": 0.8114906115642326,
+    "FactoredTables": 1.0551812593521521
+   }
+  },
+  "first_ms": {
+   "medians": {
+    "WitnessGraph": 0.039984,
+    "FactoredGraph": 0.032789
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.9100110642134164,
+     0.9573829531812725,
+     0.7501315458351444
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.9100110642134164
+   }
+  },
+  "ms": {
+   "medians": {
+    "WitnessGraph": 0.031968,
+    "FactoredGraph": 0.030636
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.6585709041967455,
+     1.0955283361659733,
+     0.9583333333333333
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.9583333333333333
+   }
+  },
+  "peak_with_export": {
+   "medians": {
+    "WitnessGraph": 7064728,
+    "FactoredGraph": 6174432
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.8659875710353504,
+     0.8739801447415951,
+     0.8707429405379281
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.8707429405379281
+   }
+  }
+ },
+ "diverse": {
+  "peak": {
+   "medians": {
+    "PartitionTables": 4653136,
+    "WitnessGraph": 5151904,
+    "FactoredTables": 4063392,
+    "FactoredGraph": 4458232
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.9581134099669556
+    ],
+    "WitnessGraph": [
+     0.865356186761244
+    ],
+    "FactoredTables": [
+     1.097170049062458
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.9581134099669556,
+    "WitnessGraph": 0.865356186761244,
+    "FactoredTables": 1.097170049062458
+   }
+  },
+  "stream": {
+   "medians": {
+    "PartitionTables": 60.54048,
+    "WitnessGraph": 62.3402275,
+    "FactoredTables": 47.2605805,
+    "FactoredGraph": 50.655882500000004
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.8367274673078244
+    ],
+    "WitnessGraph": [
+     0.8125713448832057
+    ],
+    "FactoredTables": [
+     1.071842156064926
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.8367274673078244,
+    "WitnessGraph": 0.8125713448832057,
+    "FactoredTables": 1.071842156064926
+   }
+  },
+  "final": {
+   "medians": {
+    "PartitionTables": 59.596098,
+    "WitnessGraph": 62.005016999999995,
+    "FactoredTables": 46.2301975,
+    "FactoredGraph": 48.4725705
+   },
+   "ratios": {
+    "PartitionTables": [
+     0.8133514127049057
+    ],
+    "WitnessGraph": [
+     0.7817523943264141
+    ],
+    "FactoredTables": [
+     1.048504508335704
+    ]
+   },
+   "paired": {
+    "PartitionTables": 0.8133514127049057,
+    "WitnessGraph": 0.7817523943264141,
+    "FactoredTables": 1.048504508335704
+   }
+  },
+  "first_ms": {
+   "medians": {
+    "WitnessGraph": 0.034578,
+    "FactoredGraph": 0.025785
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.745705361790734
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.745705361790734
+   }
+  },
+  "ms": {
+   "medians": {
+    "WitnessGraph": 0.026682,
+    "FactoredGraph": 0.021179
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.7937560902481073
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.7937560902481073
+   }
+  },
+  "peak_with_export": {
+   "medians": {
+    "WitnessGraph": 5176296,
+    "FactoredGraph": 4482608
+   },
+   "ratios": {
+    "WitnessGraph": [
+     0.8659875710353504
+    ]
+   },
+   "paired": {
+    "WitnessGraph": 0.8659875710353504
+   }
+  }
+ },
+ "primary_pass": true
+}

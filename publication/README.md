@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Dense graph memory and exact path verification](factored/README.md)
+
 [Verified evidence paths and dense memory study](witness/README.md)
 
 [Compact hypergraph memory and speed verification](compact/README.md)
