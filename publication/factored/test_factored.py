@@ -136,3 +136,68 @@ def test_revision_permutations():
             assert old.result() == new.result() == tab.result()
             assert old.snapshot() == new.snapshot() and old.paths == new.paths
         assert old.history() == new.history() == tab.history()
+
+
+def test_scalar_validation_equivalence():
+    from .engine import validate, reference_validate
+
+    s = build(0, "intact", 0)
+    base = s["events"][0]
+
+    def decision(fn, row):
+        try:
+            return fn(s["context"], row)
+        except ValueError as e:
+            return str(e)
+
+    cases = [base, dict(base, extra=True)]
+    for key in base:
+        cases.append({k: v for k, v in base.items() if k != key})
+        for value in [
+            None,
+            True,
+            False,
+            -1,
+            0,
+            1,
+            1.0,
+            "",
+            " ",
+            "other",
+            "가",
+            [],
+            ["a", 1],
+            ["a", True],
+            ["a", 0],
+            [1, 1],
+            ("a", 1),
+            ["a", 1, 2],
+            {},
+            999999,
+        ]:
+            cases.append(dict(base, **{key: value}))
+    for row in cases:
+        assert decision(validate, row) == decision(reference_validate, row)
+
+
+def test_neighbour_is_not_removed():
+    # An invalid chain sorts between supported paths. Never pop its neighbour.
+    s = build(0, "intact", 0)
+    a, b, d = [
+        next(r for r in s["events"] if r["key"] == "A" + str(i)) for i in range(3)
+    ]
+    old, new = [cls(s["context"]) for cls in (FrontierGraph, FactoredGraph)]
+    for row in [
+        a,
+        b,
+        dict(d, key="a"),
+        dict(d, key="z"),
+        dict(d, key="m", chain="other"),
+        dict(d, key="m", v=2, valid=False),
+        dict(d, key="z", v=2, episode="other"),
+        dict(d, key="a", v=2, action="other"),
+    ]:
+        for obj in (old, new):
+            obj.add(row)
+        assert new.paths == old.paths and old.history() == new.history()
+    assert not new.result()

@@ -1,7 +1,7 @@
 """Fictional single-writer graph. Each row is owned by one validated partition."""
 
 from bisect import bisect_left, insort
-from publication.nature.graph import validate
+from publication.nature.graph import FIELDS, validate as reference_validate
 from publication.compact.engine import CompactGraph, _link
 from publication.frontier.engine import OrderedTables
 
@@ -9,6 +9,38 @@ from publication.frontier.engine import OrderedTables
 # occurrence and knowledge times are the same integer.
 V, KIND, TARGET, CHAIN, PARENT, DAY = range(6)
 KNOWN = -1
+
+
+def validate(c, r):
+    """Same schema and ordering as nature.graph with direct scalar tests."""
+    if type(r) is not dict:
+        return reference_validate(c, r)
+    if set(r) != FIELDS or type(r["site"]) is not int or type(r["valid"]) is not bool:
+        raise ValueError("invalid event")
+    for k in ("patient", "episode", "action", "chain", "key", "kind"):
+        value = r[k]
+        if type(value) is not str or not value.strip():
+            raise ValueError(k)
+    if r["target"] is not None and type(r["target"]) is not str:
+        raise ValueError("target")
+    v = r["v"]
+    if v is not None and (type(v) is not int or v < 1):
+        raise ValueError("version")
+    day, known = r["day"], r["known"]
+    if type(known) is not int or type(day) is not int or known < day:
+        raise ValueError("time")
+    p = r["parent"]
+    if p is not None and not (
+        type(p) is list
+        and len(p) == 2
+        and type(p[0]) is str
+        and type(p[1]) is int
+        and p[1] > 0
+    ):
+        raise ValueError("parent")
+    return (
+        r["site"] == c["site"] and r["patient"] == c["patient"] and known <= c["cutoff"]
+    )
 
 
 class _Partition:
@@ -163,9 +195,6 @@ class FactoredTables(_Partition, OrderedTables):
 
 
 class FactoredGraph(_Partition, CompactGraph):
-    def __init__(self, c):
-        super().__init__(c)
-        self._many = {}
 
     def _live(self, key):
         r = self._single.get(key)
@@ -203,9 +232,12 @@ class FactoredGraph(_Partition, CompactGraph):
             if old[PARENT]:
                 self._detach(old[PARENT], key)
             if old[KIND] == "reviewed":
-                self._drop(old[TARGET], key)
+                if old[PARENT]:
+                    report = self._live(old[PARENT][0])
+                    if report and report[V] == old[PARENT][1]:
+                        self._drop(old, key, report)
             else:
-                self._notify(old, key)
+                self._notify(old, key, True)
         if new is None or new[TARGET] not in self._targets:
             return
         self._leaves.setdefault(new[TARGET], None)
@@ -219,7 +251,7 @@ class FactoredGraph(_Partition, CompactGraph):
         else:
             self._notify(new, key)
 
-    def _notify(self, r, parent):
+    def _notify(self, r, parent, removing=False):
         children = self._children.get(parent)
         if type(children) is dict:
             children = children.get(r[V])
@@ -230,23 +262,28 @@ class FactoredGraph(_Partition, CompactGraph):
             if not child or child[PARENT][1] != r[V]:
                 continue
             if r[KIND] == "performed" and child[KIND] == "reported":
-                self._notify(child, key)
+                self._notify(child, key, removing)
             elif r[KIND] == "reported" and child[KIND] == "reviewed":
-                self._drop(child[TARGET], key)
-                self._verify(child, key)
+                if removing:
+                    self._drop(child, key, r)
+                else:
+                    self._verify(child, key)
 
-    def _drop(self, t, key):
-        entry = self._leaves[t]
-        if type(entry) is dict:
-            proof = entry.pop(key, None)
-            if proof is None:
-                return
-            paths = self._many[t]
-            paths.pop(bisect_left(paths, proof))
-            if len(paths) == 1:
-                self._leaves[t] = paths[0]
-                del self._many[t]
-        elif entry and entry[2][0] == key:
+    def _drop(self, review, key, report):
+        # Exact immutable references let us find the old proof by binary search.
+        # Key-only removal is unsafe when multiple targets or versions exist.
+        t = review[TARGET]
+        paths = self._leaves[t]
+        if paths is None or not report[PARENT]:
+            return
+        proof = (report[PARENT], review[PARENT], (key, review[V]))
+        if type(paths) is list:
+            i = bisect_left(paths, proof)
+            if i < len(paths) and paths[i] == proof:
+                paths.pop(i)
+                if len(paths) == 1:
+                    self._leaves[t] = paths[0]
+        elif paths == proof:
             self._leaves[t] = None
             self._hit(t, False)
 
@@ -285,21 +322,19 @@ class FactoredGraph(_Partition, CompactGraph):
             self._leaves[t] = proof
             self._hit(t, True)
         elif type(entry) is tuple:
-            self._leaves[t] = {entry[2][0]: entry, leaf: proof}
-            self._many[t] = sorted((entry, proof))
+            self._leaves[t] = sorted((entry, proof))
         else:
-            entry[leaf] = proof
-            insort(self._many[t], proof)
+            insort(entry, proof)
 
     def _proofs(self, t):
         entry = self._leaves.get(t)
         if entry is None:
             return ()
-        return (entry,) if type(entry) is tuple else self._many[t]
+        return (entry,) if type(entry) is tuple else entry
 
     @property
     def paths(self):
         return {
-            t: [] if v is None else [v] if type(v) is tuple else self._many[t].copy()
+            t: [] if v is None else [v] if type(v) is tuple else v.copy()
             for t, v in self._leaves.items()
         }

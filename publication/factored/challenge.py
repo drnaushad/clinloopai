@@ -10,9 +10,12 @@ faults = {
     for name, (before, after) in list(FAULTS.items())[:8]
 }
 faults.update(
-    missing_ancestor_notification=("self._notify(old, key)", "pass"),
-    lost_waiter=("self._notify(child, key)", "pass"),
-    lost_sibling=("self._many[t] = sorted((entry, proof))", "self._many[t] = [entry]"),
+    missing_ancestor_notification=("self._notify(old, key, True)", "pass"),
+    lost_waiter=("self._notify(child, key, removing)", "pass"),
+    lost_sibling=(
+        "self._leaves[t] = sorted((entry, proof))",
+        "self._leaves[t] = [entry]",
+    ),
     stale_list=("self._hit(t, False)", "pass"),
 )
 
