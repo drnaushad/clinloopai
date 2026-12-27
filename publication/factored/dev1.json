@@ -1,0 +1,120 @@
+{
+ "960001": {
+  "peak": {
+   "PartitionTables": 14964264,
+   "WitnessGraph": 14798648,
+   "FactoredTables": 13805584,
+   "FactoredGraph": 13639968
+  },
+  "export": {
+   "WitnessGraph": 1.15006,
+   "FactoredGraph": 0.982662
+  },
+  "stream": {
+   "raw": {
+    "PartitionTables": [
+     373.351827,
+     415.408346,
+     366.756936,
+     350.432132
+    ],
+    "WitnessGraph": [
+     363.41475,
+     363.519013,
+     377.95281,
+     367.425291
+    ],
+    "FactoredTables": [
+     351.69401,
+     343.217364,
+     419.689247,
+     369.091047
+    ],
+    "FactoredGraph": [
+     354.023606,
+     388.412452,
+     380.72615,
+     340.504501
+    ]
+   },
+   "ms": {
+    "PartitionTables": 370.0543815,
+    "WitnessGraph": 365.472152,
+    "FactoredTables": 360.3925285,
+    "FactoredGraph": 367.37487799999997
+   }
+  }
+ },
+ "dense3072": {
+  "peak": {
+   "PartitionTables": 2328040,
+   "WitnessGraph": 2577232,
+   "FactoredTables": 2033288,
+   "FactoredGraph": 2282480
+  },
+  "export": {
+   "WitnessGraph": 0.007341,
+   "FactoredGraph": 0.005692
+  },
+  "stream": null
+ },
+ "dense4096": {
+  "peak": {
+   "PartitionTables": 3345216,
+   "WitnessGraph": 3453792,
+   "FactoredTables": 2952160,
+   "FactoredGraph": 3060736
+  },
+  "export": {
+   "WitnessGraph": 0.009513,
+   "FactoredGraph": 0.007479
+  },
+  "stream": null
+ },
+ "dense5120": {
+  "peak": {
+   "PartitionTables": 3947320,
+   "WitnessGraph": 4119648,
+   "FactoredTables": 3455960,
+   "FactoredGraph": 3628288
+  },
+  "export": {
+   "WitnessGraph": 0.00735,
+   "FactoredGraph": 0.009803
+  },
+  "stream": {
+   "raw": {
+    "PartitionTables": [
+     64.849128,
+     62.558594,
+     63.411582,
+     67.656054
+    ],
+    "WitnessGraph": [
+     55.09021,
+     54.964218,
+     54.514927,
+     55.646825
+    ],
+    "FactoredTables": [
+     64.338577,
+     64.651656,
+     64.203714,
+     64.44049
+    ],
+    "FactoredGraph": [
+     53.686742,
+     53.939054,
+     54.030179,
+     53.796687
+    ]
+   },
+   "ms": {
+    "PartitionTables": 64.130355,
+    "WitnessGraph": 55.027214,
+    "FactoredTables": 64.3895335,
+    "FactoredGraph": 53.867870499999995
+   }
+  }
+ }
+}
