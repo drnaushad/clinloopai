@@ -103,3 +103,36 @@ def test_detached_multi_and_revision_promotion():
             and new.snapshot() == old.snapshot()
         )
     assert new.result() == []
+
+
+def test_revision_permutations():
+    from itertools import permutations
+    from .engine import PartitionTables
+
+    s = build(0, "intact", 0)
+    a, b, d = [
+        next(r for r in s["events"] if r["key"] == "A" + str(i)) for i in range(3)
+    ]
+    # Equal-version conflict, newer valid recovery, duplicates and poison
+    # can occur in any order. Include late, older and changed-type events.
+    for order in permutations(
+        [
+            b,
+            dict(b, valid=False),
+            dict(b, v=2),
+            dict(b, v=3, kind="reviewed"),
+            dict(b, v=None),
+            dict(d, v=2, parent=["A1", 2]),
+        ]
+    ):
+        graphs = [
+            cls(s["context"]) for cls in (FrontierGraph, WitnessGraph, PartitionTables)
+        ]
+        old, new, tab = graphs
+        for row in (a, d, *order):
+            for obj in graphs:
+                obj.add(row)
+                obj.add(row)
+            assert old.result() == new.result() == tab.result()
+            assert old.snapshot() == new.snapshot() and old.paths == new.paths
+        assert old.history() == new.history() == tab.history()

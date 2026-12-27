@@ -1,0 +1,78 @@
+{
+ "totals": {
+  "historical": {
+   "prefixes": 99120,
+   "masks": 96221,
+   "histories": 4096,
+   "targets": 14332,
+   "full": 515,
+   "old_refreshes": 26531,
+   "new_refreshes": 40350
+  },
+  "fresh": {
+   "prefixes": 99720,
+   "masks": 96819,
+   "histories": 4096,
+   "targets": 14340,
+   "full": 516,
+   "old_refreshes": 26490,
+   "new_refreshes": 40647
+  },
+  "n_series": {
+   "prefixes": 14860,
+   "masks": 14700,
+   "histories": 2000,
+   "targets": 4000,
+   "full": 240,
+   "old_refreshes": 4607,
+   "new_refreshes": 6706
+  },
+  "dense": {
+   "prefixes": 224,
+   "masks": 224,
+   "histories": 1,
+   "targets": 1,
+   "full": 1,
+   "old_refreshes": 96,
+   "new_refreshes": 96
+  },
+  "larger": {
+   "prefixes": 296467,
+   "masks": 287810,
+   "histories": 12288,
+   "targets": 43008,
+   "full": 1432,
+   "old_refreshes": 78501,
+   "new_refreshes": 120404
+  },
+  "compact": {
+   "prefixes": 396600,
+   "masks": 385162,
+   "histories": 16384,
+   "targets": 57344,
+   "full": 2033,
+   "old_refreshes": 104823,
+   "new_refreshes": 161067
+  },
+  "confirmation": {
+   "prefixes": 98988,
+   "masks": 96187,
+   "histories": 4096,
+   "targets": 14336,
+   "full": 493,
+   "old_refreshes": 26297,
+   "new_refreshes": 40357
+  },
+  "witness": {
+   "prefixes": 197581,
+   "masks": 191844,
+   "histories": 8192,
+   "targets": 28676,
+   "full": 994,
+   "old_refreshes": 52537,
+   "new_refreshes": 80530
+  }
+ },
+ "digest": "afaa4ff95a8977b1c9840558c4495d0906a46d68db1b7080f7450c3bb9712a1e",
+ "clinical_use": false
+}
