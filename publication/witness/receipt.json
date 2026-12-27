@@ -1,0 +1,57 @@
+{
+  "scope": "synthetic research, single writer",
+  "clinical_use": false,
+  "baseline": "b2faf08e7b7579ef330abc1a3862b318f76953e8",
+  "freeze": "9c9fd2938692fa7a7e54d906aa8ae39ae1604d5d",
+  "engine": "cecdc91551546a2625659ccb4d548a4b71b048ff",
+  "tests": "f9a8658f869ea994a27a08b3549488affbaa08c5",
+  "replay": [
+    "results.json: OK",
+    "errors.json: OK",
+    "cases_scored.json: OK",
+    "development.json: OK",
+    "responses.jsonl: OK",
+    "metrics.json: OK",
+    "ledger.json: OK",
+    "traces.json: OK"
+  ],
+  "ledgers": [
+    "atlas/bilingual.json identical",
+    "atlas/comparison.json identical",
+    "atlas/review.json identical",
+    "atlas/transfer.json identical",
+    "nature/outcomes.json identical",
+    "nature/graph.json identical",
+    "nature/mutations.json identical",
+    "nature/schedule.json identical",
+    "validation/design.json identical",
+    "validation/excerpts.json identical",
+    "indexed/verification.json identical",
+    "indexed/mutations.json identical",
+    "One million event replay and restart identical"
+  ],
+  "timeline_identical": true,
+  "suite": "691 passed in 41.85s",
+  "mutants_detected": 14,
+  "order_permutations": 720,
+  "primary_pass": true,
+  "checks": {
+    "histories": 51153,
+    "targets": 176037,
+    "full": 6224,
+    "prefixes": 1203560,
+    "masks": 1168967
+  },
+  "benchmark_updates": 223191,
+  "dense_peak_ratios_vs_packed_tables": [
+    1.1070674996735328,
+    1.0324817884833382,
+    1.0436759990758118
+  ],
+  "limitations": [
+    "single host",
+    "alternative proofs use extra memory vs packed boolean table",
+    "tracemalloc, not RSS",
+    "generated finite histories only"
+  ]
+}

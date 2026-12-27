@@ -1,0 +1,522 @@
+{
+ "histories": {
+  "histories": 51153,
+  "targets": 176037,
+  "full": 6224,
+  "prefixes": 1203560,
+  "masks": 1168967
+ },
+ "benchmark_updates": 223191,
+ "clinical_use": false,
+ "mixed": {
+  "peak": {
+   "medians": {
+    "OrderedTables": 34575488,
+    "FrontierGraph": 38577808,
+    "CompactGraph": 33880464,
+    "PartitionTables": 14915640,
+    "WitnessGraph": 14727760
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.4264681064930514,
+     0.4239802222088075,
+     0.4259595699704947
+    ],
+    "FrontierGraph": [
+     0.38218085293204945,
+     0.37917218344266834,
+     0.38176767326956473
+    ],
+    "CompactGraph": [
+     0.4351829829319756,
+     0.43269705587678126,
+     0.43469770661936624
+    ],
+    "PartitionTables": [
+     0.9889330949697733,
+     0.9892115613952372,
+     0.9874038257828696
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.4259595699704947,
+    "FrontierGraph": 0.38176767326956473,
+    "CompactGraph": 0.43469770661936624,
+    "PartitionTables": 0.9889330949697733
+   }
+  },
+  "stream": {
+   "medians": {
+    "OrderedTables": 487.73832000000004,
+    "FrontierGraph": 449.309816,
+    "CompactGraph": 437.49642800000004,
+    "PartitionTables": 382.182343,
+    "WitnessGraph": 397.9581355
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.815925505914729,
+     0.7944816578685905,
+     0.8360926263283806
+    ],
+    "FrontierGraph": [
+     0.8857098628354917,
+     0.8118830019240533,
+     0.8856592252459476
+    ],
+    "CompactGraph": [
+     0.9112177544700901,
+     0.8277124047741938,
+     0.8606494095835381
+    ],
+    "PartitionTables": [
+     1.0412781824931143,
+     0.9625070224707061,
+     0.9804276172943271
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.815925505914729,
+    "FrontierGraph": 0.8856592252459476,
+    "CompactGraph": 0.8606494095835381,
+    "PartitionTables": 0.9804276172943271
+   }
+  },
+  "final": {
+   "medians": {
+    "OrderedTables": 361.068179,
+    "FrontierGraph": 323.822893,
+    "CompactGraph": 336.39982599999996,
+    "PartitionTables": 265.2853045,
+    "WitnessGraph": 262.51223300000004
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.7619403225453167,
+     0.7270433903287834,
+     0.756649732637753
+    ],
+    "FrontierGraph": [
+     0.8003588600513181,
+     0.810893286064731,
+     0.8755785887201747
+    ],
+    "CompactGraph": [
+     0.8075091422479512,
+     0.7803578144538044,
+     0.83299053127568
+    ],
+    "PartitionTables": [
+     0.9966021638702187,
+     0.9895468333414603,
+     0.9263526323575482
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.756649732637753,
+    "FrontierGraph": 0.810893286064731,
+    "CompactGraph": 0.8075091422479512,
+    "PartitionTables": 0.9895468333414603
+   }
+  },
+  "first_ms": {
+   "medians": {
+    "FrontierGraph": 3.118608,
+    "CompactGraph": 14.828639,
+    "WitnessGraph": 1.765013
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.41074319860619063,
+     0.6110557153516908,
+     0.5659618009060452
+    ],
+    "CompactGraph": [
+     0.06658284688163223,
+     0.12677310637851447,
+     0.1418973587187044
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.5659618009060452,
+    "CompactGraph": 0.12677310637851447
+   }
+  },
+  "ms": {
+   "medians": {
+    "FrontierGraph": 2.938631,
+    "CompactGraph": 13.78846,
+    "WitnessGraph": 0.990595
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.3370940414090779,
+     0.38230421510979423,
+     0.31036826361413505
+    ],
+    "CompactGraph": [
+     0.07184232321811138,
+     0.08519836055696814,
+     0.0687924962040301
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.3370940414090779,
+    "CompactGraph": 0.07184232321811138
+   }
+  },
+  "peak_with_export": {
+   "medians": {
+    "FrontierGraph": 39075304,
+    "CompactGraph": 35334280,
+    "WitnessGraph": 14747576
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.3780084837719967,
+     0.37741423585597694,
+     0.37778397053524304
+    ],
+    "CompactGraph": [
+     0.41806644489590117,
+     0.41737304396750124,
+     0.4179716669167878
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.37778397053524304,
+    "CompactGraph": 0.4179716669167878
+   }
+  }
+ },
+ "dense": {
+  "peak": {
+   "medians": {
+    "OrderedTables": 9096480,
+    "FrontierGraph": 10425872,
+    "CompactGraph": 9019272,
+    "PartitionTables": 3345136,
+    "WitnessGraph": 3453792
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.38803902674054447,
+     0.3796844493694264,
+     0.36993008801496513
+    ],
+    "FrontierGraph": [
+     0.3329729528597534,
+     0.3312712835914349,
+     0.32514364368788595
+    ],
+    "CompactGraph": [
+     0.3805710869932462,
+     0.3829346758807141,
+     0.3725127225772849
+    ],
+    "PartitionTables": [
+     1.1070674996735328,
+     1.0324817884833382,
+     1.0436759990758118
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.3796844493694264,
+    "FrontierGraph": 0.3312712835914349,
+    "CompactGraph": 0.3805710869932462,
+    "PartitionTables": 1.0436759990758118
+   }
+  },
+  "stream": {
+   "medians": {
+    "OrderedTables": 64.030154,
+    "FrontierGraph": 49.3867815,
+    "CompactGraph": 49.374112,
+    "PartitionTables": 52.313292000000004,
+    "WitnessGraph": 48.761164
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.7615343858145336,
+     0.8487210681515392,
+     0.6186935763059626
+    ],
+    "FrontierGraph": [
+     0.9873322884990997,
+     0.9752481305963677,
+     0.946070099807783
+    ],
+    "CompactGraph": [
+     0.9875856400212323,
+     1.0058652164338697,
+     0.9498972053592075
+    ],
+    "PartitionTables": [
+     0.9320989395964604,
+     1.0249191897684429,
+     0.8346664213550906
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.7615343858145336,
+    "FrontierGraph": 0.9752481305963677,
+    "CompactGraph": 0.9875856400212323,
+    "PartitionTables": 0.9320989395964604
+   }
+  },
+  "final": {
+   "medians": {
+    "OrderedTables": 64.00262599999999,
+    "FrontierGraph": 49.548631,
+    "CompactGraph": 49.897304500000004,
+    "PartitionTables": 52.1660105,
+    "WitnessGraph": 47.865937
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.7478745793961643,
+     0.8709318754014294,
+     0.6817132463314963
+    ],
+    "FrontierGraph": [
+     0.9660395460774689,
+     0.9782435808622146,
+     1.0140710044997434
+    ],
+    "CompactGraph": [
+     0.9592890333384642,
+     1.0059599885524924,
+     0.9895192707999834
+    ],
+    "PartitionTables": [
+     0.9175694392040964,
+     1.037703698865249,
+     0.8799502024744641
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.7478745793961643,
+    "FrontierGraph": 0.9782435808622146,
+    "CompactGraph": 0.9895192707999834,
+    "PartitionTables": 0.9175694392040964
+   }
+  },
+  "first_ms": {
+   "medians": {
+    "FrontierGraph": 0.94871,
+    "CompactGraph": 2.661642,
+    "WitnessGraph": 0.012271
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.013693109905010926,
+     0.012934405666642073,
+     0.010500437309381978
+    ],
+    "CompactGraph": [
+     0.004471101747529646,
+     0.004610311980348973,
+     0.0029112445605236625
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.012934405666642073,
+    "CompactGraph": 0.004471101747529646
+   }
+  },
+  "ms": {
+   "medians": {
+    "FrontierGraph": 0.927717,
+    "CompactGraph": 2.590431,
+    "WitnessGraph": 0.006523
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.00716226370142306,
+     0.00737724974318677,
+     0.005212278699894843
+    ],
+    "CompactGraph": [
+     0.0024473954788350977,
+     0.0026420313839666063,
+     0.00202844361187972
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.00716226370142306,
+    "CompactGraph": 0.0024473954788350977
+   }
+  },
+  "peak_with_export": {
+   "medians": {
+    "FrontierGraph": 10450760,
+    "CompactGraph": 9521312,
+    "WitnessGraph": 3469992
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.33372686741372837,
+     0.3320325028993107,
+     0.3259474017704065
+    ],
+    "CompactGraph": [
+     0.3622612070933861,
+     0.36444473198651617,
+     0.35431912294731766
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.3320325028993107,
+    "CompactGraph": 0.3622612070933861
+   }
+  }
+ },
+ "discordant": {
+  "peak": {
+   "medians": {
+    "OrderedTables": 6641328,
+    "FrontierGraph": 7279776,
+    "CompactGraph": 6640608,
+    "PartitionTables": 2327920,
+    "WitnessGraph": 2328032
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.3505371214913644
+    ],
+    "FrontierGraph": [
+     0.31979445521400657
+    ],
+    "CompactGraph": [
+     0.3505751280605631
+    ],
+    "PartitionTables": [
+     1.000048111618956
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.3505371214913644,
+    "FrontierGraph": 0.31979445521400657,
+    "CompactGraph": 0.3505751280605631,
+    "PartitionTables": 1.000048111618956
+   }
+  },
+  "stream": {
+   "medians": {
+    "OrderedTables": 5098.54887,
+    "FrontierGraph": 32.9653355,
+    "CompactGraph": 34.074966,
+    "PartitionTables": 2786.8128049999996,
+    "WitnessGraph": 30.865989499999998
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.006053877345692678
+    ],
+    "FrontierGraph": [
+     0.9363165589502341
+    ],
+    "CompactGraph": [
+     0.9058259808681832
+    ],
+    "PartitionTables": [
+     0.011075731188195112
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.006053877345692678,
+    "FrontierGraph": 0.9363165589502341,
+    "CompactGraph": 0.9058259808681832,
+    "PartitionTables": 0.011075731188195112
+   }
+  },
+  "final": {
+   "medians": {
+    "OrderedTables": 5097.166273000001,
+    "FrontierGraph": 32.5644155,
+    "CompactGraph": 32.248957000000004,
+    "PartitionTables": 2789.30824,
+    "WitnessGraph": 30.259816999999998
+   },
+   "ratios": {
+    "OrderedTables": [
+     0.005936596018122478
+    ],
+    "FrontierGraph": [
+     0.9292295450535569
+    ],
+    "CompactGraph": [
+     0.9383192454875361
+    ],
+    "PartitionTables": [
+     0.010848502351249642
+    ]
+   },
+   "paired": {
+    "OrderedTables": 0.005936596018122478,
+    "FrontierGraph": 0.9292295450535569,
+    "CompactGraph": 0.9383192454875361,
+    "PartitionTables": 0.010848502351249642
+   }
+  },
+  "first_ms": {
+   "medians": {
+    "FrontierGraph": 0.008669,
+    "CompactGraph": 0.010224,
+    "WitnessGraph": 0.00526
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.6067597185373169
+    ],
+    "CompactGraph": [
+     0.5144757433489827
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.6067597185373169,
+    "CompactGraph": 0.5144757433489827
+   }
+  },
+  "ms": {
+   "medians": {
+    "FrontierGraph": 0.003182,
+    "CompactGraph": 0.002805,
+    "WitnessGraph": 0.002681
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.8425518541797611
+    ],
+    "CompactGraph": [
+     0.9557932263814616
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.8425518541797611,
+    "CompactGraph": 0.9557932263814616
+   }
+  },
+  "peak_with_export": {
+   "medians": {
+    "FrontierGraph": 7280152,
+    "CompactGraph": 6641200,
+    "WitnessGraph": 2328032
+   },
+   "ratios": {
+    "FrontierGraph": [
+     0.31977793870237875
+    ],
+    "CompactGraph": [
+     0.3505438776124797
+    ]
+   },
+   "paired": {
+    "FrontierGraph": 0.31977793870237875,
+    "CompactGraph": 0.3505438776124797
+   }
+  }
+ },
+ "primary_pass": true
+}

@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Verified evidence paths and dense memory study](witness/README.md)
+
 [Compact hypergraph memory and speed verification](compact/README.md)
 
 [27 December larger fictional benchmark and exact-version graph optimization](frontier/README.md)
