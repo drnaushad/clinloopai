@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[27 December indexed graph performance and equivalence study](indexed/README.md)
+
 [External-source and conventional benchmark validation](validation/README.md)
 
 [N01–N10 synthetic study, verification and remaining requirements](nature/README.md)

@@ -1,5 +1,7 @@
 # Publication priorities
 
+[27 December indexed graph performance and equivalence study](indexed/README.md)
+
 [External-source and conventional benchmark validation](validation/README.md)
 
 [26 December N01–N10 checkpoint](nature/README.md) covers 720 local calls and the separate 2,000-trajectory experiment. Independent evaluation and submission remain pending.

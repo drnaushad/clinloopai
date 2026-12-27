@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-27",
+  "source": "43937196f5aeffa832ca051ad57a6e211f002997",
+  "tests_selected_passed": 673,
+  "counts": {
+    "prefixes": 213924,
+    "masks": 207964,
+    "histories": 10193,
+    "targets": 32673,
+    "full": 1272,
+    "leaf_evaluations": 89812
+  },
+  "historical_checksums": 8,
+  "ledger_comparisons": 12,
+  "million_event_restart": true,
+  "mutation_counts": [
+    11,
+    12
+  ],
+  "synthetic_only": true,
+  "clinical_authorization": false,
+  "independent_clinician_outcomes": null,
+  "logs_local": {
+    "hyper-suite.log": "4ceab8f3366e83210676851dd5b4047abe1561e13b383e8a09719da72f4b88b5",
+    "hyper-full.log": "2f9ad139dcd4079106b4d6f2bfc1c9b10778a870ae63d5dac4d9432faad3576d",
+    "hyper-replay.log": "1dd07c8881982efe51fb257fe2d027184541ba99aac22e88605d763e14518461",
+    "hyper-red.log": "ae1e17ac56d978de7bb466cbdfe35d703701c4c89d384c90f983560b4b2df485"
+  }
+}
