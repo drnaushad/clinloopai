@@ -1,0 +1,557 @@
+{
+ "EvidenceGraph": {
+  "seconds": 0.6876799250000001,
+  "functions": [
+   {
+    "name": "run.py:42:cost",
+    "calls": 1,
+    "own": 0.004175707,
+    "cumulative": 0.687678816
+   },
+   {
+    "name": "graph.py:169:snapshot",
+    "calls": 2665,
+    "own": 0.048768508,
+    "cumulative": 0.525467472
+   },
+   {
+    "name": "~:0:<built-in method builtins.sorted>",
+    "calls": 10280,
+    "own": 0.09255474000000001,
+    "cumulative": 0.47684740900000006
+   },
+   {
+    "name": "graph.py:171:<genexpr>",
+    "calls": 137917,
+    "own": 0.194335912,
+    "cumulative": 0.38429266900000003
+   },
+   {
+    "name": "~:0:<built-in method builtins.any>",
+    "calls": 874396,
+    "own": 0.114661786,
+    "cumulative": 0.187131448
+   },
+   {
+    "name": "graph.py:105:add",
+    "calls": 2665,
+    "own": 0.015965004,
+    "cumulative": 0.157228538
+   },
+   {
+    "name": "copy.py:128:deepcopy",
+    "calls": 70642,
+    "own": 0.043352459,
+    "cumulative": 0.07988340000000001
+   },
+   {
+    "name": "graph.py:174:<genexpr>",
+    "calls": 1004174,
+    "own": 0.063973322,
+    "cumulative": 0.077840031
+   },
+   {
+    "name": "copy.py:227:_deepcopy_dict",
+    "calls": 2482,
+    "own": 0.013814599,
+    "cumulative": 0.074270496
+   },
+   {
+    "name": "__init__.py:183:dumps",
+    "calls": 2516,
+    "own": 0.0031170750000000004,
+    "cumulative": 0.021572344
+   },
+   {
+    "name": "graph.py:18:validate",
+    "calls": 2665,
+    "own": 0.011868057000000001,
+    "cumulative": 0.018086546000000002
+   },
+   {
+    "name": "encoder.py:183:encode",
+    "calls": 2516,
+    "own": 0.0033040770000000003,
+    "cumulative": 0.017722773
+   },
+   {
+    "name": "~:0:<method 'isdisjoint' of 'frozenset' objects>",
+    "calls": 135252,
+    "own": 0.013866709000000001,
+    "cumulative": 0.013866709000000001
+   },
+   {
+    "name": "encoder.py:205:iterencode",
+    "calls": 2516,
+    "own": 0.013573734,
+    "cumulative": 0.013573734
+   },
+   {
+    "name": "graph.py:42:latest",
+    "calls": 2806,
+    "own": 0.0039522690000000004,
+    "cumulative": 0.010907778
+   },
+   {
+    "name": "~:0:<method 'get' of 'dict' objects>",
+    "calls": 145087,
+    "own": 0.009449894,
+    "cumulative": 0.009449894
+   },
+   {
+    "name": "graph.py:139:_paths",
+    "calls": 2285,
+    "own": 0.0068771660000000005,
+    "cumulative": 0.008274153000000001
+   },
+   {
+    "name": "~:0:<built-in method builtins.all>",
+    "calls": 7559,
+    "own": 0.003101453,
+    "cumulative": 0.006604675000000001
+   },
+   {
+    "name": "copy.py:201:_deepcopy_list",
+    "calls": 1629,
+    "own": 0.0020359930000000003,
+    "cumulative": 0.005520023000000001
+   },
+   {
+    "name": "~:0:<built-in method builtins.id>",
+    "calls": 81346,
+    "own": 0.004984877,
+    "cumulative": 0.004984877
+   },
+   {
+    "name": "copy.py:182:_deepcopy_atomic",
+    "calls": 66531,
+    "own": 0.0035858540000000003,
+    "cumulative": 0.0035858540000000003
+   },
+   {
+    "name": "copy.py:243:_keep_alive",
+    "calls": 4111,
+    "own": 0.002405029,
+    "cumulative": 0.003021765
+   },
+   {
+    "name": "~:0:<built-in method builtins.max>",
+    "calls": 2740,
+    "own": 0.001157983,
+    "cumulative": 0.0017961490000000001
+   },
+   {
+    "name": "graph.py:28:<genexpr>",
+    "calls": 7995,
+    "own": 0.0013551630000000002,
+    "cumulative": 0.0013551630000000002
+   },
+   {
+    "name": "graph.py:47:<genexpr>",
+    "calls": 5527,
+    "own": 0.0012289520000000002,
+    "cumulative": 0.0012289520000000002
+   },
+   {
+    "name": "graph.py:39:<genexpr>",
+    "calls": 7951,
+    "own": 0.0011680940000000002,
+    "cumulative": 0.0011680940000000002
+   },
+   {
+    "name": "graph.py:132:<genexpr>",
+    "calls": 6419,
+    "own": 0.001125514,
+    "cumulative": 0.001125514
+   },
+   {
+    "name": "~:0:<method 'append' of 'list' objects>",
+    "calls": 12582,
+    "own": 0.001088896,
+    "cumulative": 0.001088896
+   },
+   {
+    "name": "~:0:<method 'strip' of 'str' objects>",
+    "calls": 16377,
+    "own": 0.001083102,
+    "cumulative": 0.001083102
+   },
+   {
+    "name": "graph.py:43:<genexpr>",
+    "calls": 5988,
+    "own": 0.000992344,
+    "cumulative": 0.000992344
+   }
+  ]
+ },
+ "Cached": {
+  "seconds": 0.15084211199999997,
+  "functions": [
+   {
+    "name": "run.py:42:cost",
+    "calls": 1,
+    "own": 0.002551668,
+    "cumulative": 0.15084155200000002
+   },
+   {
+    "name": "graph.py:105:add",
+    "calls": 2665,
+    "own": 0.013523301000000001,
+    "cumulative": 0.140456077
+   },
+   {
+    "name": "copy.py:128:deepcopy",
+    "calls": 70642,
+    "own": 0.040994997000000005,
+    "cumulative": 0.07484536500000001
+   },
+   {
+    "name": "copy.py:227:_deepcopy_dict",
+    "calls": 2482,
+    "own": 0.012481091000000001,
+    "cumulative": 0.070003783
+   },
+   {
+    "name": "__init__.py:183:dumps",
+    "calls": 2516,
+    "own": 0.002538114,
+    "cumulative": 0.016005966
+   },
+   {
+    "name": "graph.py:18:validate",
+    "calls": 2665,
+    "own": 0.009130387,
+    "cumulative": 0.014783078000000002
+   },
+   {
+    "name": "encoder.py:183:encode",
+    "calls": 2516,
+    "own": 0.002719594,
+    "cumulative": 0.012816352000000001
+   },
+   {
+    "name": "graph.py:42:latest",
+    "calls": 2806,
+    "own": 0.0035222860000000003,
+    "cumulative": 0.009804057000000001
+   },
+   {
+    "name": "encoder.py:205:iterencode",
+    "calls": 2516,
+    "own": 0.009330974,
+    "cumulative": 0.009330974
+   },
+   {
+    "name": "extension.py:17:_paths",
+    "calls": 2285,
+    "own": 0.0017299370000000002,
+    "cumulative": 0.009178367
+   },
+   {
+    "name": "~:0:<method 'get' of 'dict' objects>",
+    "calls": 145087,
+    "own": 0.008639932000000001,
+    "cumulative": 0.008639932000000001
+   },
+   {
+    "name": "graph.py:139:_paths",
+    "calls": 2285,
+    "own": 0.005948785000000001,
+    "cumulative": 0.007229874000000001
+   },
+   {
+    "name": "extension.py:25:result",
+    "calls": 2665,
+    "own": 0.000749353,
+    "cumulative": 0.007073858000000001
+   },
+   {
+    "name": "~:0:<built-in method builtins.sorted>",
+    "calls": 4950,
+    "own": 0.006691871,
+    "cumulative": 0.006691871
+   },
+   {
+    "name": "~:0:<built-in method builtins.all>",
+    "calls": 7559,
+    "own": 0.003007318,
+    "cumulative": 0.006039478
+   },
+   {
+    "name": "copy.py:201:_deepcopy_list",
+    "calls": 1629,
+    "own": 0.0025132,
+    "cumulative": 0.0058125270000000005
+   },
+   {
+    "name": "~:0:<built-in method builtins.id>",
+    "calls": 81346,
+    "own": 0.004516605,
+    "cumulative": 0.004516605
+   },
+   {
+    "name": "~:0:<built-in method builtins.any>",
+    "calls": 5474,
+    "own": 0.002376701,
+    "cumulative": 0.004459304
+   },
+   {
+    "name": "copy.py:182:_deepcopy_atomic",
+    "calls": 66531,
+    "own": 0.003385391,
+    "cumulative": 0.003385391
+   },
+   {
+    "name": "copy.py:243:_keep_alive",
+    "calls": 4111,
+    "own": 0.0020130910000000003,
+    "cumulative": 0.0025687640000000003
+   },
+   {
+    "name": "~:0:<built-in method builtins.max>",
+    "calls": 2740,
+    "own": 0.001086743,
+    "cumulative": 0.001691447
+   },
+   {
+    "name": "graph.py:28:<genexpr>",
+    "calls": 7995,
+    "own": 0.001223581,
+    "cumulative": 0.001223581
+   },
+   {
+    "name": "graph.py:47:<genexpr>",
+    "calls": 5527,
+    "own": 0.001042636,
+    "cumulative": 0.001042636
+   },
+   {
+    "name": "graph.py:132:<genexpr>",
+    "calls": 6419,
+    "own": 0.001007495,
+    "cumulative": 0.001007495
+   },
+   {
+    "name": "graph.py:39:<genexpr>",
+    "calls": 7951,
+    "own": 0.001002801,
+    "cumulative": 0.001002801
+   },
+   {
+    "name": "~:0:<method 'append' of 'list' objects>",
+    "calls": 12582,
+    "own": 0.001000196,
+    "cumulative": 0.001000196
+   },
+   {
+    "name": "~:0:<method 'strip' of 'str' objects>",
+    "calls": 16377,
+    "own": 0.000962362,
+    "cumulative": 0.000962362
+   },
+   {
+    "name": "graph.py:43:<genexpr>",
+    "calls": 5988,
+    "own": 0.0008258240000000001,
+    "cumulative": 0.0008258240000000001
+   },
+   {
+    "name": "encoder.py:105:__init__",
+    "calls": 2516,
+    "own": 0.0006515000000000001,
+    "cumulative": 0.0006515000000000001
+   },
+   {
+    "name": "graph.py:46:<listcomp>",
+    "calls": 2740,
+    "own": 0.00063031,
+    "cumulative": 0.00063031
+   }
+  ]
+ },
+ "Tables": {
+  "seconds": 0.11889022600000003,
+  "functions": [
+   {
+    "name": "run.py:42:cost",
+    "calls": 1,
+    "own": 0.0020954380000000002,
+    "cumulative": 0.11888965800000001
+   },
+   {
+    "name": "compare.py:59:add",
+    "calls": 2665,
+    "own": 0.007246645,
+    "cumulative": 0.109586812
+   },
+   {
+    "name": "copy.py:128:deepcopy",
+    "calls": 70642,
+    "own": 0.040404977,
+    "cumulative": 0.072563229
+   },
+   {
+    "name": "copy.py:227:_deepcopy_dict",
+    "calls": 2482,
+    "own": 0.012073779000000001,
+    "cumulative": 0.068170058
+   },
+   {
+    "name": "graph.py:18:validate",
+    "calls": 2665,
+    "own": 0.008184778,
+    "cumulative": 0.013623511000000001
+   },
+   {
+    "name": "~:0:<built-in method builtins.any>",
+    "calls": 10446,
+    "own": 0.0038486,
+    "cumulative": 0.011426684000000001
+   },
+   {
+    "name": "~:0:<method 'get' of 'dict' objects>",
+    "calls": 144772,
+    "own": 0.00839369,
+    "cumulative": 0.00839369
+   },
+   {
+    "name": "compare.py:9:select",
+    "calls": 2806,
+    "own": 0.0020670740000000003,
+    "cumulative": 0.007345403
+   },
+   {
+    "name": "compare.py:84:result",
+    "calls": 2665,
+    "own": 0.0006480710000000001,
+    "cumulative": 0.0065673960000000005
+   },
+   {
+    "name": "~:0:<built-in method builtins.sorted>",
+    "calls": 2665,
+    "own": 0.0059193250000000005,
+    "cumulative": 0.0059193250000000005
+   },
+   {
+    "name": "copy.py:201:_deepcopy_list",
+    "calls": 1629,
+    "own": 0.0019649430000000002,
+    "cumulative": 0.005218929000000001
+   },
+   {
+    "name": "compare.py:29:complete",
+    "calls": 2635,
+    "own": 0.002389402,
+    "cumulative": 0.0046821350000000005
+   },
+   {
+    "name": "~:0:<built-in method builtins.id>",
+    "calls": 81346,
+    "own": 0.004290704,
+    "cumulative": 0.004290704
+   },
+   {
+    "name": "compare.py:18:eligible",
+    "calls": 4962,
+    "own": 0.003295108,
+    "cumulative": 0.003295108
+   },
+   {
+    "name": "copy.py:182:_deepcopy_atomic",
+    "calls": 66531,
+    "own": 0.003278801,
+    "cumulative": 0.003278801
+   },
+   {
+    "name": "copy.py:243:_keep_alive",
+    "calls": 4111,
+    "own": 0.0018245330000000001,
+    "cumulative": 0.002335003
+   },
+   {
+    "name": "compare.py:30:prior",
+    "calls": 4810,
+    "own": 0.0017014670000000001,
+    "cumulative": 0.002003748
+   },
+   {
+    "name": "~:0:<built-in method builtins.all>",
+    "calls": 2665,
+    "own": 0.0010449180000000001,
+    "cumulative": 0.0019761880000000002
+   },
+   {
+    "name": "~:0:<built-in method builtins.max>",
+    "calls": 2740,
+    "own": 0.00114644,
+    "cumulative": 0.001451101
+   },
+   {
+    "name": "graph.py:28:<genexpr>",
+    "calls": 7995,
+    "own": 0.001179286,
+    "cumulative": 0.001179286
+   },
+   {
+    "name": "compare.py:13:<genexpr>",
+    "calls": 5841,
+    "own": 0.0010411390000000002,
+    "cumulative": 0.0010411390000000002
+   },
+   {
+    "name": "graph.py:39:<genexpr>",
+    "calls": 7951,
+    "own": 0.000938089,
+    "cumulative": 0.000938089
+   },
+   {
+    "name": "~:0:<method 'strip' of 'str' objects>",
+    "calls": 15990,
+    "own": 0.000923491,
+    "cumulative": 0.000923491
+   },
+   {
+    "name": "~:0:<method 'append' of 'list' objects>",
+    "calls": 10415,
+    "own": 0.0008217900000000001,
+    "cumulative": 0.0008217900000000001
+   },
+   {
+    "name": "compare.py:10:<genexpr>",
+    "calls": 5988,
+    "own": 0.0007272870000000001,
+    "cumulative": 0.0007272870000000001
+   },
+   {
+    "name": "compare.py:53:__init__",
+    "calls": 1,
+    "own": 3.0490000000000004e-06,
+    "cumulative": 0.000404383
+   },
+   {
+    "name": "compare.py:12:<lambda>",
+    "calls": 3101,
+    "own": 0.000304661,
+    "cumulative": 0.000304661
+   },
+   {
+    "name": "~:0:<method 'values' of 'dict' objects>",
+    "calls": 2235,
+    "own": 0.000288985,
+    "cumulative": 0.000288985
+   },
+   {
+    "name": "~:0:<method 'add' of 'set' objects>",
+    "calls": 2796,
+    "own": 0.000255691,
+    "cumulative": 0.000255691
+   },
+   {
+    "name": "~:0:<method 'items' of 'dict' objects>",
+    "calls": 2482,
+    "own": 0.00023160000000000002,
+    "cumulative": 0.00023160000000000002
+   }
+  ]
+ }
+}
