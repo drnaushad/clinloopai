@@ -1,0 +1,38 @@
+{
+ "counts": {
+  "historical": {
+   "prefixes": 99120,
+   "masks": 96221,
+   "histories": 4096,
+   "targets": 14332,
+   "full": 515,
+   "leaf_evaluations": 41337
+  },
+  "fresh": {
+   "prefixes": 99720,
+   "masks": 96819,
+   "histories": 4096,
+   "targets": 14340,
+   "full": 516,
+   "leaf_evaluations": 41633
+  },
+  "n_series": {
+   "prefixes": 14860,
+   "masks": 14700,
+   "histories": 2000,
+   "targets": 4000,
+   "full": 240,
+   "leaf_evaluations": 6746
+  },
+  "dense": {
+   "prefixes": 224,
+   "masks": 224,
+   "histories": 1,
+   "targets": 1,
+   "full": 1,
+   "leaf_evaluations": 96
+  }
+ },
+ "sha256": "ea83439bceec1a8de4ec86a93c73bdba5fd6d3e254ef236c6319580b56b92851",
+ "clinical_use": false
+}

@@ -1,0 +1,3 @@
+# Exploratory memory and topology follow-up
+
+The first version retains a separate dictionary and list for every logical event, including events with just one version. Preserve the original code and timings at the first implementation commit. Replace allocation for singleton keys with a single owned row, promoting only on a distinct second entry. Apply identically to both matched arms. Re-run the entire equivalence audit. Require lower peak Python heap than the original graph on a 384-target stream. Measure alternate seeds 154000+n, the same high fan-in workload, and equally sized high fan-in with no successful chains (all review rows have a different chain). No claim of a universal advantage. Same timing protocol.

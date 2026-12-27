@@ -1,0 +1,158 @@
+{
+ "revision": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "chain": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "time": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "target": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "episode": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "action": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "validity": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "ancestor": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "collision": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "unknown": {
+  "expected": [
+   "A"
+  ],
+  "original": [
+   "A"
+  ],
+  "altered": [
+   "A",
+   "B"
+  ],
+  "detected": true
+ },
+ "projection": {
+  "expected": [
+   "A",
+   "B"
+  ],
+  "original": [
+   "A",
+   "B"
+  ],
+  "altered": [],
+  "detected": true
+ },
+ "mask": {
+  "expected": [
+   "A",
+   "B"
+  ],
+  "original": [
+   "A",
+   "B"
+  ],
+  "altered": [
+   "A"
+  ],
+  "detected": true
+ }
+}
