@@ -228,6 +228,56 @@ class DirectTables(_Partition, OrderedTables):
         return False
 
 
+class _Blocks:
+    """Upper fences select one small sorted run. Reads concatenate runs."""
+
+    __slots__ = ("runs", "ends")
+
+    def __init__(self, paths):
+        self.runs = [paths]
+        self.ends = [paths[-1]]
+
+    def add(self, path):
+        pos = bisect_left(self.ends, path)
+        if pos == len(self.ends):
+            pos -= 1
+            self.ends[pos] = path
+            run = self.runs[pos]
+            run.append(path)
+        else:
+            run = self.runs[pos]
+            insort(run, path)
+        if len(run) > 512:
+            left = run[:256]
+            del run[:256]
+            self.runs.insert(pos, left)
+            self.ends.insert(pos, left[-1])
+
+    def discard(self, path):
+        pos = bisect_left(self.ends, path)
+        if pos == len(self.ends):
+            return
+        run = self.runs[pos]
+        i = bisect_left(run, path)
+        if i < len(run) and run[i] == path:
+            run.pop(i)
+            if not run:
+                self.runs.pop(pos)
+                self.ends.pop(pos)
+            else:
+                self.ends[pos] = run[-1]
+
+    def copy(self):
+        out = []
+        for run in self.runs:
+            out.extend(run)
+        return out
+
+    def __iter__(self):
+        for run in self.runs:
+            yield from run
+
+
 class DirectGraph(_Partition, CompactGraph):
 
     def _live(self, key):
@@ -272,7 +322,8 @@ class DirectGraph(_Partition, CompactGraph):
                 self._notify(old, key, True)
         if new is None or new[TARGET] not in self._targets:
             return
-        self._leaves.setdefault(new[TARGET], None)
+        if new[TARGET] not in self._leaves:
+            self._leaves[new[TARGET]] = None
         if not self._eligible(new):
             return
         if new[PARENT] is not None:
@@ -280,7 +331,7 @@ class DirectGraph(_Partition, CompactGraph):
         if new[KIND] == "reviewed":
             if new[PARENT] is not None:
                 self._verify(new, key)
-        else:
+        elif key in self._children:
             self._notify(new, key)
 
     def _notify(self, r, parent, removing=False):
@@ -319,6 +370,11 @@ class DirectGraph(_Partition, CompactGraph):
                 paths.pop(i)
                 if len(paths) == 1:
                     self._leaves[t] = paths[0]
+        elif type(paths) is _Blocks:
+            paths.discard(proof)
+            if len(paths.runs) == 1 and len(paths.runs[0]) <= 256:
+                remaining = paths.runs[0]
+                self._leaves[t] = remaining[0] if len(remaining) == 1 else remaining
         elif paths == proof:
             self._leaves[t] = None
             self._hit(t, False)
@@ -363,8 +419,12 @@ class DirectGraph(_Partition, CompactGraph):
             self._hit(t, True)
         elif type(entry) is tuple:
             self._leaves[t] = sorted((entry, proof))
-        else:
+        elif type(entry) is list:
             insort(entry, proof)
+            if len(entry) == 512:
+                self._leaves[t] = _Blocks(entry)
+        else:
+            entry.add(proof)
 
     def _proofs(self, t):
         entry = self._leaves.get(t)
