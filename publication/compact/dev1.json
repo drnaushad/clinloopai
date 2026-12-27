@@ -1,0 +1,104 @@
+{
+ "OrderedTables": {
+  "peak": 12541976,
+  "allocations": {
+   "indexed/engine.py:60": 9116672,
+   "indexed/engine.py:62": 928440,
+   "indexed/engine.py:120": 803104,
+   "indexed/engine.py:78": 620008,
+   "indexed/engine.py:68": 415088,
+   "indexed/engine.py:14": 131288,
+   "frontier/engine.py:17": 131072,
+   "indexed/engine.py:84": 121688,
+   "indexed/engine.py:87": 88416,
+   "indexed/engine.py:79": 52024,
+   "indexed/engine.py:80": 51904,
+   "indexed/engine.py:91": 32768,
+   "/opt/anaconda3/lib/python3.11/copy.py:206": 25984,
+   "frontier/engine.py:18": 11232,
+   "/opt/anaconda3/lib/python3.11/copy.py:231": 328,
+   "compact/dev.py:13": 312,
+   "indexed/engine.py:19": 216,
+   "indexed/engine.py:18": 216
+  }
+ },
+ "FrontierGraph": {
+  "peak": 13936872,
+  "allocations": {
+   "indexed/engine.py:60": 9116672,
+   "indexed/engine.py:62": 923960,
+   "indexed/engine.py:78": 614888,
+   "frontier/engine.py:57": 567280,
+   "frontier/engine.py:129": 538208,
+   "indexed/engine.py:68": 415088,
+   "frontier/engine.py:55": 415088,
+   "frontier/engine.py:52": 300400,
+   "frontier/engine.py:60": 294928,
+   "indexed/engine.py:14": 131288,
+   "frontier/engine.py:17": 131072,
+   "indexed/engine.py:84": 121688,
+   "indexed/engine.py:87": 88416,
+   "indexed/engine.py:80": 51904,
+   "indexed/engine.py:79": 51904,
+   "frontier/engine.py:130": 51904,
+   "indexed/engine.py:91": 32768,
+   "/opt/anaconda3/lib/python3.11/copy.py:206": 25984
+  }
+ },
+ "CompactGraph": {
+  "peak": 12134168,
+  "allocations": {
+   "indexed/engine.py:60": 9116672,
+   "indexed/engine.py:62": 923960,
+   "indexed/engine.py:78": 614888,
+   "indexed/engine.py:68": 415088,
+   "compact/engine.py:10": 207552,
+   "indexed/engine.py:14": 131288,
+   "frontier/engine.py:17": 131072,
+   "indexed/engine.py:84": 121688,
+   "compact/engine.py:57": 103792,
+   "indexed/engine.py:87": 88416,
+   "indexed/engine.py:80": 51904,
+   "indexed/engine.py:79": 51904,
+   "compact/engine.py:13": 50976,
+   "indexed/engine.py:91": 32768,
+   "compact/engine.py:15": 32768,
+   "/opt/anaconda3/lib/python3.11/copy.py:206": 25984,
+   "frontier/engine.py:18": 11232,
+   "/opt/anaconda3/lib/python3.11/copy.py:231": 328
+  }
+ },
+ "stream": {
+  "raw": {
+   "OrderedTables": [
+    95.899233,
+    103.490663,
+    103.165484,
+    108.628572,
+    105.956474,
+    101.16205
+   ],
+   "FrontierGraph": [
+    92.345416,
+    95.991165,
+    96.016211,
+    95.481966,
+    97.893156,
+    111.202403
+   ],
+   "CompactGraph": [
+    88.533344,
+    92.499256,
+    96.506406,
+    95.879726,
+    97.020854,
+    99.449001
+   ]
+  },
+  "ms": {
+   "OrderedTables": 103.3280735,
+   "FrontierGraph": 96.003688,
+   "CompactGraph": 96.193066
+  }
+ }
+}
