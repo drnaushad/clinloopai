@@ -1,0 +1,13 @@
+family,full,received,scoped,affected
+intact,1,1,1,0
+duplicate,1,1,1,0
+lost_fact,1,0,0,1
+lost_void,0,1,0,1
+lost_conflict,0,1,0,1
+lost_unknown,0,1,0,1
+lost_reassignment,0,1,0,1
+lost_late_correction,0,1,0,1
+same_count_substitution,0,1,0,1
+added_conflict,1,0,0,1
+lost_stale,1,1,0,1
+retained_void,0,0,0,0
