@@ -1,0 +1,51 @@
+{
+ "totals": {
+  "historical": {
+   "prefixes": 99120,
+   "masks": 96221,
+   "histories": 4096,
+   "targets": 14332,
+   "full": 515,
+   "old_refreshes": 26531,
+   "new_refreshes": 42834
+  },
+  "fresh": {
+   "prefixes": 496320,
+   "masks": 481981,
+   "histories": 20480,
+   "targets": 71684,
+   "full": 2549,
+   "old_refreshes": 131313,
+   "new_refreshes": 214117
+  },
+  "n_series": {
+   "prefixes": 14860,
+   "masks": 14700,
+   "histories": 2000,
+   "targets": 4000,
+   "full": 240,
+   "old_refreshes": 4607,
+   "new_refreshes": 6835
+  },
+  "dense": {
+   "prefixes": 224,
+   "masks": 224,
+   "histories": 1,
+   "targets": 1,
+   "full": 1,
+   "old_refreshes": 96,
+   "new_refreshes": 96
+  },
+  "larger": {
+   "prefixes": 296467,
+   "masks": 287810,
+   "histories": 12288,
+   "targets": 43008,
+   "full": 1432,
+   "old_refreshes": 78501,
+   "new_refreshes": 127951
+  }
+ },
+ "digest": "0d1c0140b13ac1653bbc7becb1a8caad70c1026ebc351d3b033faa9d718e9e28",
+ "clinical_use": false
+}
