@@ -1,0 +1,122 @@
+[
+ {
+  "peak": {
+   "OrderedTables": 5060040,
+   "FrontierGraph": 5957448,
+   "CompactGraph": 5086584,
+   "PartitionTables": 3419536,
+   "WitnessGraph": 3590656
+  },
+  "export": {
+   "FrontierGraph": 0.129942,
+   "CompactGraph": 1.410986,
+   "WitnessGraph": 0.017392
+  },
+  "stream": {
+   "raw": {
+    "OrderedTables": [
+     26.792085,
+     26.660672,
+     26.329031,
+     27.566903,
+     27.943427
+    ],
+    "FrontierGraph": [
+     22.855637,
+     22.850326,
+     22.906686,
+     23.787438,
+     23.450641
+    ],
+    "CompactGraph": [
+     23.130872,
+     23.024437,
+     22.886455,
+     23.193752,
+     23.620115
+    ],
+    "PartitionTables": [
+     27.639515,
+     27.902489,
+     27.629793,
+     28.57766,
+     28.548511
+    ],
+    "WitnessGraph": [
+     26.969656,
+     26.188172,
+     25.592575,
+     26.490275,
+     26.748841
+    ]
+   },
+   "ms": {
+    "OrderedTables": 26.792085,
+    "FrontierGraph": 22.906686,
+    "CompactGraph": 23.130872,
+    "PartitionTables": 27.902489,
+    "WitnessGraph": 26.490275
+   }
+  }
+ },
+ {
+  "peak": {
+   "OrderedTables": 12541888,
+   "FrontierGraph": 13936776,
+   "CompactGraph": 12122840,
+   "PartitionTables": 8563096,
+   "WitnessGraph": 8347704
+  },
+  "export": {
+   "FrontierGraph": 0.743571,
+   "CompactGraph": 3.294819,
+   "WitnessGraph": 0.393165
+  },
+  "stream": {
+   "raw": {
+    "OrderedTables": [
+     104.678687,
+     92.176371,
+     100.885847,
+     89.792122,
+     90.384378
+    ],
+    "FrontierGraph": [
+     98.747803,
+     97.239122,
+     92.842614,
+     84.561057,
+     85.04115
+    ],
+    "CompactGraph": [
+     85.294711,
+     92.872422,
+     100.656224,
+     87.587205,
+     84.440889
+    ],
+    "PartitionTables": [
+     93.06968,
+     102.083837,
+     101.709881,
+     94.347268,
+     92.487073
+    ],
+    "WitnessGraph": [
+     85.893297,
+     95.899156,
+     94.323159,
+     86.824333,
+     88.520445
+    ]
+   },
+   "ms": {
+    "OrderedTables": 92.176371,
+    "FrontierGraph": 92.842614,
+    "CompactGraph": 87.587205,
+    "PartitionTables": 94.347268,
+    "WitnessGraph": 88.520445
+   }
+  }
+ }
+]
