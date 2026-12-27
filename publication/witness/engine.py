@@ -1,6 +1,5 @@
 """Fictional single-writer graph. Each row is owned by one validated partition."""
 
-from bisect import bisect_left, insort
 from publication.nature.graph import validate
 from publication.compact.engine import CompactGraph
 from publication.frontier.engine import OrderedTables
@@ -138,11 +137,9 @@ class WitnessGraph(_Partition, CompactGraph):
             proof = entry.pop(key, None)
             if proof is None:
                 return
-            paths = self._many[t]
-            paths.pop(bisect_left(paths, proof))
-            if len(paths) == 1:
-                self._leaves[t] = paths[0]
-                del self._many[t]
+            self._many.pop(t, None)
+            if len(entry) == 1:
+                self._leaves[t] = next(iter(entry.values()))
         elif entry and entry[2][0] == key:
             self._leaves[t] = None
             self._hit(t, False)
@@ -183,20 +180,26 @@ class WitnessGraph(_Partition, CompactGraph):
             self._hit(t, True)
         elif type(entry) is tuple:
             self._leaves[t] = {entry[2][0]: entry, leaf: proof}
-            self._many[t] = sorted((entry, proof))
+
         else:
             entry[leaf] = proof
-            insort(self._many[t], proof)
+            self._many.pop(t, None)
 
     def _proofs(self, t):
         entry = self._leaves.get(t)
         if entry is None:
             return ()
-        return (entry,) if type(entry) is tuple else self._many[t]
+        return (entry,) if type(entry) is tuple else entry.values()
+
+    def _export(self, t, entry):
+        paths = self._many.get(t)
+        if paths is None:
+            paths = self._many[t] = sorted(entry.values())
+        return paths.copy()
 
     @property
     def paths(self):
         return {
-            t: [] if v is None else [v] if type(v) is tuple else self._many[t].copy()
+            t: [] if v is None else [v] if type(v) is tuple else self._export(t, v)
             for t, v in self._leaves.items()
         }
