@@ -47,7 +47,7 @@ class CompactGraph(_Ordered, _State):
         # Recheck against that state even while detaching the old links.
         if old is not None and self._eligible(old):
             if old["parent"]:
-                _unlink(self._children, old["parent"][0], key)
+                self._detach(old["parent"], key)
             if old["kind"] == "reviewed":
                 self._drop(old["target"], key)
             else:
@@ -58,21 +58,50 @@ class CompactGraph(_Ordered, _State):
         if not self._eligible(new):
             return
         if new["parent"]:
-            _link(self._children, new["parent"][0], key)
+            self._attach(new["parent"], key)
         if new["kind"] == "reviewed":
             if new["parent"]:
                 self._verify(new, key)
         else:
             self._notify(new)
 
+    def _attach(self, ref, key):
+        # A single child already owns its parent revision. Index by version
+        # only on fan-out, including links waiting for an unseen parent.
+        parent, version = ref
+        current = self._children.get(parent)
+        if current is None:
+            self._children[parent] = key
+            return
+        if type(current) is str:
+            prior = self._live(current)
+            current = {prior["parent"][1]: current}
+            self._children[parent] = current
+        _link(current, version, key)
+
+    def _detach(self, ref, key):
+        parent, version = ref
+        current = self._children[parent]
+        if type(current) is str:
+            del self._children[parent]
+            return
+        _unlink(current, version, key)
+        if not current:
+            del self._children[parent]
+        elif len(current) == 1:
+            last = next(iter(current.values()))
+            if type(last) is str:
+                self._children[parent] = last
+
     def _notify(self, r):
-        # Key-only fanout over-invalidates. Never use it as proof of a version.
         children = self._children.get(r["key"])
+        if type(children) is dict:
+            children = children.get(r["v"])
         if children is None:
             return
         for key in ((children,) if type(children) is str else children):
             child = self._live(key)
-            if not child:
+            if not child or child["parent"][1] != r["v"]:
                 continue
             if r["kind"] == "performed" and child["kind"] == "reported":
                 self._notify(child)

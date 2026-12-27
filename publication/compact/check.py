@@ -12,7 +12,9 @@ from publication.validation.compare import sql
 def cases():
     yield from historical()
     for i in range(850000, 866384):
-        yield "fresh", i, generate(i)[:3]
+        yield "compact", i, generate(i)[:3]
+    for i in range(880000, 884096):
+        yield "confirmation", i, generate(i)[:3]
 
 
 def check():

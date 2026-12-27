@@ -10,11 +10,10 @@ arms = [OrderedTables, FrontierGraph, CompactGraph]
 
 
 def workloads():
-    for base in (600000, 700000, 800000):
-        for n in (1024, 4096, 6144):
-            yield str(base + n), generate(base + n, n)[:3]
-    yield "alternatives", dense(2048)
-    c, rows, _ = dense(2048)
+    for seed in (900001, 900002, 900003):
+        yield str(seed), generate(seed, 7168)[:3]
+    yield "alternatives", dense(2304)
+    c, rows, _ = dense(2304)
     for r in rows:
         if r["kind"] == "reviewed":
             r["chain"] = "unrelated"

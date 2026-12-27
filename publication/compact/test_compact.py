@@ -43,3 +43,9 @@ def test_mixed_versions_and_detached_proofs():
         new.paths["A"].clear()
         assert old.paths == new.paths
     assert new.result() == []
+
+
+def test_version_load():
+    from .stress import stress
+
+    assert stress()["compact_checks"] <= 1536
