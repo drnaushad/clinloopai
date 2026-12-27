@@ -1,0 +1,434 @@
+{
+ "IndexedGraph": {
+  "profile": [
+   {
+    "function": "add",
+    "line": 56,
+    "calls": 2603,
+    "own_ms": 3.8987730000000003,
+    "total_ms": 24.892402
+   },
+   {
+    "function": "validate",
+    "line": 18,
+    "calls": 2603,
+    "own_ms": 7.105765000000001,
+    "total_ms": 12.005067
+   },
+   {
+    "function": "_change",
+    "line": 153,
+    "calls": 2270,
+    "own_ms": 3.366658,
+    "total_ms": 8.275734
+   },
+   {
+    "function": "_refresh",
+    "line": 175,
+    "calls": 1097,
+    "own_ms": 1.8553860000000002,
+    "total_ms": 2.5038120000000004
+   },
+   {
+    "function": "<built-in method builtins.any>",
+    "line": 0,
+    "calls": 2603,
+    "own_ms": 1.454192,
+    "total_ms": 2.4201420000000002
+   },
+   {
+    "function": "result",
+    "line": 41,
+    "calls": 2603,
+    "own_ms": 0.611569,
+    "total_ms": 1.8582280000000002
+   },
+   {
+    "function": "<built-in method builtins.all>",
+    "line": 0,
+    "calls": 2603,
+    "own_ms": 0.8328460000000001,
+    "total_ms": 1.6236030000000001
+   },
+   {
+    "function": "_affected",
+    "line": 141,
+    "calls": 2157,
+    "own_ms": 1.0858220000000003,
+    "total_ms": 1.479054
+   },
+   {
+    "function": "<built-in method builtins.sorted>",
+    "line": 0,
+    "calls": 241,
+    "own_ms": 1.246659,
+    "total_ms": 1.246659
+   },
+   {
+    "function": "<genexpr>",
+    "line": 28,
+    "calls": 7809,
+    "own_ms": 0.9659500000000001,
+    "total_ms": 0.9659500000000001
+   },
+   {
+    "function": "<method 'get' of 'dict' objects>",
+    "line": 0,
+    "calls": 9391,
+    "own_ms": 0.9215570000000001,
+    "total_ms": 0.9215570000000001
+   },
+   {
+    "function": "_eligible",
+    "line": 46,
+    "calls": 4540,
+    "own_ms": 0.813073,
+    "total_ms": 0.813073
+   },
+   {
+    "function": "<genexpr>",
+    "line": 39,
+    "calls": 7768,
+    "own_ms": 0.7981240000000001,
+    "total_ms": 0.7981240000000001
+   },
+   {
+    "function": "<method 'strip' of 'str' objects>",
+    "line": 0,
+    "calls": 15618,
+    "own_ms": 0.736419,
+    "total_ms": 0.736419
+   },
+   {
+    "function": "_hit",
+    "line": 33,
+    "calls": 297,
+    "own_ms": 0.178232,
+    "total_ms": 0.20222800000000002
+   },
+   {
+    "function": "<method 'add' of 'set' objects>",
+    "line": 0,
+    "calls": 2327,
+    "own_ms": 0.178433,
+    "total_ms": 0.178433
+   },
+   {
+    "function": "<method 'copy' of 'list' objects>",
+    "line": 0,
+    "calls": 1635,
+    "own_ms": 0.16104500000000002,
+    "total_ms": 0.16104500000000002
+   },
+   {
+    "function": "<method 'update' of 'set' objects>",
+    "line": 0,
+    "calls": 1022,
+    "own_ms": 0.13134200000000001,
+    "total_ms": 0.13134200000000001
+   },
+   {
+    "function": "<method 'append' of 'list' objects>",
+    "line": 0,
+    "calls": 1121,
+    "own_ms": 0.12646000000000002,
+    "total_ms": 0.12646000000000002
+   },
+   {
+    "function": "<method 'pop' of 'dict' objects>",
+    "line": 0,
+    "calls": 1097,
+    "own_ms": 0.113919,
+    "total_ms": 0.113919
+   },
+   {
+    "function": "<built-in method builtins.len>",
+    "line": 0,
+    "calls": 1713,
+    "own_ms": 0.11177100000000001,
+    "total_ms": 0.11177100000000001
+   },
+   {
+    "function": "<method 'setdefault' of 'dict' objects>",
+    "line": 0,
+    "calls": 298,
+    "own_ms": 0.033517000000000005,
+    "total_ms": 0.033517000000000005
+   },
+   {
+    "function": "<method 'discard' of 'set' objects>",
+    "line": 0,
+    "calls": 145,
+    "own_ms": 0.015732,
+    "total_ms": 0.015732
+   },
+   {
+    "function": "<method 'remove' of 'set' objects>",
+    "line": 0,
+    "calls": 70,
+    "own_ms": 0.007386,
+    "total_ms": 0.007386
+   },
+   {
+    "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+    "line": 0,
+    "calls": 1,
+    "own_ms": 0.000808,
+    "total_ms": 0.000808
+   }
+  ],
+  "stream": [
+   9.515408,
+   9.929024,
+   9.551803,
+   9.884774,
+   9.632063,
+   9.914245,
+   9.499208,
+   10.005261,
+   9.496598,
+   10.326546,
+   9.530734,
+   10.022059,
+   9.851181,
+   10.246295,
+   10.114326,
+   10.268889,
+   9.975675,
+   9.83095,
+   9.633862,
+   9.86374
+  ],
+  "ingest": [
+   8.293884,
+   8.306451,
+   7.93954,
+   8.300872,
+   7.85843,
+   8.196562,
+   7.814692,
+   8.579996,
+   8.049034,
+   8.132476,
+   8.020374,
+   8.193952,
+   7.929949,
+   8.162845,
+   7.937628,
+   8.468554,
+   7.996027,
+   8.243803,
+   8.060028,
+   8.325418
+  ]
+ },
+ "FastTables": {
+  "profile": [
+   {
+    "function": "add",
+    "line": 56,
+    "calls": 2603,
+    "own_ms": 3.40113,
+    "total_ms": 23.729054
+   },
+   {
+    "function": "validate",
+    "line": 18,
+    "calls": 2603,
+    "own_ms": 6.917016,
+    "total_ms": 11.388692
+   },
+   {
+    "function": "_change",
+    "line": 112,
+    "calls": 2270,
+    "own_ms": 2.790292,
+    "total_ms": 8.305012000000001
+   },
+   {
+    "function": "<built-in method builtins.any>",
+    "line": 0,
+    "calls": 4715,
+    "own_ms": 1.4423350000000001,
+    "total_ms": 6.075761000000001
+   },
+   {
+    "function": "complete",
+    "line": 29,
+    "calls": 2508,
+    "own_ms": 1.887898,
+    "total_ms": 3.689429
+   },
+   {
+    "function": "result",
+    "line": 41,
+    "calls": 2603,
+    "own_ms": 0.592551,
+    "total_ms": 1.827082
+   },
+   {
+    "function": "<built-in method builtins.all>",
+    "line": 0,
+    "calls": 2603,
+    "own_ms": 0.856518,
+    "total_ms": 1.674894
+   },
+   {
+    "function": "prior",
+    "line": 30,
+    "calls": 4464,
+    "own_ms": 1.322108,
+    "total_ms": 1.5797160000000001
+   },
+   {
+    "function": "<built-in method builtins.sorted>",
+    "line": 0,
+    "calls": 241,
+    "own_ms": 1.234531,
+    "total_ms": 1.234531
+   },
+   {
+    "function": "<genexpr>",
+    "line": 28,
+    "calls": 7809,
+    "own_ms": 0.977018,
+    "total_ms": 0.977018
+   },
+   {
+    "function": "_eligible",
+    "line": 46,
+    "calls": 4540,
+    "own_ms": 0.8297760000000001,
+    "total_ms": 0.8297760000000001
+   },
+   {
+    "function": "<genexpr>",
+    "line": 39,
+    "calls": 7768,
+    "own_ms": 0.824289,
+    "total_ms": 0.824289
+   },
+   {
+    "function": "<method 'strip' of 'str' objects>",
+    "line": 0,
+    "calls": 15618,
+    "own_ms": 0.719381,
+    "total_ms": 0.719381
+   },
+   {
+    "function": "<method 'get' of 'dict' objects>",
+    "line": 0,
+    "calls": 8093,
+    "own_ms": 0.668836,
+    "total_ms": 0.668836
+   },
+   {
+    "function": "_hit",
+    "line": 33,
+    "calls": 2112,
+    "own_ms": 0.363504,
+    "total_ms": 0.38454900000000003
+   },
+   {
+    "function": "<method 'values' of 'dict' objects>",
+    "line": 0,
+    "calls": 2112,
+    "own_ms": 0.221815,
+    "total_ms": 0.221815
+   },
+   {
+    "function": "<method 'add' of 'set' objects>",
+    "line": 0,
+    "calls": 2416,
+    "own_ms": 0.177362,
+    "total_ms": 0.177362
+   },
+   {
+    "function": "<method 'copy' of 'list' objects>",
+    "line": 0,
+    "calls": 1635,
+    "own_ms": 0.14637500000000003,
+    "total_ms": 0.14637500000000003
+   },
+   {
+    "function": "<built-in method builtins.len>",
+    "line": 0,
+    "calls": 1713,
+    "own_ms": 0.10797700000000002,
+    "total_ms": 0.10797700000000002
+   },
+   {
+    "function": "<method 'setdefault' of 'dict' objects>",
+    "line": 0,
+    "calls": 298,
+    "own_ms": 0.030873,
+    "total_ms": 0.030873
+   },
+   {
+    "function": "<method 'append' of 'list' objects>",
+    "line": 0,
+    "calls": 298,
+    "own_ms": 0.029563000000000002,
+    "total_ms": 0.029563000000000002
+   },
+   {
+    "function": "<method 'discard' of 'set' objects>",
+    "line": 0,
+    "calls": 145,
+    "own_ms": 0.014988000000000001,
+    "total_ms": 0.014988000000000001
+   },
+   {
+    "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+    "line": 0,
+    "calls": 1,
+    "own_ms": 0.000409,
+    "total_ms": 0.000409
+   }
+  ],
+  "stream": [
+   9.062985,
+   9.112663,
+   9.396466,
+   9.409698,
+   9.025022,
+   9.106076,
+   9.0204,
+   9.143048,
+   9.332974,
+   9.495952,
+   9.083854,
+   9.088413,
+   9.157105,
+   9.210201,
+   9.406231,
+   9.957723,
+   9.147025,
+   9.172137,
+   9.072848,
+   9.045371
+  ],
+  "ingest": [
+   7.756469,
+   7.671652,
+   7.47739,
+   7.483097,
+   7.500467,
+   7.484711,
+   7.48253,
+   7.61751,
+   7.542409,
+   7.55345,
+   7.492075,
+   7.476524,
+   7.636228,
+   7.466127,
+   7.528243,
+   7.676939,
+   7.585826,
+   7.5807,
+   7.64381,
+   7.505042
+  ]
+ }
+}
