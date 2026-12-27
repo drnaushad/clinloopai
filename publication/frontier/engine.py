@@ -29,40 +29,65 @@ class OrderedTables(_Ordered, FastTables):
 
 
 class FrontierGraph(_Ordered, IndexedGraph):
-    """Avoid a pending set on insert. Keep original correction/conflict handling."""
+    """Index one child directly. Promote to a set only for fan-out."""
 
     def _change(self, key, old, new):
         if old is not None:
-            super()._change(key, old, new)
+            if self._eligible(old):
+                del self._active[key]
+                if old["parent"]:
+                    ref = tuple(old["parent"])
+                    children = self._children[ref]
+                    if type(children) is str:
+                        del self._children[ref]
+                    else:
+                        children.remove(key)
+                        if len(children) == 1:
+                            self._children[ref] = next(iter(children))
+                # Revoke old support before recomputing under the new version.
+                self._notify(old)
+        if new is None or new["target"] not in self._targets:
             return
-        if new["target"] not in self._targets:
-            return
-        # Preserve empty path buckets for snapshots, including voided rows.
+        # Keep empty buckets for unresolved or invalidated targets.
         self._paths[new["target"]]
         if not self._eligible(new):
             return
         self._active[key] = new
-        parent = new["parent"]
-        if parent:
-            # A later parent must be able to wake its waiting children.
-            self._children[tuple(parent)].add(key)
-        kind = new["kind"]
-        if kind == "reviewed":
-            if parent and parent[0] in self._active:
+        if new["parent"]:
+            ref = tuple(new["parent"])
+            current = self._children.get(ref)
+            if current is None:
+                self._children[ref] = key
+            elif type(current) is str:
+                self._children[ref] = {current, key}
+            else:
+                current.add(key)
+        if new["kind"] == "reviewed":
+            if new["parent"] and new["parent"][0] in self._active:
                 self._refresh(key)
+        else:
+            self._notify(new)
+
+    def _notify(self, r):
+        # Descend at most two typed levels. Every leaf checks both parent versions.
+        k = r["key"]
+        if r["kind"] == "reviewed":
+            self._refresh(k)
             return
-        children = self._children.get((key, new["v"]))
-        if not children:
+        children = self._children.get((k, r["v"]))
+        if children is None:
             return
-        if kind == "reported":
-            for leaf in children:
-                self._refresh(leaf)
-        elif kind == "performed":
-            for child in children:
+        if r["kind"] == "reported":
+            if type(children) is str:
+                self._refresh(children)
+            else:
+                for leaf in children:
+                    self._refresh(leaf)
+        elif r["kind"] == "performed":
+            for child in ((children,) if type(children) is str else children):
                 report = self._active[child]
                 if report["kind"] == "reported":
-                    for leaf in self._children.get((child, report["v"]), ()):
-                        self._refresh(leaf)
+                    self._notify(report)
 
     def _refresh(self, leaf):
         """Materialize a triple only after its two links are proven."""
