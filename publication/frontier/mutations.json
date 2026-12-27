@@ -1,0 +1,182 @@
+{
+ "stale_report": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "stale_action": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "wrong_review_target": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "wrong_action_target": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "wrong_review_chain": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "wrong_action_chain": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "premature_review": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "premature_report": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "missing_ancestor_notification": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "lost_waiter": {
+  "expected": [
+   1,
+   1
+  ],
+  "original": [
+   1,
+   1
+  ],
+  "mutant": [
+   0,
+   0
+  ],
+  "detected": true
+ },
+ "lost_sibling": {
+  "expected": [
+   1,
+   2
+  ],
+  "original": [
+   1,
+   2
+  ],
+  "mutant": [
+   1,
+   1
+  ],
+  "detected": true
+ },
+ "stale_list": {
+  "expected": [
+   0,
+   0
+  ],
+  "original": [
+   0,
+   0
+  ],
+  "mutant": [
+   1,
+   0
+  ],
+  "detected": true
+ }
+}
