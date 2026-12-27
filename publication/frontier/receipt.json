@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "tested_source": "4bf6580b7df2503831df078b780179b32f94b569",
+  "baseline": "255ef48cb841e0da546d0c30ddecffc7542ba6cb",
+  "selected_tests": 679,
+  "mutations_detected": 12,
+  "ledger_checks": 12,
+  "historical_checksums": 8,
+  "million_event_restart": true,
+  "totals": {
+    "prefixes": 510391,
+    "masks": 495774,
+    "histories": 22481,
+    "targets": 75681,
+    "full": 2704,
+    "old_refreshes": 213036,
+    "new_refreshes": 136225
+  },
+  "timing_inputs": 11,
+  "timing_updates": 118233,
+  "synthetic_only": true,
+  "clinical_use": false,
+  "local_logs": {
+    "frontier-safety.log": "85e379762f4d38fead3f49e6d53b7476330d4c2c3e0d7162cdaa062be4beb315",
+    "frontier-ledgers.log": "2f9ad139dcd4079106b4d6f2bfc1c9b10778a870ae63d5dac4d9432faad3576d",
+    "incremental-replay.log": "f764965569f027d8a5c7526cd9e8462a4d2a391f4dd50cca71e5ded0aa189a20"
+  }
+}

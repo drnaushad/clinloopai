@@ -1,5 +1,7 @@
 # Publication priorities
 
+[27 December larger fictional benchmark and exact-version graph optimization](frontier/README.md)
+
 [27 December indexed graph performance and equivalence study](indexed/README.md)
 
 [External-source and conventional benchmark validation](validation/README.md)
