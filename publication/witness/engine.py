@@ -45,7 +45,7 @@ class _Partition:
         return [restore(k, r) for k, r in self._single.items()] + [
             restore(k, r)
             for k, group in self._versions.items()
-            for variants in group.values()
+            for variants in ((group,) if type(group) is tuple else group.values())
             for r in variants
         ]
 
@@ -79,18 +79,27 @@ class _Partition:
                 return
             if single == r:
                 return
-            # Allocate revision structures only when a second distinct row arrives.
+            # Two distinct revisions need only two immutable row references.
+            # Preserve arrival order, including same-version collisions.
             high = single[V]
-            group = {high: [single]}
-            self._versions[key] = group
+            self._versions[key] = (single, r)
             self._high[key] = high
             del self._single[key]
-        high = self._high[key]
-        old = group[high][0] if key not in self._blocked else None
-        bucket = group.setdefault(v, [])
-        if r in bucket:
-            return
-        bucket.append(r)
+            old = single if high is not None else None
+        else:
+            if type(group) is tuple:
+                if r in group:
+                    return
+                buckets = {}
+                for prior in group:
+                    buckets.setdefault(prior[V], []).append(prior)
+                self._versions[key] = group = buckets
+            high = self._high[key]
+            old = group[high][0] if key not in self._blocked else None
+            bucket = group.setdefault(v, [])
+            if r in bucket:
+                return
+            bucket.append(r)
         if high is None or (v is not None and v < high):
             return
         if v == high:
@@ -162,7 +171,12 @@ class WitnessGraph(_Partition, CompactGraph):
         if r is None:
             if key not in self._high or key in self._blocked:
                 return None
-            r = self._versions[key][self._high[key]][0]
+            group = self._versions[key]
+            high = self._high[key]
+            if type(group) is tuple:
+                r = group[0] if group[0][V] == high else group[1]
+            else:
+                r = group[high][0]
         elif r[V] is None:
             return None
         return r if self._eligible(r) else None
