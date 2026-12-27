@@ -12,6 +12,7 @@ class _State:
     def __init__(self, context):
         self._c = EvidenceGraph(context).c
         self._targets = frozenset(self._c["targets"])
+        self._single = {}
         self._versions = {}
         self._high = {}
         self._blocked = set()
@@ -20,7 +21,8 @@ class _State:
 
     def history(self):
         return deepcopy(
-            [
+            list(self._single.values())
+            + [
                 row
                 for group in self._versions.values()
                 for variants in group.values()
@@ -60,25 +62,36 @@ class _State:
             r["parent"] = r["parent"].copy()
         key, v = r["key"], r["v"]
         group = self._versions.get(key)
-        old = None
         if group is None:
-            self._versions[key] = {v: [r]}
-        else:
-            high = self._high[key]
-            if high is not None and key not in self._blocked:
-                old = group[high][0]
-            bucket = group.setdefault(v, [])
-            if r in bucket:
+            single = self._single.get(key)
+            if single is None:
+                self._single[key] = r
+                if v is None:
+                    self._blocked.add(key)
+                else:
+                    self._change(key, None, r)
                 return
-            bucket.append(r)
-            # Unknown order blocks all versions. Older arrivals cannot replace a winner.
-            if high is None or (v is not None and v < high):
+            if single == r:
                 return
-            if v == high:
-                self._blocked.add(key)
-                if old is not None:
-                    self._change(key, old, None)
-                return
+            # Allocate revision structures only when a second distinct row arrives.
+            high = single["v"]
+            group = {high: [single]}
+            self._versions[key] = group
+            self._high[key] = high
+            del self._single[key]
+        high = self._high[key]
+        old = group[high][0] if key not in self._blocked else None
+        bucket = group.setdefault(v, [])
+        if r in bucket:
+            return
+        bucket.append(r)
+        if high is None or (v is not None and v < high):
+            return
+        if v == high:
+            self._blocked.add(key)
+            if old is not None:
+                self._change(key, old, None)
+            return
         self._high[key] = v
         if v is None:
             self._blocked.add(key)
@@ -141,9 +154,8 @@ class IndexedGraph(_State):
         pending = set()
         for row in (old, new):
             if row and row["target"] in self._targets:
-                self._paths[
-                    row["target"]
-                ]  # retain empty buckets for invalidated targets
+                # Retain empty buckets for invalidated targets.
+                self._paths[row["target"]]
         if self._eligible(old):
             self._affected(old, pending)
             del self._active[key]

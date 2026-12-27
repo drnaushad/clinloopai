@@ -40,11 +40,18 @@ def memory(cls, c, rows):
 def run():
     arms = (Cached, Tables, FastTables, IndexedGraph)
     cells = []
-    for base in (61000, 122000, None):
-        for size in ((12, 96, 384) if base else (1,)):
-            c, rows, truth = generate(base + size, size)[:3] if base else dense()
+    for base in (154000, None, "no_match"):
+        for size in ((12, 96, 384) if type(base) is int else (1,)):
+            c, rows, truth = (
+                generate(base + size, size)[:3] if type(base) is int else dense()
+            )
+            if base == "no_match":
+                for r in rows:
+                    if r["kind"] == "reviewed":
+                        r["chain"] = "unlinked"
+                truth = []
             cell = dict(
-                seed=base + size if base else "dense",
+                seed=base + size if type(base) is int else (base or "dense"),
                 targets=size,
                 events=len(rows),
                 times={},

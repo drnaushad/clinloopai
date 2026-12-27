@@ -14,8 +14,11 @@ CHECKS = {
     "action": ('and r["action"] == self._c["action"]', "and True"),
     "validity": ('and r["valid"]', "and True"),
     "ancestor": ("self._affected(old, pending)", "pass"),
-    "collision": ("if v == high:", "if v == high: return\n            if v == high:"),
-    "unknown": ("if v is None:", "if v is None: return\n        if v is None:"),
+    "collision": ("if v == high:", "if v == high: return\n        if v == high:"),
+    "unknown": (
+        "self._high[key] = v",
+        "if v is None: return\n        self._high[key] = v",
+    ),
     "projection": ("self._ordered = None", "pass"),
     "mask": ("if any(remove.isdisjoint(p)", "if all(remove.isdisjoint(p)"),
 }
