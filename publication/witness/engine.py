@@ -1,16 +1,41 @@
 """Fictional single-writer graph. Each row is owned by one validated partition."""
 
+from bisect import bisect_left, insort
 from publication.nature.graph import validate
-from publication.compact.engine import CompactGraph
+from publication.compact.engine import CompactGraph, _link
 from publication.frontier.engine import OrderedTables
+
+FIELDS = (
+    "v",
+    "kind",
+    "valid",
+    "episode",
+    "action",
+    "target",
+    "chain",
+    "known",
+    "day",
+    "parent",
+)
+V, KIND, VALID, EPISODE, ACTION, TARGET, CHAIN, KNOWN, DAY, PARENT = range(len(FIELDS))
 
 
 class _Partition:
+    def _eligible(self, r):
+        return (
+            r
+            and r[VALID]
+            and r[TARGET] in self._targets
+            and r[DAY] >= self._c["start"]
+            and r[EPISODE] == self._c["episode"]
+            and r[ACTION] == self._c["action"]
+        )
+
     def history(self):
         def restore(k, r):
-            parent = r["parent"]
+            parent = r[PARENT]
             return dict(
-                r,
+                zip(FIELDS, r),
                 key=k,
                 site=self._c["site"],
                 patient=self._c["patient"],
@@ -29,18 +54,18 @@ class _Partition:
             return
         # No interning across sources. All retained fields are immutable.
         key, v = row["key"], row["v"]
-        r = {
-            "v": v,
-            "kind": row["kind"],
-            "valid": row["valid"],
-            "episode": row["episode"],
-            "action": row["action"],
-            "target": row["target"],
-            "chain": row["chain"],
-            "known": row["known"],
-            "day": row["day"],
-            "parent": tuple(row["parent"]) if row["parent"] else None,
-        }
+        r = (
+            v,
+            row["kind"],
+            row["valid"],
+            row["episode"],
+            row["action"],
+            row["target"],
+            row["chain"],
+            row["known"],
+            row["day"],
+            tuple(row["parent"]) if row["parent"] else None,
+        )
         # Keep the indexed._State transition sequence exactly.
         group = self._versions.get(key)
         if group is None:
@@ -55,7 +80,7 @@ class _Partition:
             if single == r:
                 return
             # Allocate revision structures only when a second distinct row arrives.
-            high = single["v"]
+            high = single[V]
             group = {high: [single]}
             self._versions[key] = group
             self._high[key] = high
@@ -86,31 +111,95 @@ class _Partition:
 class PartitionTables(_Partition, OrderedTables):
     """Layout-matched conventional control."""
 
+    def _change(self, key, old, new):
+        dirty = set()
+        if self._eligible(old):
+            del self._tables[old[TARGET]][key]
+            dirty.add(old[TARGET])
+        if self._eligible(new):
+            self._tables[new[TARGET]][key] = new
+            dirty.add(new[TARGET])
+        for t in dirty:
+            self._hit(t, self._exists(self._tables[t]))
+
+    @staticmethod
+    def _exists(table):
+        for d in table.values():
+            if d[KIND] != "reviewed" or not d[PARENT]:
+                continue
+            k, v = d[PARENT]
+            b = table.get(k)
+            if (
+                not b
+                or b[V] != v
+                or b[KIND] != "reported"
+                or b[KNOWN] > d[DAY]
+                or b[CHAIN] != d[CHAIN]
+                or not b[PARENT]
+            ):
+                continue
+            k, v = b[PARENT]
+            a = table.get(k)
+            if (
+                a
+                and a[V] == v
+                and a[KIND] == "performed"
+                and a[KNOWN] <= b[DAY]
+                and a[CHAIN] == b[CHAIN]
+                and a[PARENT] is None
+            ):
+                return True
+        return False
+
 
 class WitnessGraph(_Partition, CompactGraph):
     def __init__(self, c):
         super().__init__(c)
         self._many = {}
 
+    def _live(self, key):
+        r = self._single.get(key)
+        if r is None:
+            if key not in self._high or key in self._blocked:
+                return None
+            r = self._versions[key][self._high[key]][0]
+        elif r[V] is None:
+            return None
+        return r if self._eligible(r) else None
+
+    def _attach(self, ref, key):
+        # A single child already owns its parent revision. Index by version
+        # only on fan-out, including links waiting for an unseen parent.
+        parent, version = ref
+        current = self._children.get(parent)
+        if current is None:
+            self._children[parent] = key
+            return
+        if type(current) is str:
+            prior = self._live(current)
+            current = {prior[PARENT][1]: current}
+            self._children[parent] = current
+        _link(current, version, key)
+
     def _change(self, key, old, new):
         # History has committed the replacement before this callback.
         # Recheck against that state even while detaching the old links.
         if old is not None and self._eligible(old):
-            if old["parent"]:
-                self._detach(old["parent"], key)
-            if old["kind"] == "reviewed":
-                self._drop(old["target"], key)
+            if old[PARENT]:
+                self._detach(old[PARENT], key)
+            if old[KIND] == "reviewed":
+                self._drop(old[TARGET], key)
             else:
                 self._notify(old, key)
-        if new is None or new["target"] not in self._targets:
+        if new is None or new[TARGET] not in self._targets:
             return
-        self._leaves.setdefault(new["target"], None)
+        self._leaves.setdefault(new[TARGET], None)
         if not self._eligible(new):
             return
-        if new["parent"]:
-            self._attach(new["parent"], key)
-        if new["kind"] == "reviewed":
-            if new["parent"]:
+        if new[PARENT]:
+            self._attach(new[PARENT], key)
+        if new[KIND] == "reviewed":
+            if new[PARENT]:
                 self._verify(new, key)
         else:
             self._notify(new, key)
@@ -118,17 +207,17 @@ class WitnessGraph(_Partition, CompactGraph):
     def _notify(self, r, parent):
         children = self._children.get(parent)
         if type(children) is dict:
-            children = children.get(r["v"])
+            children = children.get(r[V])
         if children is None:
             return
         for key in ((children,) if type(children) is str else children):
             child = self._live(key)
-            if not child or child["parent"][1] != r["v"]:
+            if not child or child[PARENT][1] != r[V]:
                 continue
-            if r["kind"] == "performed" and child["kind"] == "reported":
+            if r[KIND] == "performed" and child[KIND] == "reported":
                 self._notify(child, key)
-            elif r["kind"] == "reported" and child["kind"] == "reviewed":
-                self._drop(child["target"], key)
+            elif r[KIND] == "reported" and child[KIND] == "reviewed":
+                self._drop(child[TARGET], key)
                 self._verify(child, key)
 
     def _drop(self, t, key):
@@ -137,69 +226,65 @@ class WitnessGraph(_Partition, CompactGraph):
             proof = entry.pop(key, None)
             if proof is None:
                 return
-            self._many.pop(t, None)
-            if len(entry) == 1:
-                self._leaves[t] = next(iter(entry.values()))
+            paths = self._many[t]
+            paths.pop(bisect_left(paths, proof))
+            if len(paths) == 1:
+                self._leaves[t] = paths[0]
+                del self._many[t]
         elif entry and entry[2][0] == key:
             self._leaves[t] = None
             self._hit(t, False)
 
     def _verify(self, review, leaf):
         self.rechecked += 1
-        if not review["parent"]:
+        if not review[PARENT]:
             return
-        key, v = review["parent"]
+        key, v = review[PARENT]
         report = self._live(key)
         if (
             not report
-            or report["kind"] != "reported"
-            or report["v"] != v
-            or not report["parent"]
-            or report["target"] != review["target"]
-            or report["chain"] != review["chain"]
-            or report["known"] > review["day"]
+            or report[KIND] != "reported"
+            or report[V] != v
+            or not report[PARENT]
+            or report[TARGET] != review[TARGET]
+            or report[CHAIN] != review[CHAIN]
+            or report[KNOWN] > review[DAY]
         ):
             return
-        root, rv = report["parent"]
+        root, rv = report[PARENT]
         action = self._live(root)
         if (
             not action
-            or action["kind"] != "performed"
-            or action["v"] != rv
-            or action["parent"] is not None
-            or action["target"] != report["target"]
-            or action["chain"] != report["chain"]
-            or action["known"] > report["day"]
+            or action[KIND] != "performed"
+            or action[V] != rv
+            or action[PARENT] is not None
+            or action[TARGET] != report[TARGET]
+            or action[CHAIN] != report[CHAIN]
+            or action[KNOWN] > report[DAY]
         ):
             return
-        t = review["target"]
-        proof = (report["parent"], review["parent"], (leaf, review["v"]))
+        t = review[TARGET]
+        proof = (report[PARENT], review[PARENT], (leaf, review[V]))
         entry = self._leaves[t]
         if entry is None:
             self._leaves[t] = proof
             self._hit(t, True)
         elif type(entry) is tuple:
             self._leaves[t] = {entry[2][0]: entry, leaf: proof}
-
+            self._many[t] = sorted((entry, proof))
         else:
             entry[leaf] = proof
-            self._many.pop(t, None)
+            insort(self._many[t], proof)
 
     def _proofs(self, t):
         entry = self._leaves.get(t)
         if entry is None:
             return ()
-        return (entry,) if type(entry) is tuple else entry.values()
-
-    def _export(self, t, entry):
-        paths = self._many.get(t)
-        if paths is None:
-            paths = self._many[t] = sorted(entry.values())
-        return paths.copy()
+        return (entry,) if type(entry) is tuple else self._many[t]
 
     @property
     def paths(self):
         return {
-            t: [] if v is None else [v] if type(v) is tuple else self._export(t, v)
+            t: [] if v is None else [v] if type(v) is tuple else self._many[t].copy()
             for t, v in self._leaves.items()
         }
