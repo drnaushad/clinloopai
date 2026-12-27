@@ -49,3 +49,21 @@ def test_version_load():
     from .stress import stress
 
     assert stress()["compact_checks"] <= 1536
+
+
+def test_revision_index_mutants(monkeypatch):
+    from pathlib import Path
+    from . import stress, engine
+    import pytest
+
+    source = Path(engine.__file__).read_text()
+    for before, after in [
+        ('prior["parent"][1]: current', "version: current"),
+        ('children.get(r["v"])', "children.get(1)"),
+    ]:
+        assert source.count(before) == 1
+        ns = {}
+        exec(compile(source.replace(before, after), "fictional-only", "exec"), ns)
+        monkeypatch.setattr(stress, "arms", [*stress.arms[:2], ns["CompactGraph"]])
+        with pytest.raises(ValueError):
+            stress.stress()
