@@ -1,0 +1,87 @@
+{
+  "baseline": "abdd1d7681d607d147fa3c00f526cc7dfef90ea5",
+  "design": "0d44a3fc58f0c8e37085fbd843cc1fe16f953888",
+  "analysis": "b8aab9be28e7aaadd6d3ac5ff1b886230a300565",
+  "suite": "724 passed in 43.12s",
+  "fictional_transfers": 144,
+  "totals": {
+    "blanket": {
+      "flags": 108,
+      "hidden_error": 0,
+      "missed_targets": 126,
+      "packets": 144,
+      "reference_paths": 204,
+      "reference_targets": 174,
+      "retained": 60,
+      "spurious_paths": 0,
+      "spurious_targets": 0,
+      "withheld": 144
+    },
+    "count": {
+      "flags": 96,
+      "hidden_error": 6,
+      "missed_targets": 18,
+      "packets": 144,
+      "reference_paths": 204,
+      "reference_targets": 174,
+      "retained": 168,
+      "spurious_paths": 12,
+      "spurious_targets": 6,
+      "withheld": 36
+    },
+    "received": {
+      "flags": 0,
+      "hidden_error": 36,
+      "missed_targets": 12,
+      "packets": 144,
+      "reference_paths": 204,
+      "reference_targets": 174,
+      "retained": 180,
+      "spurious_paths": 72,
+      "spurious_targets": 36,
+      "withheld": 24
+    },
+    "scoped": {
+      "flags": 108,
+      "hidden_error": 0,
+      "missed_targets": 18,
+      "packets": 144,
+      "reference_paths": 204,
+      "reference_targets": 174,
+      "retained": 168,
+      "spurious_paths": 0,
+      "spurious_targets": 0,
+      "withheld": 36
+    }
+  },
+  "upstream_failure": {
+    "clinical_use": false,
+    "flagged": false,
+    "keys": [],
+    "paths": {
+      "A": [
+        [
+          [
+            "A0",
+            1
+          ],
+          [
+            "A1",
+            1
+          ],
+          [
+            "A2",
+            1
+          ]
+        ]
+      ]
+    },
+    "state": "inventory_matched",
+    "supported": [
+      "A"
+    ]
+  },
+  "external_validation": false,
+  "clinical_use": false,
+  "submission_ready": false
+}

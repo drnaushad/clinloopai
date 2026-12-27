@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Can a correct target hide a withdrawn report? Evidence-transfer experiment and independent study proposal](transfer/README.md)
+
 [Dense update and ordered path study](edges/README.md)
 
 [Dense graph memory and exact path verification](factored/README.md)
