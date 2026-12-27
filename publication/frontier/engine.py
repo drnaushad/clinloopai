@@ -63,3 +63,44 @@ class FrontierGraph(_Ordered, IndexedGraph):
                 if report["kind"] == "reported":
                     for leaf in self._children.get((child, report["v"]), ()):
                         self._refresh(leaf)
+
+    def _refresh(self, leaf):
+        """Materialize a triple only after its two links are proven."""
+        self.rechecked += 1
+        previous = self._owners.pop(leaf, None)
+        if previous is not None:
+            paths = self._paths[previous]
+            del paths[leaf]
+            if not paths:
+                self._hit(previous, False)
+        review = self._active.get(leaf)
+        if not review or review["kind"] != "reviewed" or not review["parent"]:
+            return
+        key, v = review["parent"]
+        report = self._active.get(key)
+        if (
+            not report
+            or report["kind"] != "reported"
+            or report["v"] != v
+            or not report["parent"]
+            or report["target"] != review["target"]
+            or report["chain"] != review["chain"]
+            or report["known"] > review["day"]
+        ):
+            return
+        root, rv = report["parent"]
+        action = self._active.get(root)
+        if (
+            not action
+            or action["kind"] != "performed"
+            or action["v"] != rv
+            or action["parent"] is not None
+            or action["target"] != report["target"]
+            or action["chain"] != report["chain"]
+            or action["known"] > report["day"]
+        ):
+            return
+        t = review["target"]
+        self._paths[t][leaf] = ((root, rv), (key, v), (leaf, review["v"]))
+        self._owners[leaf] = t
+        self._hit(t, True)
