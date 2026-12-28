@@ -24,7 +24,7 @@ Within those groups, the reader checks each timing pair under both dates and ava
 
 ## Fresh factorial challenge
 
-The [decision ledger](evidence/fresh.jsonl) contains 20,736 distinct fictional histories, each with three paths. The generator crosses six conditions on two chains, three target-sharing patterns and 192 variants, with a third intact or revised chain. All matched English and Korean renderings are counted once per history. There are 62,208 reference paths and 48,384 history-target pairs.
+The [decision ledger](evidence/fresh.jsonl.gz) contains 20,736 distinct fictional histories, each with three paths. The generator crosses six conditions on two chains, three target-sharing patterns and 192 variants, with a third intact or revised chain. All matched English and Korean renderings are counted once per history. There are 62,208 reference paths and 48,384 history-target pairs.
 
 |Arm|Valid retained|Withheld|Missed targets|Unsupported paths|
 |---|---:|---:|---:|---:|

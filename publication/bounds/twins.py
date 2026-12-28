@@ -1,6 +1,7 @@
 """Replay strict timing bounds and treat every visible later withdrawal as genuine."""
 
 from pathlib import Path
+from publication.bounds.ledger import fresh
 from collections import Counter
 import json
 from .recount import paths
@@ -10,7 +11,7 @@ from publication.transfer.experiment import evaluate
 
 def main():
     totals = Counter()
-    with Path(__file__).with_name("evidence").joinpath("fresh.jsonl").open() as f:
+    with fresh() as f:
         for line, (i, c, full, seen, q, r, d, audit, *_) in zip(
             f, cases(), strict=True
         ):

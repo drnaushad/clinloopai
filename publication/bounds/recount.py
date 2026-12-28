@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+from publication.bounds.ledger import fresh
 from collections import Counter, defaultdict
 
 
@@ -25,7 +26,7 @@ def check(root):
         hashes = set()
         totals = defaultdict(Counter)
         families = defaultdict(Counter)
-        with (root / (study + ".jsonl")).open() as stream:
+        with (fresh() if study == "fresh" else (root / "historical.jsonl").open()) as stream:
             for line in stream:
                 row = json.loads(line)
                 i, f, *_ = row["id"]

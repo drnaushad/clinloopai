@@ -3,6 +3,7 @@
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
+from publication.bounds.ledger import fresh
 from publication.bounds.cases import cases as previous
 from publication.revision.run import fixture, proofs, score, digest, evaluate, bind
 from .cases import cases, INVALID
@@ -37,7 +38,7 @@ def experiment(c, full, seen, q, r, d, audit, dated, joint, lang):
 
 
 def history():
-    with (Path(__file__).parents[1] / "bounds/evidence/fresh.jsonl").open() as f:
+    with fresh() as f:
         for line, (
             i,
             c,
