@@ -1,0 +1,16 @@
+{
+  "baseline": "0c04c9618e0d3cf3941b054cb72edc7399a4f26e",
+  "freeze": "d7bcaa433f5ffb1a176d37a9d45944787962f04c",
+  "reader": "b4d51776a07fad99df8c8bf47e5891661c5bcf77",
+  "historical_replay": "bash publication/mixed/verify.sh ../ClinLoopAI-mixed-ledgers",
+  "historical_holds": 25920,
+  "historical_missed_targets": 17184,
+  "source_gate_and_isolated_reproduction": true,
+  "regression_command": "bash publication/run.sh",
+  "regression_environment": "Sandbox stdio stalled. Host rerun passed both stdio checks and pytest.",
+  "regression_pass": 1083,
+  "focused_included": 18,
+  "mutations_detected": 4,
+  "scope": "Fictional controlled EN/KO revision notices. Simulated authorities. No clinical qualification.",
+  "reproduction": "bash publication/fragments/verify.sh ledgers --replay"
+}

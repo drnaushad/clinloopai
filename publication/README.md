@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Reconciling separate joint approvals](fragments/README.md)
+
 [Combining timing and supersession evidence](mixed/README.md)
 
 [Mixed revision evidence and withheld-path audit](front/README.md)
