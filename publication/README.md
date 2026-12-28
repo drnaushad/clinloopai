@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Joint chronology and independent path recovery](bounds/README.md)
+
 [Joint timing decisions and component isolation](joint/README.md)
 
 [Timing conflicts and event-date reconciliation](lineage/README.md)
