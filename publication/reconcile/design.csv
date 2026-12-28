@@ -1,0 +1,17 @@
+family,truth,prior,component,audit
+clean,AB,AB,AB,AB
+signed,AB,AB,AB,AB
+clock,AB,B,B,AB
+day,AB,B,B,B
+late,AB,B,B,B
+withdrawal,AB,B,B,B
+dual,AB,-,*,*
+dual_artifact,AB,-,*,*
+dual_clock,AB,-,*,AB
+dual_pending,AB,-,-,*
+dual_retarget,AB,-,-,-
+dual_parent,AB,-,-,-
+gap_clock,AB,*,*,AB
+void,B,B,B,B
+fork,B,B,B,B
+unknown,B,B,B,B
