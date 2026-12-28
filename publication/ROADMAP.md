@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Timing conflicts and event-date reconciliation](lineage/README.md)
+
 [Reconciliation by connected component and availability-time audit](reconcile/README.md)
 
 [Separating unrelated paths from disputed revisions](scoped/README.md)

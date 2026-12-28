@@ -1,0 +1,280 @@
+{
+  "fresh": {
+    "arms": {
+      "dated": {
+        "cases": 16128,
+        "flags": 15120,
+        "hidden_error": 0,
+        "missed_targets": 9072,
+        "paths": 29232,
+        "retained": 15624,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 22680,
+        "withheld": 13608
+      },
+      "isolated": {
+        "cases": 16128,
+        "flags": 15120,
+        "hidden_error": 0,
+        "missed_targets": 10584,
+        "paths": 29232,
+        "retained": 13104,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 22680,
+        "withheld": 16128
+      },
+      "prior": {
+        "cases": 16128,
+        "flags": 15120,
+        "hidden_error": 0,
+        "missed_targets": 13104,
+        "paths": 29232,
+        "retained": 10584,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 22680,
+        "withheld": 18648
+      }
+    },
+    "families": {
+      "changed_target": {
+        "dated_missed": 1512,
+        "dated_withheld": 2016,
+        "isolated_missed": 1512,
+        "isolated_withheld": 2016,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "clean": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 0,
+        "isolated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "clock": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 0,
+        "isolated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "day": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 504,
+        "isolated_withheld": 1008,
+        "prior_missed": 504,
+        "prior_withheld": 1008
+      },
+      "late": {
+        "dated_missed": 504,
+        "dated_withheld": 1008,
+        "isolated_missed": 504,
+        "isolated_withheld": 1008,
+        "prior_missed": 504,
+        "prior_withheld": 1008
+      },
+      "mixed_both": {
+        "dated_missed": 1008,
+        "dated_withheld": 1512,
+        "isolated_missed": 1008,
+        "isolated_withheld": 1512,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "mixed_day": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 1008,
+        "isolated_withheld": 1512,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "mixed_late": {
+        "dated_missed": 1008,
+        "dated_withheld": 1512,
+        "isolated_missed": 1008,
+        "isolated_withheld": 1512,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "mixed_pending": {
+        "dated_missed": 1008,
+        "dated_withheld": 1512,
+        "isolated_missed": 1008,
+        "isolated_withheld": 1512,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "pending": {
+        "dated_missed": 504,
+        "dated_withheld": 1008,
+        "isolated_missed": 504,
+        "isolated_withheld": 1008,
+        "prior_missed": 504,
+        "prior_withheld": 1008
+      },
+      "premature_day": {
+        "dated_missed": 1008,
+        "dated_withheld": 1512,
+        "isolated_missed": 1008,
+        "isolated_withheld": 1512,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "shared_chain": {
+        "dated_missed": 1512,
+        "dated_withheld": 2016,
+        "isolated_missed": 1512,
+        "isolated_withheld": 2016,
+        "prior_missed": 1512,
+        "prior_withheld": 2016
+      },
+      "source_fork": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 0,
+        "isolated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "source_void": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 0,
+        "isolated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "unknown": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 0,
+        "isolated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "withdrawal": {
+        "dated_missed": 1008,
+        "dated_withheld": 1512,
+        "isolated_missed": 1008,
+        "isolated_withheld": 1512,
+        "prior_missed": 1008,
+        "prior_withheld": 1512
+      }
+    },
+    "language_differences": 0
+  },
+  "historical": {
+    "arms": {
+      "dated": {
+        "cases": 6912,
+        "flags": 6912,
+        "hidden_error": 0,
+        "missed_targets": 5904,
+        "paths": 13824,
+        "retained": 5040,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 10368,
+        "withheld": 8784
+      },
+      "isolated": {
+        "cases": 6912,
+        "flags": 6912,
+        "hidden_error": 0,
+        "missed_targets": 6480,
+        "paths": 13824,
+        "retained": 3888,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 10368,
+        "withheld": 9936
+      },
+      "prior": {
+        "cases": 6912,
+        "flags": 6912,
+        "hidden_error": 0,
+        "missed_targets": 6480,
+        "paths": 13824,
+        "retained": 3888,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 10368,
+        "withheld": 9936
+      }
+    },
+    "families": {
+      "day": {
+        "dated_missed": 0,
+        "dated_withheld": 0,
+        "isolated_missed": 432,
+        "isolated_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      },
+      "dual": {
+        "dated_missed": 864,
+        "dated_withheld": 1296,
+        "isolated_missed": 864,
+        "isolated_withheld": 1296,
+        "prior_missed": 864,
+        "prior_withheld": 1296
+      },
+      "dual_artifact": {
+        "dated_missed": 864,
+        "dated_withheld": 1296,
+        "isolated_missed": 864,
+        "isolated_withheld": 1296,
+        "prior_missed": 864,
+        "prior_withheld": 1296
+      },
+      "dual_parent": {
+        "dated_missed": 1296,
+        "dated_withheld": 1728,
+        "isolated_missed": 1296,
+        "isolated_withheld": 1728,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "dual_pending": {
+        "dated_missed": 864,
+        "dated_withheld": 1296,
+        "isolated_missed": 864,
+        "isolated_withheld": 1296,
+        "prior_missed": 864,
+        "prior_withheld": 1296
+      },
+      "dual_retarget": {
+        "dated_missed": 1296,
+        "dated_withheld": 1728,
+        "isolated_missed": 1296,
+        "isolated_withheld": 1728,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "late": {
+        "dated_missed": 288,
+        "dated_withheld": 576,
+        "isolated_missed": 432,
+        "isolated_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      },
+      "withdrawal": {
+        "dated_missed": 432,
+        "dated_withheld": 864,
+        "isolated_missed": 432,
+        "isolated_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      }
+    },
+    "language_differences": 0
+  }
+}
