@@ -1,0 +1,2189 @@
+{
+ "counts": {
+  "after": {
+   "cases": 144,
+   "flags": 108,
+   "hidden_error": 0,
+   "missed_targets": 18,
+   "reference_paths": 204,
+   "retained": 168,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "withheld": 36
+  },
+  "before": {
+   "cases": 144,
+   "flags": 0,
+   "hidden_error": 36,
+   "missed_targets": 12,
+   "reference_paths": 204,
+   "retained": 180,
+   "spurious_paths": 72,
+   "spurious_targets": 36,
+   "withheld": 24
+  }
+ },
+ "errors": [
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_void",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_void",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_void",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_void",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_void",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_void",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_void",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_void",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_void",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_void",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_void",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_void",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_conflict",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_conflict",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_conflict",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_conflict",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_conflict",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_conflict",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_conflict",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_conflict",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_conflict",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_conflict",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_conflict",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_conflict",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_unknown",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_unknown",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_unknown",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_unknown",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_unknown",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_unknown",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_unknown",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_unknown",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_unknown",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_unknown",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_unknown",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_unknown",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_reassignment",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_reassignment",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_reassignment",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_reassignment",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_reassignment",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_reassignment",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_reassignment",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_reassignment",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_reassignment",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_reassignment",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_reassignment",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_reassignment",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_late_correction",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_late_correction",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_late_correction",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "lost_late_correction",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_late_correction",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_late_correction",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_late_correction",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "lost_late_correction",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_late_correction",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_late_correction",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_late_correction",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "lost_late_correction",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "same_count_substitution",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A0"
+   ],
+   "family": "same_count_substitution",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "same_count_substitution",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A0"
+   ],
+   "family": "same_count_substitution",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 0
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "same_count_substitution",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A1"
+   ],
+   "family": "same_count_substitution",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "same_count_substitution",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A1"
+   ],
+   "family": "same_count_substitution",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 1
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "same_count_substitution",
+   "observed": "c9096475c81dd3c89e8a48fdfab9297cb7ee2e3660b445270c34613142cf5b90",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 0,
+   "blocked": [
+    "A2"
+   ],
+   "family": "same_count_substitution",
+   "observed": "8eec37d918215fd22c9569e83f3cc9d7f1077b18b3c3448a193d65d5d0f8825d",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "same_count_substitution",
+   "observed": "e8e4153b7add337fb535daf11473cfdfdaaa361ec618e910a6acb3d3d53ff86a",
+   "other": 0,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  },
+  {
+   "alternative": 1,
+   "blocked": [
+    "A2"
+   ],
+   "family": "same_count_substitution",
+   "observed": "1f4254f39e58fb00b4687015470359711ae377eda102da84abebffbe1da598b9",
+   "other": 1,
+   "remaining": [],
+   "spurious": [
+    [
+     "A",
+     [
+      [
+       "A0",
+       1
+      ],
+      [
+       "A1",
+       1
+      ],
+      [
+       "A2",
+       1
+      ]
+     ]
+    ]
+   ],
+   "stage": 2
+  }
+ ],
+ "unique_visible": 4
+}

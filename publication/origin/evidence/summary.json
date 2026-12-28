@@ -1,0 +1,69 @@
+{
+ "clinical_use": false,
+ "language_disagreements": 0,
+ "totals": {
+  "en": {
+   "cases": 1536,
+   "flags": 1056,
+   "hidden_error": 0,
+   "missed_targets": 144,
+   "notices": 9984,
+   "reference_paths": 2112,
+   "reference_targets": 1824,
+   "retained": 1824,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "withheld": 288
+  },
+  "ko": {
+   "cases": 1536,
+   "flags": 1056,
+   "hidden_error": 0,
+   "missed_targets": 144,
+   "notices": 9984,
+   "reference_paths": 2112,
+   "reference_targets": 1824,
+   "retained": 1824,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "withheld": 288
+  },
+  "origin": {
+   "cases": 1536,
+   "flags": 1056,
+   "hidden_error": 0,
+   "missed_targets": 144,
+   "reference_paths": 2112,
+   "reference_targets": 1824,
+   "retained": 1824,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "withheld": 288
+  },
+  "prior": {
+   "cases": 1536,
+   "flags": 0,
+   "hidden_error": 384,
+   "missed_targets": 96,
+   "reference_paths": 2112,
+   "reference_targets": 1824,
+   "retained": 1920,
+   "spurious_paths": 768,
+   "spurious_targets": 384,
+   "withheld": 192
+  },
+  "shared": {
+   "cases": 1536,
+   "flags": 0,
+   "hidden_error": 384,
+   "missed_targets": 96,
+   "reference_paths": 2112,
+   "reference_targets": 1824,
+   "retained": 1920,
+   "spurious_paths": 768,
+   "spurious_targets": 384,
+   "withheld": 192
+  }
+ },
+ "unavailable_or_truncated_holds": 3072
+}
