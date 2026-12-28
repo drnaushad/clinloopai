@@ -1,0 +1,17 @@
+family,truth,baseline,scoped,additional
+clean,AB,AB,AB,AB
+gap,AB,AB,AB,AB
+retry_missing,AB,B,B,AB
+unsigned,AB,B,B,AB
+collision,AB,B,B,AB
+changed,AB,B,B,B
+later,AB,B,B,B
+mixed_later,AB,-,*,*
+mixed_collision,AB,-,*,AB
+mixed_unsigned,AB,-,*,AB
+mixed_change,AB,-,*,*
+mixed_retarget,AB,-,-,-
+true_void,B,B,B,B
+source_conflict,B,B,B,B
+unknown,B,B,B,B
+bad_link,B,B,B,B
