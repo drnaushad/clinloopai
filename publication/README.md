@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Reconciliation by connected component and availability-time audit](reconcile/README.md)
+
 [Separating unrelated paths from disputed revisions](scoped/README.md)
 
 [Revision reconciliation and withdrawal counterexamples](revision/README.md)

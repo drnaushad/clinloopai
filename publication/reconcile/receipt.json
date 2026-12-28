@@ -1,0 +1,17 @@
+{
+ "base":"d287246d4dd1d6576541076d78d22444596e710b",
+ "design":"9938e6a4f1244e539b2bf68f25f9bb0b2f413dda",
+ "reader":"e479fcaff14253c916e5e9052fe6b8e1878cc01f",
+ "synthetic_only":true,
+ "selected_historical":3360,
+ "historical_withheld":4704,
+ "fresh_paired":13824,
+ "arms":"evidence/summary.json",
+ "counterexamples":"evidence/twins.json",
+ "checks":{"gate_timeline_historical_replay":true,"selected_regressions":901,"focused_included":31,"mutations_killed":8,"mutations_run":8,"ledger_recount":true,"clean_archive_byte_replay":true},
+ "initial_failure":"Expected 4704 histories, observed 3360. Historical ledger unchanged after correcting denominator.",
+ "initial_ledger_sha256":"6f119e16243d9b0f64863bf6655c6ab96bea48d0a5af24f70d17d1f30726f05b",
+ "development_failure":"Incompatible archived copies could each receive a timestamp disposition. Blocked connected fork.",
+ "limits":["simulated custody and audit","common omissions","controlled grammar","no independent clinical validation"],
+ "clinical_use":false
+}

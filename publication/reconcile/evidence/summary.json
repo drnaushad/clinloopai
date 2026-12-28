@@ -1,0 +1,256 @@
+{
+  "fresh": {
+    "arms": {
+      "audit": {
+        "cases": 13824,
+        "flags": 12960,
+        "hidden_error": 0,
+        "missed_targets": 6480,
+        "paths": 25056,
+        "retained": 15120,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 19440,
+        "withheld": 9936
+      },
+      "component": {
+        "cases": 13824,
+        "flags": 12960,
+        "hidden_error": 0,
+        "missed_targets": 9072,
+        "paths": 25056,
+        "retained": 11232,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 19440,
+        "withheld": 13824
+      },
+      "prior": {
+        "cases": 13824,
+        "flags": 12960,
+        "hidden_error": 0,
+        "missed_targets": 10368,
+        "paths": 25056,
+        "retained": 9936,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 19440,
+        "withheld": 15120
+      }
+    },
+    "families": {
+      "clean": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 0,
+        "component_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "clock": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 432,
+        "component_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      },
+      "day": {
+        "audit_missed": 432,
+        "audit_withheld": 864,
+        "component_missed": 432,
+        "component_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      },
+      "dual": {
+        "audit_missed": 864,
+        "audit_withheld": 1296,
+        "component_missed": 864,
+        "component_withheld": 1296,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "dual_artifact": {
+        "audit_missed": 864,
+        "audit_withheld": 1296,
+        "component_missed": 864,
+        "component_withheld": 1296,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "dual_clock": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 864,
+        "component_withheld": 1296,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "dual_parent": {
+        "audit_missed": 1296,
+        "audit_withheld": 1728,
+        "component_missed": 1296,
+        "component_withheld": 1728,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "dual_pending": {
+        "audit_missed": 864,
+        "audit_withheld": 1296,
+        "component_missed": 1296,
+        "component_withheld": 1728,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "dual_retarget": {
+        "audit_missed": 1296,
+        "audit_withheld": 1728,
+        "component_missed": 1296,
+        "component_withheld": 1728,
+        "prior_missed": 1296,
+        "prior_withheld": 1728
+      },
+      "fork": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 0,
+        "component_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "gap_clock": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 864,
+        "component_withheld": 1296,
+        "prior_missed": 864,
+        "prior_withheld": 1296
+      },
+      "late": {
+        "audit_missed": 432,
+        "audit_withheld": 864,
+        "component_missed": 432,
+        "component_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      },
+      "signed": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 0,
+        "component_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "unknown": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 0,
+        "component_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "void": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 0,
+        "component_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "withdrawal": {
+        "audit_missed": 432,
+        "audit_withheld": 864,
+        "component_missed": 432,
+        "component_withheld": 864,
+        "prior_missed": 432,
+        "prior_withheld": 864
+      }
+    },
+    "language_differences": 0
+  },
+  "historical": {
+    "arms": {
+      "audit": {
+        "cases": 3360,
+        "flags": 3360,
+        "hidden_error": 0,
+        "missed_targets": 2016,
+        "paths": 6720,
+        "retained": 3696,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 5040,
+        "withheld": 3024
+      },
+      "component": {
+        "cases": 3360,
+        "flags": 3360,
+        "hidden_error": 0,
+        "missed_targets": 3024,
+        "paths": 6720,
+        "retained": 2016,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 5040,
+        "withheld": 4704
+      },
+      "prior": {
+        "cases": 3360,
+        "flags": 3360,
+        "hidden_error": 0,
+        "missed_targets": 3024,
+        "paths": 6720,
+        "retained": 2016,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 5040,
+        "withheld": 4704
+      }
+    },
+    "families": {
+      "changed": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 336,
+        "component_withheld": 672,
+        "prior_missed": 336,
+        "prior_withheld": 672
+      },
+      "later": {
+        "audit_missed": 336,
+        "audit_withheld": 672,
+        "component_missed": 336,
+        "component_withheld": 672,
+        "prior_missed": 336,
+        "prior_withheld": 672
+      },
+      "mixed_change": {
+        "audit_missed": 0,
+        "audit_withheld": 0,
+        "component_missed": 672,
+        "component_withheld": 1008,
+        "prior_missed": 672,
+        "prior_withheld": 1008
+      },
+      "mixed_later": {
+        "audit_missed": 672,
+        "audit_withheld": 1008,
+        "component_missed": 672,
+        "component_withheld": 1008,
+        "prior_missed": 672,
+        "prior_withheld": 1008
+      },
+      "mixed_retarget": {
+        "audit_missed": 1008,
+        "audit_withheld": 1344,
+        "component_missed": 1008,
+        "component_withheld": 1344,
+        "prior_missed": 1008,
+        "prior_withheld": 1344
+      }
+    },
+    "language_differences": 0
+  }
+}
