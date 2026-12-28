@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-28",
+  "design": "ae8c39ed0c6d7dd0c33db4c992520ff93410c5c6",
+  "engine": "fb1997aee92c2111d72488875b4c82ddb9906eb5",
+  "suite": "738 passed in 44.67s",
+  "replays": 8,
+  "technical_cross_check": 864,
+  "independent_cases_verified": 0,
+  "clinical_participants": 0,
+  "independent_replications": 0,
+  "submission_ready": false,
+  "clinical_use": false
+}
