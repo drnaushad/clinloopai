@@ -1,0 +1,5 @@
+# Fictional revision study
+
+Baseline 011a924795c8d23ee846998dba9870c2e3323d99. Replay all 1,536 prior withheld paths from the ledger. Replay existing verifier unchanged. Then add a complete independently supplied next-epoch retry and separately exact external revision decisions. Preserve original flags, every prior valid path, patient boundaries and continuity. Permit restoration only under the original registered inventory. Require separate explicit adjudication for an exact same-version false transport copy or archived strictly older equivalent event. Never override an unexplained later withdrawal. All added observations are simulations.
+
+Freeze 18 families × 3 stages × 2 alternative and 2 unrelated states × 40 variants = 8,640 matched histories, seed 84732. One count per EN/KO pair. Expect identical bilingual outputs, no unsupported credit or lost prior paths, fewer withheld paths and missed targets, unchanged flags. Test rollback, competing revisions, changed fields, cross-scope, malicious dispositions, retries, duplicates and missing evidence. Keep shared-source loss as a failing control. No tuning. No clinical use.
