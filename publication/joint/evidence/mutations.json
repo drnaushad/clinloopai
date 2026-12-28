@@ -1,0 +1,1 @@
+{"killed": [["<lambda>", "fork"], ["test_dependency", "chain"], ["test_invalid", "parent"], ["test_invalid", "child"], ["test_invalid", "cross"], ["test_joint_receipt", "duplicate"], ["<lambda>", "repeat_unresolved"], ["test_joint_receipt", "tag"]]}

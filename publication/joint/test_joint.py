@@ -190,3 +190,10 @@ def test_envelope(fault):
     if fault == "expiry":
         rec["custody"]["current"]["epoch"] = 3
     assert states(data) == ["C"] * 3
+
+
+def test_repeat_unresolved():
+    data = sample()
+    records = data[2]["dates"](None)["decisions"]
+    records.append(records[0])
+    assert states(data) == ["C"] * 3

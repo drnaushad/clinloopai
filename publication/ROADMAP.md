@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Joint timing decisions and component isolation](joint/README.md)
+
 [Timing conflicts and event-date reconciliation](lineage/README.md)
 
 [Reconciliation by connected component and availability-time audit](reconcile/README.md)
