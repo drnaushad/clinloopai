@@ -1,0 +1,15 @@
+{
+ "baseline":"88474517799d3f6b0b1b981d2d8157f948e4ff77",
+ "protocol":"51fe5e643c7b41eb99f23483394e8f4061097678",
+ "reader_commit":"1fc8abf2a6108ce810eb16676e4e900e3a64d400",
+ "environment":"Python 3.11.7",
+ "scope":"fictional offline research",
+ "historical":{"unsafe":768,"masked":384,"independent_register_remaining":0,"shared_remaining":768},
+ "paired_histories":3840,
+ "results":"evidence/summary.json",
+ "tests":{"bash publication/origin/verify.sh":22,"bash publication/run.sh":781,"focused_included":21,"mutants_killed":5,"mutants_run":5},
+ "red":["malformed extra register key","duplicate commitment"],
+ "green":"validate entire register with existing reconcile before per-key comparison",
+ "limitations":["simulated additional authority and archive","common omission indistinguishable","controlled bilingual grammar","no clinician validation","no workload measurement"],
+ "clinical_use":false
+}

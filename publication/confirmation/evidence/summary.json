@@ -1,0 +1,232 @@
+{
+ "clinical_use": false,
+ "families": {
+  "amended": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "collision": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "duplicate": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "episode_change": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "extra_collision": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 192,
+   "withheld_before": 192
+  },
+  "intact": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "known_void": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "late_valid_alternative": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 576,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "lost_same_revision_valid_conflict": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "missing": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 192,
+   "withheld_before": 192
+  },
+  "old_and_void": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "redirected": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "restored": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "substituted": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "two_older": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 0,
+   "withheld_before": 192
+  },
+  "two_omissions": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "unneeded_old_loss": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 384,
+   "withheld_after": 0,
+   "withheld_before": 192
+  },
+  "unversioned": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "withdrawn": {
+   "cases": 192,
+   "spurious": 192,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  },
+  "wrong_chain": {
+   "cases": 192,
+   "spurious": 0,
+   "valid": 192,
+   "withheld_after": 0,
+   "withheld_before": 0
+  }
+ },
+ "paired_disagreements": 0,
+ "totals": {
+  "absent": {
+   "cases": 3840,
+   "flags": 3840,
+   "hidden_error": 0,
+   "missed_targets": 4608,
+   "reference_paths": 5568,
+   "reference_targets": 4608,
+   "restored_keys": 0,
+   "retained": 0,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "unconfirmed": 3840,
+   "withheld": 5568
+  },
+  "backfill": {
+   "cases": 3840,
+   "flags": 2688,
+   "hidden_error": 0,
+   "missed_targets": 192,
+   "reference_paths": 5568,
+   "reference_targets": 4608,
+   "restored_keys": 768,
+   "retained": 5184,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "unconfirmed": 0,
+   "withheld": 384
+  },
+  "before": {
+   "cases": 3840,
+   "flags": 0,
+   "hidden_error": 960,
+   "missed_targets": 192,
+   "reference_paths": 5568,
+   "reference_targets": 4608,
+   "restored_keys": 0,
+   "retained": 5184,
+   "spurious_paths": 1920,
+   "spurious_targets": 960,
+   "unconfirmed": 0,
+   "withheld": 384
+  },
+  "independent": {
+   "cases": 3840,
+   "flags": 2688,
+   "hidden_error": 0,
+   "missed_targets": 384,
+   "reference_paths": 5568,
+   "reference_targets": 4608,
+   "restored_keys": 0,
+   "retained": 4800,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "unconfirmed": 0,
+   "withheld": 768
+  },
+  "intact": {
+   "cases": 3840,
+   "flags": 2688,
+   "hidden_error": 0,
+   "missed_targets": 384,
+   "reference_paths": 5568,
+   "reference_targets": 4608,
+   "restored_keys": 0,
+   "retained": 4800,
+   "spurious_paths": 0,
+   "spurious_targets": 0,
+   "unconfirmed": 0,
+   "withheld": 768
+  },
+  "shared": {
+   "cases": 3840,
+   "flags": 0,
+   "hidden_error": 960,
+   "missed_targets": 192,
+   "reference_paths": 5568,
+   "reference_targets": 4608,
+   "restored_keys": 0,
+   "retained": 5184,
+   "spurious_paths": 1920,
+   "spurious_targets": 960,
+   "unconfirmed": 0,
+   "withheld": 384
+  }
+ }
+}

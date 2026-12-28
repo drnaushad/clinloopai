@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Confirmation under shared omissions and verified history recovery](confirmation/README.md)
+
 [Shared omissions and origin-capture verification](origin/README.md)
 
 [Upstream omissions, common-source failures and independent review materials](upstream/README.md)
