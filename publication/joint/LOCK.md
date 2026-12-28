@@ -1,0 +1,5 @@
+# Paired timing decisions
+
+Base 7891ee8229cd01f5ac658990f97135bb93bff12e. Replay every previous post-date hold. Separate original reader, same-observation component isolation and extra simulated evidence. Require all previous identity, scope, history, receipt and graph checks. A malformed receipt fails globally. Isolate structurally valid but chronologically ineligible decisions only on disconnected components. Never split linked events. No credit for dual time changes without a separate exact joint disposition binding both original reviews. Require worst-case chronology, including same-row availability and neighboring events. No override of withdrawals, forks, identity changes or unknown versions.
+
+Seed 671031. 16 families × 3 stages × two target states × 192 variants = 18,432 matched fictional histories. One count per EN/KO pair. Star permits B only on distinct targets. Dash means neither chain. Require zero unsupported gains or lost valid paths, unchanged flags, fewer fresh withheld paths and missed targets with identical evidence, exact replay, recount and language parity. No tuning or clinical use.

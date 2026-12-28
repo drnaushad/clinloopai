@@ -1,0 +1,17 @@
+family,truth,old,split,extra
+clean,AB,AB,AB,AB
+date,AB,AB,AB,AB
+pending,AB,B,B,AB
+joint,AB,B,B,AB
+joint_unsigned,AB,B,B,B
+joint_early,AB,B,B,B
+joint_late,AB,B,B,B
+split_early,AB,-,*,*
+split_late,AB,-,*,*
+split_joint,AB,-,*,AB
+split_both,AB,-,*,*
+bridge,AB,-,-,-
+redirect,AB,-,-,-
+withdrawal,AB,B,B,B
+source_void,B,B,B,B
+source_fork,B,B,B,B
