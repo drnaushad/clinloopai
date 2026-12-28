@@ -1,0 +1,1 @@
+{"killed": [["test_refuse_even_with_receipt", "forward"], ["test_refuse_even_with_receipt", "changed"], ["test_refuse_even_with_receipt", "later"], ["test_resolution", "stale"], ["test_retry", "foreign"], ["test_retry", "prior"], ["test_resolution", "foreign"]]}

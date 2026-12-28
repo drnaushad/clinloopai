@@ -1,0 +1,13 @@
+{
+ "base":"011a924795c8d23ee846998dba9870c2e3323d99",
+ "design":"2742f7ad3d18808d0b0f0e893782c4818c75a6cc",
+ "reader":"70bcbb3361a3955736f2830473768ed8ef695369",
+ "synthetic_only":true,
+ "selected_historical":1536,
+ "fresh_paired":8640,
+ "arms":"evidence/summary.json",
+ "counterexamples":"evidence/twins.json",
+ "checks":{"gate_timeline_historical_replay":true,"selected_regressions":848,"focused_included":36,"mutations_killed":7,"mutations_run":7,"ledger_recount":true,"clean_archive_byte_replay":true},
+ "limits":["simulated decisions and custody","common source omission remains unsafe","scripted grammar","no external validation"],
+ "clinical_use":false
+}

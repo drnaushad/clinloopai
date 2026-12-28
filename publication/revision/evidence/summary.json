@@ -1,0 +1,264 @@
+{
+  "fresh": {
+    "arms": {
+      "baseline": {
+        "cases": 8640,
+        "flags": 7680,
+        "hidden_error": 0,
+        "missed_targets": 2400,
+        "paths": 14400,
+        "retained": 9600,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 11520,
+        "withheld": 4800
+      },
+      "retry": {
+        "cases": 8640,
+        "flags": 7680,
+        "hidden_error": 0,
+        "missed_targets": 1920,
+        "paths": 14400,
+        "retained": 10560,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 11520,
+        "withheld": 3840
+      },
+      "verified": {
+        "cases": 8640,
+        "flags": 7680,
+        "hidden_error": 0,
+        "missed_targets": 1200,
+        "paths": 14400,
+        "retained": 12000,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 11520,
+        "withheld": 2400
+      }
+    },
+    "families": {
+      "archive_changed": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 240,
+        "verified_withheld": 480
+      },
+      "archive_unsigned": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 240,
+        "verified_withheld": 480
+      },
+      "archived": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "broken_reference": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "collision_decided": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "collision_pending": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 240,
+        "verified_withheld": 480
+      },
+      "intact": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "later_withdrawal": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 240,
+        "verified_withheld": 480
+      },
+      "missing_retry": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "multiple_faults": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "recovered_before": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "retargeted": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "source_fork": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "source_void": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "still_incomplete": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 240,
+        "retry_withheld": 480,
+        "verified_missed": 240,
+        "verified_withheld": 480
+      },
+      "two_missing": {
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "unknown_version": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "wrong_episode": {
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      }
+    },
+    "language_differences": 0
+  },
+  "historical": {
+    "arms": {
+      "baseline": {
+        "cases": 1536,
+        "flags": 1536,
+        "hidden_error": 0,
+        "missed_targets": 768,
+        "paths": 3072,
+        "retained": 1536,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 2304,
+        "withheld": 1536
+      },
+      "retry": {
+        "cases": 1536,
+        "flags": 1536,
+        "hidden_error": 0,
+        "missed_targets": 576,
+        "paths": 3072,
+        "retained": 1920,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 2304,
+        "withheld": 1152
+      },
+      "verified": {
+        "cases": 1536,
+        "flags": 1536,
+        "hidden_error": 0,
+        "missed_targets": 192,
+        "paths": 3072,
+        "retained": 2688,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 2304,
+        "withheld": 384
+      }
+    },
+    "families": {
+      "future_void": {
+        "baseline_missed": 192,
+        "baseline_withheld": 384,
+        "retry_missed": 192,
+        "retry_withheld": 384,
+        "verified_missed": 192,
+        "verified_withheld": 384
+      },
+      "incomplete_reissue": {
+        "baseline_missed": 192,
+        "baseline_withheld": 384,
+        "retry_missed": 0,
+        "retry_withheld": 0,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "stale_after_gap": {
+        "baseline_missed": 192,
+        "baseline_withheld": 384,
+        "retry_missed": 192,
+        "retry_withheld": 384,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      },
+      "unresolved": {
+        "baseline_missed": 192,
+        "baseline_withheld": 384,
+        "retry_missed": 192,
+        "retry_withheld": 384,
+        "verified_missed": 0,
+        "verified_withheld": 0
+      }
+    },
+    "language_differences": 0
+  }
+}

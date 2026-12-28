@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Revision reconciliation and withdrawal counterexamples](revision/README.md)
+
 [Independent correction checks and selective reissue](reissue/README.md)
 
 [Confirmation under shared omissions and verified history recovery](confirmation/README.md)
