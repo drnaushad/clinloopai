@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Separating unrelated paths from disputed revisions](scoped/README.md)
+
 [Revision reconciliation and withdrawal counterexamples](revision/README.md)
 
 [Independent correction checks and selective reissue](reissue/README.md)

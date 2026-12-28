@@ -1,0 +1,256 @@
+{
+  "fresh": {
+    "arms": {
+      "additional": {
+        "cases": 10752,
+        "flags": 9408,
+        "hidden_error": 0,
+        "missed_targets": 3024,
+        "paths": 18816,
+        "retained": 14112,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 14784,
+        "withheld": 4704
+      },
+      "baseline": {
+        "cases": 10752,
+        "flags": 9408,
+        "hidden_error": 0,
+        "missed_targets": 6720,
+        "paths": 18816,
+        "retained": 8736,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 14784,
+        "withheld": 10080
+      },
+      "scoped": {
+        "cases": 10752,
+        "flags": 9408,
+        "hidden_error": 0,
+        "missed_targets": 5376,
+        "paths": 18816,
+        "retained": 10080,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 14784,
+        "withheld": 8736
+      }
+    },
+    "families": {
+      "bad_link": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "scoped_missed": 0,
+        "scoped_withheld": 0
+      },
+      "changed": {
+        "additional_missed": 336,
+        "additional_withheld": 672,
+        "baseline_missed": 336,
+        "baseline_withheld": 672,
+        "scoped_missed": 336,
+        "scoped_withheld": 672
+      },
+      "clean": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "scoped_missed": 0,
+        "scoped_withheld": 0
+      },
+      "collision": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 336,
+        "baseline_withheld": 672,
+        "scoped_missed": 336,
+        "scoped_withheld": 672
+      },
+      "gap": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "scoped_missed": 0,
+        "scoped_withheld": 0
+      },
+      "later": {
+        "additional_missed": 336,
+        "additional_withheld": 672,
+        "baseline_missed": 336,
+        "baseline_withheld": 672,
+        "scoped_missed": 336,
+        "scoped_withheld": 672
+      },
+      "mixed_change": {
+        "additional_missed": 672,
+        "additional_withheld": 1008,
+        "baseline_missed": 1008,
+        "baseline_withheld": 1344,
+        "scoped_missed": 672,
+        "scoped_withheld": 1008
+      },
+      "mixed_collision": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 1008,
+        "baseline_withheld": 1344,
+        "scoped_missed": 672,
+        "scoped_withheld": 1008
+      },
+      "mixed_later": {
+        "additional_missed": 672,
+        "additional_withheld": 1008,
+        "baseline_missed": 1008,
+        "baseline_withheld": 1344,
+        "scoped_missed": 672,
+        "scoped_withheld": 1008
+      },
+      "mixed_retarget": {
+        "additional_missed": 1008,
+        "additional_withheld": 1344,
+        "baseline_missed": 1008,
+        "baseline_withheld": 1344,
+        "scoped_missed": 1008,
+        "scoped_withheld": 1344
+      },
+      "mixed_unsigned": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 1008,
+        "baseline_withheld": 1344,
+        "scoped_missed": 672,
+        "scoped_withheld": 1008
+      },
+      "retry_missing": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 336,
+        "baseline_withheld": 672,
+        "scoped_missed": 336,
+        "scoped_withheld": 672
+      },
+      "source_conflict": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "scoped_missed": 0,
+        "scoped_withheld": 0
+      },
+      "true_void": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "scoped_missed": 0,
+        "scoped_withheld": 0
+      },
+      "unknown": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 0,
+        "baseline_withheld": 0,
+        "scoped_missed": 0,
+        "scoped_withheld": 0
+      },
+      "unsigned": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 336,
+        "baseline_withheld": 672,
+        "scoped_missed": 336,
+        "scoped_withheld": 672
+      }
+    },
+    "language_differences": 0
+  },
+  "historical": {
+    "arms": {
+      "additional": {
+        "cases": 2400,
+        "flags": 2400,
+        "hidden_error": 0,
+        "missed_targets": 480,
+        "paths": 4800,
+        "retained": 3840,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 3600,
+        "withheld": 960
+      },
+      "baseline": {
+        "cases": 2400,
+        "flags": 2400,
+        "hidden_error": 0,
+        "missed_targets": 1200,
+        "paths": 4800,
+        "retained": 2400,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 3600,
+        "withheld": 2400
+      },
+      "scoped": {
+        "cases": 2400,
+        "flags": 2400,
+        "hidden_error": 0,
+        "missed_targets": 1200,
+        "paths": 4800,
+        "retained": 2400,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 3600,
+        "withheld": 2400
+      }
+    },
+    "families": {
+      "archive_changed": {
+        "additional_missed": 240,
+        "additional_withheld": 480,
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "scoped_missed": 240,
+        "scoped_withheld": 480
+      },
+      "archive_unsigned": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "scoped_missed": 240,
+        "scoped_withheld": 480
+      },
+      "collision_pending": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "scoped_missed": 240,
+        "scoped_withheld": 480
+      },
+      "later_withdrawal": {
+        "additional_missed": 240,
+        "additional_withheld": 480,
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "scoped_missed": 240,
+        "scoped_withheld": 480
+      },
+      "still_incomplete": {
+        "additional_missed": 0,
+        "additional_withheld": 0,
+        "baseline_missed": 240,
+        "baseline_withheld": 480,
+        "scoped_missed": 240,
+        "scoped_withheld": 480
+      }
+    },
+    "language_differences": 0
+  }
+}
