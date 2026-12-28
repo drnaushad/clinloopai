@@ -30,8 +30,6 @@ def test_recovery():
 def test_block(mode):
     a, o, k, r = example(mode)
     u, v, w = r[1]
-    if mode == "late":
-        pass
     if mode == "missing":
         w = None
     if mode == "swapped":
@@ -50,3 +48,42 @@ def test_block(mode):
 
     first, b = review(a, o, roots=[r[0], (u, v, w)], **k)
     assert first == b and not proofs(b)
+
+
+@pytest.mark.parametrize(
+    "field", ["role", "wrong_hash", "duplicate", "extra", "swap_pair"]
+)
+def test_tamper(field):
+    a, o, k, r = example()
+    u, v, w = r[1]
+    scope = digest(a[0]["c"])
+    doc = deepcopy(w(scope))
+    if field == "role":
+        doc["role"] = "availability-audit-v1"
+    if field == "wrong_hash":
+        doc["decisions"][0][2] = "f" * 64
+    if field == "duplicate":
+        doc["decisions"] *= 2
+    if field == "extra":
+        doc["grant"] = True
+    if field == "swap_pair":
+        doc["decisions"] = r[0][2](scope)["decisions"]
+    first, b = review(a, o, roots=[r[0], (u, v, lambda _: doc)], **k)
+    assert first == b and not proofs(b)
+
+
+def test_snapshot():
+    a, o, k, r = example()
+    calls = []
+
+    def provider(s):
+        calls.append(s)
+        return r[1][0](s) if len(calls) == 1 else None
+
+    second = (provider, *r[1][1:])
+    _, b = review(a, o, roots=[r[0], second], **k)
+    assert len(calls) == 1 and len(proofs(b)) == 2
+    assert len(b["branches"]["roots"]) == 2
+    assert review(a, o, roots=[*r, r[1]], **k)[1]["paths"] == []
+    with pytest.raises(ValueError):
+        review(a, o, roots=r * 9, **k)

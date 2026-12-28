@@ -1,0 +1,88 @@
+{
+  "fresh": {
+    "arms": {
+      "candidate": {
+        "cases": 33280,
+        "eligible_held": 0,
+        "flags": 33215,
+        "hidden_error": 0,
+        "missed_targets": 36556,
+        "paths": 99840,
+        "retained": 36816,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 66560,
+        "withheld": 63024
+      },
+      "first": {
+        "cases": 33280,
+        "eligible_held": 16459,
+        "flags": 33215,
+        "hidden_error": 0,
+        "missed_targets": 48110,
+        "paths": 99840,
+        "retained": 20357,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 66560,
+        "withheld": 79483
+      },
+      "prior": {
+        "cases": 33280,
+        "eligible_held": 7371,
+        "flags": 33215,
+        "hidden_error": 0,
+        "missed_targets": 39715,
+        "paths": 99840,
+        "retained": 29445,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 66560,
+        "withheld": 70395
+      }
+    },
+    "families": {
+      "XXX": {
+        "candidate_missed": 4108,
+        "candidate_withheld": 15600,
+        "first_missed": 4459,
+        "first_withheld": 17355,
+        "prior_missed": 4459,
+        "prior_withheld": 17355
+      },
+      "XXZ": {
+        "candidate_missed": 7488,
+        "candidate_withheld": 12480,
+        "first_missed": 9841,
+        "first_withheld": 16011,
+        "prior_missed": 8424,
+        "prior_withheld": 14352
+      },
+      "XYX": {
+        "candidate_missed": 7488,
+        "candidate_withheld": 12480,
+        "first_missed": 9797,
+        "first_withheld": 15953,
+        "prior_missed": 8424,
+        "prior_withheld": 14352
+      },
+      "XYY": {
+        "candidate_missed": 7488,
+        "candidate_withheld": 12480,
+        "first_missed": 9846,
+        "first_withheld": 15997,
+        "prior_missed": 8424,
+        "prior_withheld": 14352
+      },
+      "XYZ": {
+        "candidate_missed": 9984,
+        "candidate_withheld": 9984,
+        "first_missed": 14167,
+        "first_withheld": 14167,
+        "prior_missed": 9984,
+        "prior_withheld": 9984
+      }
+    },
+    "language_differences": 0
+  }
+}

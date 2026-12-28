@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Separate timing approval chains](branches/README.md)
+
 [Reconciling separate joint approvals](fragments/README.md)
 
 [Combining timing and supersession evidence](mixed/README.md)

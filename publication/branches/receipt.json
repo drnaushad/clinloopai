@@ -1,0 +1,16 @@
+{
+ "baseline": "220c9b84d861537cdf698177b4aabb6e251ecabd",
+ "freeze": "0ce5434ae6884684558063b1b7015f41e7380e3e",
+ "reader": "8b42705ee57d78a043810a90fbdc79fd5194dd77",
+ "pinned_replay": "bash publication/fragments/verify.sh ../ClinLoopAI-fragments-ledgers",
+ "gate_timeline_reproduce_passed": true,
+ "historical_held": 51456,
+ "historical_missed_targets": 29304,
+ "regression": "bash publication/run.sh",
+ "environment": "Sandbox stdio timed out, host passed both stdio checks and selected pytest suite",
+ "selected_passed": 1097,
+ "focused_included": 14,
+ "mutations_detected": 6,
+ "scope": "Offline fictional structured notices only. No clinical authorization.",
+ "rebuild": "bash publication/branches/verify.sh ledgers --replay"
+}
