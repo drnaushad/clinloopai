@@ -1,0 +1,11 @@
+{
+ "base":"d92ebd4d85466848ebb01e146ee68b579539e536",
+ "design":"44c4f3f12c8f6c0b56d7549d96f83d61c999e85c",
+ "reader":"737fa233c1e3d4016f643fdb000e6248aa31400e",
+ "compression":"9c181c38e9132300cba59cc3a9e7f05c84f81d65",
+ "historical_selected":15552,"historical_withheld":24768,"fresh_paired":23040,
+ "arms":"evidence/summary.json","stress":"evidence/twins.json",
+ "checks":{"gate_timeline_historical_replay":true,"initial_suite_failures":["release inventory size","prior file over 16 MiB"],"packaged_selected_suite":1031,"focused_included":33,"final_mutations_killed":6,"final_mutations_run":6,"ledger_recount":true,"clean_reader_archive_byte_replay":true,"prior_gzip_raw_sha256_verified":true},
+ "limits":["synthetic decisions","common omissions","controlled notices","no independent clinical validation"],
+ "clinical_use":false
+}

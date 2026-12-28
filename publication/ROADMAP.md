@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Mixed revision evidence and withheld-path audit](front/README.md)
+
 [Joint chronology and independent path recovery](bounds/README.md)
 
 [Joint timing decisions and component isolation](joint/README.md)
