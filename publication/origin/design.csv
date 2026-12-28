@@ -1,0 +1,17 @@
+family,source,visible,kept,affected
+intact,1,1,1,0
+duplicate,1,1,1,0
+withdrawn,0,1,0,1
+collision,0,1,0,1
+unversioned,0,1,0,1
+redirected,0,1,0,1
+amended,0,1,0,1
+substituted,0,1,0,1
+missing,1,0,0,1
+unneeded_old_loss,1,1,0,1
+extra_collision,1,0,0,1
+known_void,0,0,0,0
+two_omissions,0,1,0,2
+episode_change,0,1,0,1
+wrong_chain,0,0,0,0
+restored,1,1,1,0
