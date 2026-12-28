@@ -1,0 +1,23 @@
+{
+ "never_observed": {
+  "held": 0,
+  "packets": 768,
+  "spurious_paths": 768,
+  "valid_paths": 768,
+  "withheld_valid_paths": 0
+ },
+ "previously_observed": {
+  "held": 768,
+  "packets": 768,
+  "spurious_paths": 0,
+  "valid_paths": 768,
+  "withheld_valid_paths": 768
+ },
+ "unknown_lineage": {
+  "held": 768,
+  "packets": 768,
+  "spurious_paths": 0,
+  "valid_paths": 768,
+  "withheld_valid_paths": 768
+ }
+}
