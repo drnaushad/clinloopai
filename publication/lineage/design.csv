@@ -1,0 +1,17 @@
+family,truth,prior,isolated,dated
+clean,AB,AB,AB,AB
+clock,AB,AB,AB,AB
+day,AB,B,B,AB
+pending,AB,B,B,B
+late,AB,B,B,B
+mixed_late,AB,-,*,*
+mixed_day,AB,-,*,AB
+mixed_pending,AB,-,*,*
+shared_chain,AB,-,-,-
+changed_target,AB,-,-,-
+premature_day,AB,-,*,*
+withdrawal,AB,*,*,*
+source_void,B,B,B,B
+source_fork,B,B,B,B
+unknown,B,B,B,B
+mixed_both,AB,-,*,*
