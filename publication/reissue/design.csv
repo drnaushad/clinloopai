@@ -1,0 +1,17 @@
+family,truth,prior,reissue,adjudicated
+clean,1,1,1,1
+gap,1,0,1,1
+double_gap,1,0,1,1
+artifact,1,0,0,1
+both,1,0,0,1
+unresolved,1,0,0,0
+future_void,1,0,0,0
+withheld_void,0,0,0,0
+real_conflict,0,0,0,0
+unknown,0,0,0,0
+new_episode,0,0,0,0
+different_target,0,0,0,0
+old_loss,1,1,1,1
+stale_after_gap,1,0,0,0
+broken_link,0,0,0,0
+incomplete_reissue,1,0,0,0
