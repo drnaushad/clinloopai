@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Independent correction checks and selective reissue](reissue/README.md)
+
 [Confirmation under shared omissions and verified history recovery](confirmation/README.md)
 
 [Shared omissions and origin-capture verification](origin/README.md)

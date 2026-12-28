@@ -1,0 +1,12 @@
+{
+ "base":"f936402761a22bbc9223264857a26fa48d56ed1f",
+ "design":"9f2cde5a81a011ee44e36f4b83747d9314e8577d",
+ "reader":"d695d08976fea5cc5b33842899414cd07d293cd3",
+ "fictional_only":true,
+ "historical_selection":384,
+ "fresh_paired_histories":6144,
+ "results":"evidence/summary.json",
+ "checks":{"historical_gate_timeline_reproduce":true,"selected_suite":812,"final_focused":31,"mutants_killed":5,"mutants_attempted":5,"ledger_recount":true,"clean_archive_byte_replay":true},
+ "limitations":["simulated independent authorities","shared omission negative control remains unsafe","controlled notices","review flags retained"],
+ "clinical_use":false
+}

@@ -1,0 +1,232 @@
+{
+  "fresh": {
+    "arms": {
+      "adjudicated": {
+        "cases": 6144,
+        "flags": 5376,
+        "hidden_error": 0,
+        "missed_targets": 768,
+        "paths": 9984,
+        "retained": 8448,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 8064,
+        "withheld": 1536
+      },
+      "prior": {
+        "cases": 6144,
+        "flags": 5376,
+        "hidden_error": 0,
+        "missed_targets": 1536,
+        "paths": 9984,
+        "retained": 6912,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 8064,
+        "withheld": 3072
+      },
+      "reissue": {
+        "cases": 6144,
+        "flags": 5376,
+        "hidden_error": 0,
+        "missed_targets": 1152,
+        "paths": 9984,
+        "retained": 7680,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 8064,
+        "withheld": 2304
+      }
+    },
+    "families": {
+      "artifact": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 192,
+        "reissue_withheld": 384
+      },
+      "both": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 192,
+        "reissue_withheld": 384
+      },
+      "broken_link": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "clean": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "different_target": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "double_gap": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "future_void": {
+        "adjudicated_missed": 192,
+        "adjudicated_withheld": 384,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 192,
+        "reissue_withheld": 384
+      },
+      "gap": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "incomplete_reissue": {
+        "adjudicated_missed": 192,
+        "adjudicated_withheld": 384,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 192,
+        "reissue_withheld": 384
+      },
+      "new_episode": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "old_loss": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "real_conflict": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "stale_after_gap": {
+        "adjudicated_missed": 192,
+        "adjudicated_withheld": 384,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 192,
+        "reissue_withheld": 384
+      },
+      "unknown": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      },
+      "unresolved": {
+        "adjudicated_missed": 192,
+        "adjudicated_withheld": 384,
+        "prior_missed": 192,
+        "prior_withheld": 384,
+        "reissue_missed": 192,
+        "reissue_withheld": 384
+      },
+      "withheld_void": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      }
+    },
+    "language_differences": 0
+  },
+  "historical": {
+    "arms": {
+      "adjudicated": {
+        "cases": 384,
+        "flags": 384,
+        "hidden_error": 0,
+        "missed_targets": 0,
+        "paths": 768,
+        "retained": 768,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 576,
+        "withheld": 0
+      },
+      "prior": {
+        "cases": 384,
+        "flags": 384,
+        "hidden_error": 0,
+        "missed_targets": 192,
+        "paths": 768,
+        "retained": 384,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 576,
+        "withheld": 384
+      },
+      "reissue": {
+        "cases": 384,
+        "flags": 384,
+        "hidden_error": 0,
+        "missed_targets": 96,
+        "paths": 768,
+        "retained": 576,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 576,
+        "withheld": 192
+      }
+    },
+    "families": {
+      "extra_collision": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 96,
+        "prior_withheld": 192,
+        "reissue_missed": 96,
+        "reissue_withheld": 192
+      },
+      "missing": {
+        "adjudicated_missed": 0,
+        "adjudicated_withheld": 0,
+        "prior_missed": 96,
+        "prior_withheld": 192,
+        "reissue_missed": 0,
+        "reissue_withheld": 0
+      }
+    },
+    "language_differences": 0
+  }
+}
