@@ -1,0 +1,37 @@
+{
+  "baseline": "ddd6bb976a3aeba73e609d04c58279c279869369",
+  "freeze": "56ba1598f22c7f5dec35984ce2c0744d714dd214",
+  "candidate": "4f26c0af145e9085b3b3cfadc49816e016d9acb9",
+  "continuity": "14dd9b808feb6b16f5a880f715a200fd3483d249",
+  "suite": "760 passed in 47.15s",
+  "history_checks": 8,
+  "upstream_replay": 864,
+  "prior_errors": 72,
+  "prior_visible_inputs": 4,
+  "paired": {
+    "cases": 1536,
+    "flags": 1056,
+    "hidden_error": 0,
+    "missed_targets": 144,
+    "reference_paths": 2112,
+    "reference_targets": 1824,
+    "retained": 1824,
+    "spurious_paths": 0,
+    "spurious_targets": 0,
+    "withheld": 288
+  },
+  "hidden_shared_failure": {
+    "cases": 1536,
+    "flags": 0,
+    "hidden_error": 384,
+    "missed_targets": 96,
+    "reference_paths": 2112,
+    "reference_targets": 1824,
+    "retained": 1920,
+    "spurious_paths": 768,
+    "spurious_targets": 384,
+    "withheld": 192
+  },
+  "clinical_use": false,
+  "scope": "controlled bilingual notices, fictional histories, simulated custody"
+}

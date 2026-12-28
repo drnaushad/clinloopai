@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Shared omissions and origin-capture verification](origin/README.md)
+
 [Upstream omissions, common-source failures and independent review materials](upstream/README.md)
 
 [Can a correct target hide a withdrawn report? Evidence-transfer experiment and independent study proposal](transfer/README.md)
