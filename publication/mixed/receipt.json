@@ -1,0 +1,14 @@
+{
+  "baseline": "234c82c917a468572b605c7a6a6093a6b8a4f657",
+  "frozen_design": "757169ad5fae8aa67d9b93c690127dbec369f81e",
+  "reader": "f7430e799eeb59e03ad9f3ec21ae2fdf7febc3e5",
+  "selected_tests_passed": 1065,
+  "focused_included": 34,
+  "mutations_detected_of_six": 6,
+  "historical_histories": 23040,
+  "fresh_histories": 25200,
+  "fresh_clean_replay_byte_identical": ["fresh.jsonl", "summary.json"],
+  "ledger_hashes": "evidence/LEDGERS.sha256",
+  "verification": "bash publication/mixed/verify.sh ledgers --replay",
+  "limitations": "Fictional structured revisions only. No independent clinical validation. Unresolved evidence remains withheld."
+}

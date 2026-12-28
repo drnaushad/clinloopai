@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Combining timing and supersession evidence](mixed/README.md)
+
 [Mixed revision evidence and withheld-path audit](front/README.md)
 
 [Joint chronology and independent path recovery](bounds/README.md)

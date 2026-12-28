@@ -1,0 +1,641 @@
+{
+  "fresh": {
+    "arms": {
+      "candidate": {
+        "cases": 25200,
+        "connected_holds": 10800,
+        "direct_invalid": 15120,
+        "eligible_held": 0,
+        "flags": 25128,
+        "hidden_error": 0,
+        "missed_targets": 17184,
+        "paths": 75600,
+        "retained": 49680,
+        "retained_under_stress": 49680,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 58800,
+        "withheld": 25920
+      },
+      "prior": {
+        "cases": 25200,
+        "connected_holds": 10800,
+        "direct_invalid": 15120,
+        "eligible_held": 9816,
+        "flags": 25128,
+        "hidden_error": 0,
+        "missed_targets": 24408,
+        "paths": 75600,
+        "retained": 39864,
+        "retained_under_stress": 39864,
+        "spurious_paths": 0,
+        "spurious_targets": 0,
+        "targets": 58800,
+        "withheld": 35736
+      }
+    },
+    "families": {
+      "artifact-artifact": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 72,
+        "prior_withheld": 96
+      },
+      "artifact-both": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "artifact-clean": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 48,
+        "prior_withheld": 72
+      },
+      "artifact-clock": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "artifact-date": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "artifact-early": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "artifact-late": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "artifact-superseded": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 72,
+        "prior_withheld": 96
+      },
+      "artifact-unsigned": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "artifact-withdrawn": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "both-artifact": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "both-both": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "both-clean": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 48,
+        "prior_withheld": 72
+      },
+      "both-clock": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "both-date": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "both-early": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "both-late": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "both-superseded": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "both-unsigned": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "both-withdrawn": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "clean-artifact": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 72,
+        "prior_withheld": 96
+      },
+      "clean-both": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 48,
+        "prior_withheld": 96
+      },
+      "clean-clean": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "clean-clock": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "clean-date": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 48,
+        "prior_withheld": 96
+      },
+      "clean-early": {
+        "candidate_missed": 144,
+        "candidate_withheld": 312,
+        "prior_missed": 144,
+        "prior_withheld": 312
+      },
+      "clean-late": {
+        "candidate_missed": 144,
+        "candidate_withheld": 312,
+        "prior_missed": 144,
+        "prior_withheld": 312
+      },
+      "clean-superseded": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 72,
+        "prior_withheld": 96
+      },
+      "clean-unsigned": {
+        "candidate_missed": 144,
+        "candidate_withheld": 312,
+        "prior_missed": 144,
+        "prior_withheld": 312
+      },
+      "clean-withdrawn": {
+        "candidate_missed": 144,
+        "candidate_withheld": 312,
+        "prior_missed": 144,
+        "prior_withheld": 312
+      },
+      "clock-artifact": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 144,
+        "prior_withheld": 192
+      },
+      "clock-both": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "clock-clean": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "clock-clock": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 0,
+        "prior_withheld": 0
+      },
+      "clock-date": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "clock-early": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "clock-late": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "clock-superseded": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 144,
+        "prior_withheld": 192
+      },
+      "clock-unsigned": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "clock-withdrawn": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 228,
+        "prior_withheld": 396
+      },
+      "date-artifact": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "date-both": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "date-clean": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 48,
+        "prior_withheld": 72
+      },
+      "date-clock": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "date-date": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "date-early": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "date-late": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "date-superseded": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "date-unsigned": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "date-withdrawn": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "early-artifact": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "early-both": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "early-clean": {
+        "candidate_missed": 168,
+        "candidate_withheld": 252,
+        "prior_missed": 168,
+        "prior_withheld": 252
+      },
+      "early-clock": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "early-date": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "early-early": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "early-late": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "early-superseded": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "early-unsigned": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "early-withdrawn": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "late-artifact": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "late-both": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "late-clean": {
+        "candidate_missed": 168,
+        "candidate_withheld": 252,
+        "prior_missed": 168,
+        "prior_withheld": 252
+      },
+      "late-clock": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "late-date": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "late-early": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "late-late": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "late-superseded": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "late-unsigned": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "late-withdrawn": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "superseded-artifact": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 72,
+        "prior_withheld": 96
+      },
+      "superseded-both": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "superseded-clean": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 48,
+        "prior_withheld": 72
+      },
+      "superseded-clock": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 120,
+        "prior_withheld": 168
+      },
+      "superseded-date": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "superseded-early": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "superseded-late": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "superseded-superseded": {
+        "candidate_missed": 0,
+        "candidate_withheld": 0,
+        "prior_missed": 72,
+        "prior_withheld": 96
+      },
+      "superseded-unsigned": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 300,
+        "prior_withheld": 468
+      },
+      "superseded-withdrawn": {
+        "candidate_missed": 228,
+        "candidate_withheld": 396,
+        "prior_missed": 276,
+        "prior_withheld": 444
+      },
+      "unsigned-artifact": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "unsigned-both": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "unsigned-clean": {
+        "candidate_missed": 168,
+        "candidate_withheld": 252,
+        "prior_missed": 168,
+        "prior_withheld": 252
+      },
+      "unsigned-clock": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "unsigned-date": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "unsigned-early": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "unsigned-late": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "unsigned-superseded": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 360,
+        "prior_withheld": 480
+      },
+      "unsigned-unsigned": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "unsigned-withdrawn": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "withdrawn-artifact": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 324,
+        "prior_withheld": 432
+      },
+      "withdrawn-both": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "withdrawn-clean": {
+        "candidate_missed": 168,
+        "candidate_withheld": 252,
+        "prior_missed": 168,
+        "prior_withheld": 252
+      },
+      "withdrawn-clock": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 252,
+        "prior_withheld": 336
+      },
+      "withdrawn-date": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 300,
+        "prior_withheld": 408
+      },
+      "withdrawn-early": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "withdrawn-late": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "withdrawn-superseded": {
+        "candidate_missed": 252,
+        "candidate_withheld": 336,
+        "prior_missed": 324,
+        "prior_withheld": 432
+      },
+      "withdrawn-unsigned": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      },
+      "withdrawn-withdrawn": {
+        "candidate_missed": 396,
+        "candidate_withheld": 564,
+        "prior_missed": 396,
+        "prior_withheld": 564
+      }
+    },
+    "language_differences": 0
+  }
+}

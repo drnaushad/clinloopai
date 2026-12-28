@@ -1,0 +1,1 @@
+{"gains_by_pattern": {"XXZ": 240, "XYY": 600, "XYZ": 480}, "holds": {"connected": 5760, "delayed": 5760, "premature": 5760, "unverified_joint": 5760, "withdrawal": 5760}, "totals": {"affected": 17280, "direct_target_loss": 9720, "gained": 1320, "histories": 23040, "missed": 19200, "unchanged": 21960, "unsupported": 0, "valid_world_missed": 9480, "withheld": 28800}}
