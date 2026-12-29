@@ -95,14 +95,17 @@
         if(!lengths.length)throw new Error('Model context capacity is not declared.');
         const contextWindow=Math.min(review?16384:8192,...lengths);
         // UTF-8 bytes give a conservative input budget; reserve output and template space.
-        const budget=new TextEncoder().encode(text+system+(review?JSON.stringify(review.schema):'')).length+(review?2048:768)+512;
-        if(budget>contextWindow)throw new Error('Complete input does not fit the verified model context.');
+        const inputBytes=new TextEncoder().encode(text+system+(review?JSON.stringify(review.schema):'')).length;
+        const remaining=contextWindow-inputBytes-512;
+        // Preserve the full report, schema and template margin. Shorten only the output cap.
+        const output=review ? (model==='medllama2:latest' ? Math.min(2048,remaining) : 2048) : 768;
+        if(output<768 || output>remaining)throw new RangeError('Complete input does not fit the verified model context.');
         const data = await this.request('/api/generate', {
           model, prompt: text, stream: false,
           system,
           ...(details.capabilities.includes('thinking') ? {think: false} : {}),
           ...(review ? {format: review.schema} : {}),
-          options: {temperature: 0, num_predict: review?2048:768, num_ctx: contextWindow}, keep_alive: 0
+          options: {temperature: 0, num_predict: output, num_ctx: contextWindow}, keep_alive: 0
         }, epoch);
         if (!data || data.error || data.model !== model || data.done !== true || data.done_reason !== 'stop' ||
             typeof data.response !== 'string' || !data.response.trim() || data.response.length > MAX_REPLY || /<\/?think\b/i.test(data.response)) {
@@ -110,7 +113,10 @@
         }
         this.changed({type: 'answer', text: data.response, model});
         return data.response;
-      } catch {
+      } catch (error) {
+        if (epoch === this.epoch && error instanceof RangeError && error.message==='Complete input does not fit the verified model context.') {
+          throw new Error('The complete report does not fit this model. Choose a model with more context. No report text was sent.');
+        }
         if (epoch === this.epoch) throw new Error('Local request failed or the model response could not be verified. No shared server was used.');
         throw new Error('Session cleared.');
       } finally { if (epoch === this.epoch) this.busy = false; }

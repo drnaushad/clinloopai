@@ -88,7 +88,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 30px; color: var(--m
       <div>
         <h2><span data-ui-copy>Rules</span></h2><div id="rules"></div>
         <h2 style="margin-top:16px" id="modelheading"><span data-ui-copy>Saved MedGemma 27B reading</span></h2>
-        <p><label for="modelchoice"><span data-ui-copy>Live model</span></label> <select id="modelchoice" data-local-models disabled><option value="" data-ui-copy>Live models unavailable</option></select></p>
+        <p class="meta" data-ui-copy>MedLlama 2 is the default when available. Choose another installed model from the list at any time before review.</p><p><label for="modelchoice"><span data-ui-copy>Live model</span></label> <select id="modelchoice" data-local-models disabled><option value="" data-ui-copy>Live models unavailable</option></select></p>
         <p class="meta"><span data-ui-copy>Input: the selected synthetic report text. Image uploads and unrestricted prompts are not enabled. Model suggestions require human review.</span></p><div id="model"></div>
         <p><button class="live" id="live" hidden><span data-ui-copy>Re-read with selected model</span></button><span class="status" id="status"></span></p>
         <p class="meta"><span data-ui-copy>Saved reading provenance (original)</span></p><p class="meta" data-source-evidence id="modelmeta"></p>
