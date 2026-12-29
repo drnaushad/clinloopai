@@ -1,0 +1,15 @@
+tests/test_report_review.cjs
+# pass 55
+# fail 0
+tests/test_report_file_import.cjs
+# pass 8
+# fail 0
+tests/test_private_workspace.cjs
+# pass 27
+# fail 0
+tests/test_interface_language.cjs
+# pass 15
+# fail 0
+tests/test_report_catalogue.cjs
+# pass 10
+# fail 0

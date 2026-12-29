@@ -1,0 +1,7 @@
+private Korean default passed
+private explicit alternative passed
+180 EN/KO report routing checks passed with mocked Ollama
+review Korean default passed
+review explicit alternative passed
+reports Korean default passed
+reports explicit alternative passed

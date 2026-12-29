@@ -1,0 +1,32 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const api=require('../../js/report-review.js');
+const samples=require('./fictional.json');
+const digest=require('../../experiments_collab/installed.json')['medllama2:latest'];
+const raw=fs.readFileSync(__dirname+'/evidence/medllama-fresh.jsonl','utf8').trim().split('\n').map(JSON.parse);
+assert.equal(raw.length,12);
+assert.equal(raw.length,samples.length);
+const counts={};
+for(const [i,[category,lang,header,finding,recommendation]] of samples.entries()){
+  const item=raw[i],text=[header,finding,recommendation].join(' ');
+  assert.equal(item.name,'medllama2:latest');
+  assert.equal(item.digest,digest);
+  assert.equal(item.language,lang);
+  assert.equal(item.category,category);
+  assert.equal(item.text,text);
+  assert.equal(item.stop,'stop');
+  const review=api.passageReview(text,category).check(item.raw);
+  assert.ok(review.human_review_required && !review.findings.length);
+  const selected=review.passages.map(p=>p.quote);
+  assert.equal(selected.length,item.sourceMatched);
+  assert.equal(item.finding,selected.includes(finding));
+  assert.equal(item.recommendation,selected.includes(recommendation));
+  assert.equal(item.reviewReminder,review.unlinked_source_sentences.includes(recommendation));
+  const group=counts[lang]??={reports:0,findings:0,recommendations:0,reminders:0,headers:0};
+  group.reports++;
+  group.findings+=Number(item.finding);
+  group.recommendations+=Number(item.recommendation);
+  group.reminders+=Number(item.reviewReminder);
+  group.headers+=Number(selected.includes(header));
+}
+console.log(JSON.stringify(counts));

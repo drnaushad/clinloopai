@@ -1,5 +1,7 @@
 # Publication priorities
 
+[Complete revision components and MedLlama 2](complete/README.md)
+
 [Preserving individual proofs across paired requests](paired/README.md)
 
 [Choosing one revision to verify](priority/README.md)
