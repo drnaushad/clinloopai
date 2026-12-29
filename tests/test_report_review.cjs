@@ -356,3 +356,21 @@ test('invalid UTF-8 exports cannot become partial report text',async()=>{
  const p=page();p.el['report-file'].files=[{name:'synthetic.csv',size:2,arrayBuffer:async()=>new Uint8Array([255,255]).buffer}];
  await p.events['report-file:change']();assert.equal(p.el.report.value,'');assert(p.el.analyze.disabled);
 });
+
+test('MedLlama 2 highlights exact passages only, with independent follow-up reminders',()=>{
+  const {passageReview}=require('../js/report-review.js');
+  for(const [type,lang,header,finding,follow] of require('../publication/complete/fictional.json')){
+    const text=[header,finding,follow].join(' ');
+    const spec=passageReview(text,type);
+    const result=spec.check(JSON.stringify({passages:[finding]}));
+    assert.equal(result.findings.length,0);
+    assert.equal(result.human_review_required,true);
+    assert.ok(result.unlinked_source_sentences.includes(follow),lang);
+    const span=result.passages[0];
+    assert.equal(text.slice(span.start,span.end),finding);
+    for(const bad of [{passages:[finding,finding]},{passages:['invented']},{passages:[finding],assertion:'present'},{passages:[finding.slice(1)]}]){
+      assert.throws(()=>spec.check(JSON.stringify(bad)));
+    }
+    assert.throws(()=>passageReview(text+' '+finding,type).check(JSON.stringify({passages:[finding]})));
+  }
+});

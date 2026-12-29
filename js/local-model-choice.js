@@ -3,7 +3,7 @@
   'use strict';
   const select = document.querySelector('select[data-local-models]');
   const mode = document.getElementById('mode');
-  const korean = 'exaone4.5:33b';
+  const preferred = 'medllama2:latest';
   const choices = new Map();
   let first, language, placeholder;
   function update() {
@@ -19,12 +19,14 @@
     if (lang === language) return;
     const previous = language;
     language = lang;
-    const value = choices.get(lang) || (lang === 'ko' ? korean : first.value);
+    const value = choices.get(lang) || preferred;
     const before = select.value;
     if (placeholder) { placeholder.remove(); placeholder = null; }
     select.value = value;
     if (!select.value) {
-      placeholder = new Option('EXAONE 4.5 33B 사용 불가 · 다른 모델을 선택하세요', '');
+      placeholder = new Option(lang === 'ko'
+        ? 'MedLlama 2 사용 불가 · 다른 모델을 선택하세요'
+        : 'MedLlama 2 unavailable · Choose another model', '');
       placeholder.disabled = true;
       select.add(placeholder);
       select.value = '';

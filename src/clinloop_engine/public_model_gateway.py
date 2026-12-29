@@ -126,7 +126,7 @@ def report(case_id: str):
 
 
 @app.post("/api/v1/demo/reports/{case_id}/live")
-async def live(case_id: str, request: Request, model: str = "medgemma:27b"):
+async def live(case_id: str, request: Request, model: str = "medllama2:latest"):
     c = _case(case_id)
     selected = model_adapter(model)
     now = time.monotonic()

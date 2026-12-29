@@ -60,6 +60,20 @@ class TestPublicModelGateway(unittest.TestCase):
             g.model_adapter('exaone4.5:33b')('Synthetic report', 'Research')
             self.assertEqual(generate.call_args.kwargs['model'], 'exaone4.5:33b')
 
+    def test_medllama_default_and_explicit_models(self):
+        import json
+        from pathlib import Path
+        config = json.loads((Path(__file__).parents[1] / 'public-models.json').read_text())
+        self.assertEqual(config['model'], 'medllama2:latest')
+        for name in [None, *config['models']]:
+            with self.subTest(name=name), patch.object(g, 'model_adapter', return_value='fake') as adapter, patch.object(g.reader, 'live_read', return_value={'available': True, 'items': []}):
+                g._recent.clear()
+                response = self.client.post(self.path, params={'model': name} if name else {})
+                self.assertEqual(response.status_code, 200)
+                adapter.assert_called_once_with(name or config['model'])
+        with patch.object(g, 'installed_model_names', return_value={'medgemma:27b'}):
+            self.assertEqual(self.client.post(self.path).status_code, 503)
+
     def test_selected_model_is_passed_without_substitution(self):
         with patch.object(g, 'model_adapter', return_value='selected-adapter') as adapter, patch.object(g.reader, 'live_read', return_value={'available':True,'items':[]}) as read:
             self.assertEqual(self.client.post(self.path+'?model=exaone3.5%3A7.8b').status_code, 200)

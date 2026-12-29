@@ -305,3 +305,28 @@ test('declared thinking models receive a bounded answer-only request', async () 
   await workspace.run(MODEL,'Synthetic test');
   assert.equal(JSON.parse(calls.at(-1).options.body).think,false);
 });
+
+test('MedLlama 2 fits a short review in 4096, preserves all bytes and rejects overflow or length stops',async()=>{
+  const model='medllama2:latest', review={schema:require('../data/report_review_schema.json'), system:require('../js/report-review.js').SYSTEM+' Report category: laboratory.'};
+  const text='가상 검사 결과. Synthetic report.';
+  const calls=[];
+  let stop='stop';
+  const workspace=new Workspace(async(url,options)=>{
+    if(url.endsWith('/api/tags'))return ok({models:[{name:model}]});
+    if(url.endsWith('/api/show'))return ok({...info,model_info:{'llama.context_length':4096}});
+    calls.push(JSON.parse(options.body));return ok({...reply,model,done_reason:stop});
+  });
+  await workspace.connect('http://127.0.0.1:11434',true);
+  await workspace.run(model,text,review);
+  const body=calls[0];
+  assert.equal(body.prompt,text);
+  assert.deepEqual(body.format,review.schema);
+  assert.equal(body.options.num_ctx,4096);
+  assert.ok(body.options.num_predict>=768 && body.options.num_predict<=2048);
+  assert.ok(Buffer.byteLength(body.prompt+body.system+JSON.stringify(body.format))+512+body.options.num_predict<=4096);
+  await assert.rejects(workspace.run(model,'결과'.repeat(600),review));
+  assert.equal(calls.length,1);
+  stop='length';
+  await assert.rejects(workspace.run(model,text,review));
+  assert.equal(calls.length,2);
+});

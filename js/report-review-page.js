@@ -105,7 +105,15 @@
   function render(review){
     const box=$('result');ui.reset(box);box.replaceChildren();
     const notice=document.createElement('p');ui.set(notice, 'Unverified model extraction — clinician review required. No diagnosis, treatment decision or follow-up closure was made.');box.append(notice);
-    if(!review.findings.length){const p=document.createElement('p');ui.set(p, 'No source-backed findings returned. This does not establish a normal report; review the original.');box.append(p);}
+    if(review.passages){
+      const label=document.createElement('h3');ui.set(label,'MedLlama 2 selected source passages only. Verify meaning, timing and links in the full report.');box.append(label);
+      for(const passage of review.passages){
+        const article=document.createElement('article'),q=document.createElement('blockquote'),context=document.createElement('p');
+        q.textContent=passage.quote;context.className='source-context';context.textContent=passage.context;
+        article.append(q,context);box.append(article);
+      }
+    }
+    if(!review.findings.length&&!review.passages?.length){const p=document.createElement('p');ui.set(p, 'No source-backed findings returned. This does not establish a normal report; review the original.');box.append(p);}
     for(const item of review.findings){const section=document.createElement('article');
       const h=document.createElement('h3');ui.set(h, 'Model assertion: '+item.assertion+' — verify against context');
       const q=document.createElement('blockquote');q.textContent=item.quote;
@@ -125,6 +133,7 @@
       const warning=document.createElement('p');ui.set(warning, 'These sentences were not linked by the model. They may be conditional or negated. Check the original; no action or deadline has been inferred.');box.append(warning);
       for (const sentence of review.unlinked_source_sentences) {const q=document.createElement('blockquote');q.textContent=sentence;box.append(q);}
     }
+    if(review.passages)return;
     const heading=document.createElement('h3');ui.set(heading, 'Model-noted missing context — verify manually');box.append(heading);
     for(const text of review.missing_context){const p=document.createElement('p');p.textContent=text;box.append(p);}
     if(!review.missing_context.length){const p=document.createElement('p');ui.set(p, 'No missing context listed by the model. This is not a completeness check.');box.append(p);}
@@ -139,8 +148,9 @@
       busy=true;status('Reviewing. No result is accepted until its source quotes are checked.');sync();
       let review;
       if($('mode').value==='local'){
-        const raw=await local.run(model,text,{schema,system:api.SYSTEM+' Report category: '+type+'.'});
-        review=api.validate(api.parseReviewJSON(raw),text);
+        const spec=model==='medllama2:latest'?api.passageReview(text,type):{schema,system:api.SYSTEM+' Report category: '+type+'.'};
+        const raw=await local.run(model,text,spec);
+        review=spec.check?spec.check(raw):api.validate(api.parseReviewJSON(raw),text);
       }else review=await research.run(text,type,$('research-confirm').checked);
       if(current===epoch&&(version!==sourceVersion||text!==$('report').value||type!==$('report-type').value||model!==$('model').value)){status('Source or model changed. Review again.');return;}
       if(current===epoch){render(review);status('Source matching passed. Clinical interpretation still requires human review.');}

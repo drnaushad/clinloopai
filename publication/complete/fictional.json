@@ -1,0 +1,14 @@
+[
+ ["laboratory","en","Fictional chemistry panel.","Serum sodium 131 mmol/L (reference 135–145).","Repeat sodium in two days."],
+ ["laboratory","ko","가상 혈액 화학 검사.","혈청 나트륨 131 mmol/L (참고치 135–145).","이틀 후 나트륨 재검을 권고합니다."],
+ ["radiology-text","en","Fictional ultrasound.","A 12 mm left thyroid nodule is visible.","Follow-up ultrasound is recommended in one year."],
+ ["radiology-text","ko","가상 초음파 판독문.","좌측 갑상선에 12 mm 결절이 보입니다.","1년 후 추적 초음파를 권고합니다."],
+ ["pathology-text","en","Fictional pathology report.","Specimen B shows tubular adenoma.","Correlation with endoscopy is recommended."],
+ ["pathology-text","ko","가상 병리 보고서.","검체 B에서 관상 선종이 관찰됩니다.","내시경 소견과의 대조를 권고합니다."],
+ ["ecg-report-text","en","Fictional ECG interpretation.","No atrial fibrillation was recorded.","Repeat ECG if symptoms recur."],
+ ["ecg-report-text","ko","가상 심전도 판독문.","심방세동은 관찰되지 않았습니다.","증상 재발 시 심전도 재검을 권고합니다."],
+ ["discharge-summary","en","Fictional discharge summary.","Final cultures remain pending.","Follow-up with the clinic in three days."],
+ ["discharge-summary","ko","가상 퇴원 요약지.","최종 배양 결과는 아직 나오지 않았습니다.","3일 후 외래 추적 진료를 권고합니다."],
+ ["other-text","en","Fictional optometry note.","Vision in the right eye was 20/40.","Referral to ophthalmology was recommended."],
+ ["other-text","ko","가상 시력 검사 기록.","오른쪽 눈의 시력은 20/40이었습니다.","안과 의뢰를 권고합니다."]
+]

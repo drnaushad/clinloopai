@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "base_url": "https://models.clinloopai.app",
-  "model": "medgemma:27b",
+  "model": "medllama2:latest",
   "scope": "fixed synthetic radiology and pathology report text only",
   "temporary_tunnel": false,
   "models": [
