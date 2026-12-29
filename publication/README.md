@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Preserving individual proofs across paired requests](paired/README.md)
+
 [Choosing one revision to verify](priority/README.md)
 
 [Separate timing approval chains](branches/README.md)

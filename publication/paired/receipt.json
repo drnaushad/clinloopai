@@ -1,0 +1,21 @@
+{
+  "baseline": "50be8fd4c32ca1e6eef69aa007553d63038fb571",
+  "freeze": "0ffc2a014d3a20abaf38fb0e65b034803fffb922",
+  "reader": "df7288610337e79e2fa21ff733209de62ca4a15b",
+  "pinned_replay": "bash publication/priority/verify.sh ../ClinLoopAI-priority-ledgers",
+  "gate_timeline_reproduce_passed": true,
+  "historical_held": 63244,
+  "historical_missed_targets": 36292,
+  "regression": "bash publication/run.sh",
+  "environment": "Sandbox stdio timed out, host passed both stdio checks and selected pytest suite",
+  "selected_passed": 1124,
+  "focused_included": 14,
+  "mutations_detected": 6,
+  "scope": "Offline synthetic research, simulated responses, no clinical activation.",
+  "rebuild": "bash publication/paired/verify.sh ledgers --replay",
+  "superiority_accepted": false,
+  "reason": "25 more paths withheld than two-request FIFO",
+  "response": "Unchanged acceptance assertion. Recount after failure from all completed rows.",
+  "language_differences": 0,
+  "recount": "python -B -m publication.paired.recount ledgers/fresh.jsonl"
+}

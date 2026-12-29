@@ -1,0 +1,128 @@
+{
+  "fresh": {
+    "arms": {
+      "base": {
+        "cases": 38400,
+        "flags": 38325,
+        "improved": 0,
+        "missed_targets": 47730,
+        "paths": 115200,
+        "requests": 0,
+        "responses": 0,
+        "retained": 34080,
+        "targets": 76800,
+        "withheld": 81120
+      },
+      "fifo1": {
+        "cases": 38400,
+        "flags": 38325,
+        "improved": 9680,
+        "missed_targets": 39221,
+        "paths": 115200,
+        "requests": 20025,
+        "responses": 15013,
+        "retained": 46890,
+        "targets": 76800,
+        "withheld": 68310
+      },
+      "fifo2": {
+        "cases": 38400,
+        "flags": 38325,
+        "improved": 10852,
+        "missed_targets": 37299,
+        "paths": 115200,
+        "requests": 23775,
+        "responses": 17848,
+        "retained": 49948,
+        "targets": 76800,
+        "withheld": 65252
+      },
+      "graph1": {
+        "cases": 38400,
+        "flags": 38325,
+        "improved": 9977,
+        "missed_targets": 38838,
+        "paths": 115200,
+        "requests": 13305,
+        "responses": 9977,
+        "retained": 47393,
+        "targets": 76800,
+        "withheld": 67807
+      },
+      "graph2": {
+        "cases": 38400,
+        "flags": 38325,
+        "improved": 10857,
+        "missed_targets": 37294,
+        "paths": 115200,
+        "requests": 17025,
+        "responses": 12763,
+        "retained": 49923,
+        "targets": 76800,
+        "withheld": 65277
+      }
+    },
+    "families": {
+      "XXX": {
+        "base_missed": 5010,
+        "base_withheld": 19200,
+        "fifo1_missed": 4649,
+        "fifo1_withheld": 17469,
+        "fifo2_missed": 4498,
+        "fifo2_withheld": 16894,
+        "graph1_missed": 4649,
+        "graph1_withheld": 17469,
+        "graph2_missed": 4498,
+        "graph2_withheld": 16894
+      },
+      "XXZ": {
+        "base_missed": 10560,
+        "base_withheld": 16320,
+        "fifo1_missed": 8202,
+        "fifo1_withheld": 13367,
+        "fifo2_missed": 7817,
+        "fifo2_withheld": 12809,
+        "graph1_missed": 8055,
+        "graph1_withheld": 13163,
+        "graph2_missed": 7815,
+        "graph2_withheld": 12816
+      },
+      "XYX": {
+        "base_missed": 9360,
+        "base_withheld": 16080,
+        "fifo1_missed": 7967,
+        "fifo1_withheld": 13502,
+        "fifo2_missed": 7541,
+        "fifo2_withheld": 12806,
+        "graph1_missed": 7845,
+        "graph1_withheld": 13352,
+        "graph2_missed": 7540,
+        "graph2_withheld": 12813
+      },
+      "XYY": {
+        "base_missed": 9360,
+        "base_withheld": 16080,
+        "fifo1_missed": 8002,
+        "fifo1_withheld": 13571,
+        "fifo2_missed": 7605,
+        "fifo2_withheld": 12905,
+        "graph1_missed": 7888,
+        "graph1_withheld": 13422,
+        "graph2_missed": 7603,
+        "graph2_withheld": 12916
+      },
+      "XYZ": {
+        "base_missed": 13440,
+        "base_withheld": 13440,
+        "fifo1_missed": 10401,
+        "fifo1_withheld": 10401,
+        "fifo2_missed": 9838,
+        "fifo2_withheld": 9838,
+        "graph1_missed": 10401,
+        "graph1_withheld": 10401,
+        "graph2_missed": 9838,
+        "graph2_withheld": 9838
+      }
+    }
+  }
+}
