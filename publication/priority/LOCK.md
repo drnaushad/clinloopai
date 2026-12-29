@@ -1,0 +1,7 @@
+# Evidence acquisition under a single request budget
+
+Baseline a6704bc257045577aef893c50acaa7b741365de5. Historical no-credit replay. Fresh fictional seed 930157, 35,840 histories, five partitions × 64 ordered state pairs × 112 variants. Enrich third chain for missing dual timing approvals. Controlled EN and KO renderings count once. This is a new sample from related templates, not an externally authored cohort.
+
+Compare no request, FIFO first missing joint approval in shuffled audit order, and a graph plan with at most one request per history. Both active arms see the same original evidence and simulated availability (first SHA256 byte of fictional patient label below 192). The planner cannot see availability, reference labels or responses. A responsive authority supplies only the requested exact valid joint receipt for an unsigned pair. Missing responses stay missing. Validate through the frozen reader. Prefer complete connected components that gain an unrepresented target, then more paths, then audit order. Never split a dispute or use a plan to clear a hold.
+
+Report all path and history-target denominators, attempts, failures, gains and losses. Require fewer missed targets and holds versus FIFO, no extra requests, no loss relative to starting evidence, no flag loss, language disagreement, unsupported proofs or clinical activation. Check conservative chronology, withdrawal, unresolved and same-target contamination. Eight workers, one evaluation pass, no tuning. No inference of clinical priorities or real provider response rates.
