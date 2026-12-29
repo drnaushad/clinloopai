@@ -1,0 +1,1 @@
+{"histories": 35840, "holds": {"connected": 9819, "early": 13440, "late": 13440, "unsigned": 13105, "withdrawal": 13440}, "stats": {"adverse_misses": 19530, "affected": 30193, "eligible_held": 0, "gained_paths": 731, "gained_targets": 536, "lost_paths": 269, "lost_targets": 195, "unsupported": 0}}

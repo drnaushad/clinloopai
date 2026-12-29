@@ -1,0 +1,16 @@
+{
+ "baseline": "a6704bc257045577aef893c50acaa7b741365de5",
+ "freeze": "9afae975bd7d2b0b609fce620029d248f8808fb7",
+ "reader": "ece32799eea4c06e856cb598ef5ecf8ad2ec960d",
+ "pinned_replay": "bash publication/branches/verify.sh ../ClinLoopAI-branches-ledgers",
+ "gate_timeline_reproduce_passed": true,
+ "historical_held": 63024,
+ "historical_missed_targets": 36556,
+ "regression": "bash publication/run.sh",
+ "environment": "Sandbox stdio timed out, host passed both stdio checks and selected pytest suite",
+ "selected_passed": 1110,
+ "focused_included": 13,
+ "mutations_detected": 5,
+ "scope": "Offline synthetic research, simulated responses, no clinical activation.",
+ "rebuild": "bash publication/priority/verify.sh ledgers --replay"
+}

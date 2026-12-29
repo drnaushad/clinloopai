@@ -1,5 +1,7 @@
 # ClinLoopAI research and publication review
 
+[Choosing one revision to verify](priority/README.md)
+
 [Separate timing approval chains](branches/README.md)
 
 [Reconciling separate joint approvals](fragments/README.md)
