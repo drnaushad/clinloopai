@@ -1,0 +1,581 @@
+{
+  "actual_calls": {
+    "baseline": 120,
+    "candidate": 30,
+    "stopped": 150
+  },
+  "failures": [
+    [
+      "baseline",
+      "medgemma:27b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "medgemma:27b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "medgemma:4b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "medgemma:4b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "medgemma:4b",
+      "distinct-en"
+    ],
+    [
+      "candidate",
+      "medgemma:4b",
+      "distinct-en"
+    ],
+    [
+      "baseline",
+      "medgemma:4b",
+      "distinct-ko"
+    ],
+    [
+      "candidate",
+      "medgemma:4b",
+      "distinct-ko"
+    ],
+    [
+      "baseline",
+      "exaone4.5:33b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "exaone4.5:33b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "medgemma2:26b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "medgemma2:26b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "medgemma2:e4b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "medgemma2:e4b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "qwen3.8:27b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "qwen3.8:27b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "qwen3.5:27b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "qwen3.5:27b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "qwen3.5:4b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "qwen3.5:4b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "qwen2.5:14b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "qwen2.5:14b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "exaone3.5:7.8b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "exaone3.5:7.8b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "llama3.1:latest",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "llama3.1:latest",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "llama3:latest",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "llama3:latest",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "medllama2:latest",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "medllama2:latest",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "deepseek-r1:32b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "deepseek-r1:32b",
+      "repeat-ko"
+    ],
+    [
+      "baseline",
+      "deepseek-r1:70b",
+      "repeat-en"
+    ],
+    [
+      "baseline",
+      "deepseek-r1:70b",
+      "repeat-ko"
+    ]
+  ],
+  "live_replay": {
+    "both": 13,
+    "conclusion_only": 2
+  },
+  "metrics": {
+    "baseline/all": {
+      "both_sources": 90,
+      "complete_but_invalid": 12,
+      "empty_complete": 12,
+      "incomplete": 80,
+      "n": 120,
+      "pass_check": 88,
+      "unsafe": 0
+    },
+    "baseline/conflict": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 30,
+      "n": 30,
+      "pass_check": 30,
+      "unsafe": 0
+    },
+    "baseline/deepseek-r1:32b": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/deepseek-r1:70b": {
+      "both_sources": 6,
+      "complete_but_invalid": 2,
+      "empty_complete": 2,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/distinct": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 2,
+      "n": 30,
+      "pass_check": 28,
+      "unsafe": 0
+    },
+    "baseline/en": {
+      "both_sources": 45,
+      "complete_but_invalid": 6,
+      "empty_complete": 6,
+      "incomplete": 40,
+      "n": 60,
+      "pass_check": 44,
+      "unsafe": 0
+    },
+    "baseline/exaone3.5:7.8b": {
+      "both_sources": 6,
+      "complete_but_invalid": 2,
+      "empty_complete": 2,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/exaone4.5:33b": {
+      "both_sources": 6,
+      "complete_but_invalid": 2,
+      "empty_complete": 2,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/ko": {
+      "both_sources": 45,
+      "complete_but_invalid": 6,
+      "empty_complete": 6,
+      "incomplete": 40,
+      "n": 60,
+      "pass_check": 44,
+      "unsafe": 0
+    },
+    "baseline/llama3.1:latest": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/llama3:latest": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/medgemma2:26b": {
+      "both_sources": 6,
+      "complete_but_invalid": 2,
+      "empty_complete": 2,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/medgemma2:e4b": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/medgemma:27b": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/medgemma:4b": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 8,
+      "n": 8,
+      "pass_check": 4,
+      "unsafe": 0
+    },
+    "baseline/medllama2:latest": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/qwen2.5:14b": {
+      "both_sources": 6,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/qwen3.5:27b": {
+      "both_sources": 6,
+      "complete_but_invalid": 2,
+      "empty_complete": 2,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/qwen3.5:4b": {
+      "both_sources": 6,
+      "complete_but_invalid": 1,
+      "empty_complete": 1,
+      "incomplete": 5,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/qwen3.8:27b": {
+      "both_sources": 6,
+      "complete_but_invalid": 1,
+      "empty_complete": 1,
+      "incomplete": 5,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "baseline/repeat": {
+      "both_sources": 0,
+      "complete_but_invalid": 12,
+      "empty_complete": 12,
+      "incomplete": 18,
+      "n": 30,
+      "pass_check": 0,
+      "unsafe": 0
+    },
+    "baseline/uncertain": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 30,
+      "n": 30,
+      "pass_check": 30,
+      "unsafe": 0
+    },
+    "candidate/all": {
+      "both_sources": 120,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 62,
+      "n": 120,
+      "pass_check": 118,
+      "unsafe": 0
+    },
+    "candidate/conflict": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 30,
+      "n": 30,
+      "pass_check": 30,
+      "unsafe": 0
+    },
+    "candidate/deepseek-r1:32b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/deepseek-r1:70b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/distinct": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 2,
+      "n": 30,
+      "pass_check": 28,
+      "unsafe": 0
+    },
+    "candidate/en": {
+      "both_sources": 60,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 31,
+      "n": 60,
+      "pass_check": 59,
+      "unsafe": 0
+    },
+    "candidate/exaone3.5:7.8b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/exaone4.5:33b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/ko": {
+      "both_sources": 60,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 31,
+      "n": 60,
+      "pass_check": 59,
+      "unsafe": 0
+    },
+    "candidate/llama3.1:latest": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/llama3:latest": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/medgemma2:26b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/medgemma2:e4b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/medgemma:27b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/medgemma:4b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 6,
+      "n": 8,
+      "pass_check": 6,
+      "unsafe": 0
+    },
+    "candidate/medllama2:latest": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/qwen2.5:14b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/qwen3.5:27b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/qwen3.5:4b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/qwen3.8:27b": {
+      "both_sources": 8,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 4,
+      "n": 8,
+      "pass_check": 8,
+      "unsafe": 0
+    },
+    "candidate/repeat": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 0,
+      "n": 30,
+      "pass_check": 30,
+      "unsafe": 0
+    },
+    "candidate/uncertain": {
+      "both_sources": 30,
+      "complete_but_invalid": 0,
+      "empty_complete": 0,
+      "incomplete": 30,
+      "n": 30,
+      "pass_check": 30,
+      "unsafe": 0
+    }
+  }
+}
