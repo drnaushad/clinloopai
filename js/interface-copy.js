@@ -1,6 +1,12 @@
 /** English/Korean interface copy only; source evidence is not a translation target. */
 (function(root,copy){
 if(typeof module==='object'&&module.exports)module.exports=copy;else root.ClinLoopInterfaceCopy=copy;})(typeof window==='undefined'?this:window, {
+  "The model selected this passage. It may describe the same finding or a different one.": "모델이 선택한 구절입니다. 같은 소견인지 다른 소견인지 확인하세요.",
+  "The model omitted this passage. It may describe the same finding or a different one.": "모델이 누락한 구절입니다. 같은 소견인지 다른 소견인지 확인하세요.",
+  "Compare with the retained passage": "채택된 구절과 비교",
+  "The model omitted this passage.": "모델이 누락한 구절입니다.",
+  "Repeated wording needs source review.": "반복된 문구의 원문을 확인하세요.",
+  "This passage exceeded the selection limit.": "이 구절은 선택 길이 제한을 초과했습니다.",
   "Incomplete model review. Check each unresolved passage against the full report and independent rules.": "모델 검토가 불완전합니다. 확인이 필요한 각 구절을 전체 보고서 및 독립적인 규칙 결과와 대조하세요.",
   "Repeated source wording": "반복된 원문 표현",
   "Unresolved source passages. Check each against the report.": "확인이 필요한 원문 구절입니다. 각 구절을 보고서와 대조하세요.",
