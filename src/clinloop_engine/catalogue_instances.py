@@ -136,16 +136,16 @@ def _segments(text):
 
 _FINDING_HEADER = re.compile(r"(?:findings?|소견)\s*[:：)]", re.I)
 _SUMMARY_HEADER = re.compile(r"(?:conclusion|impression|결론|판독)\s*[:：)]", re.I)
+_REVISION = re.compile(
+    r"\b(?:correct(?:ed|ion)|amend(?:ed|ment)|retract(?:ed|ion)|addendum)\b|정정|수정|철회|추가판독",
+    re.I,
+)
 
 
 def _labelled_repeats(text, lines, skipped):
     """Anchor exact repeated wording by two unique, adjacent section headers."""
     anchors = {}
-    if re.search(
-        r"\b(?:correct(?:ed|ion)|amend(?:ed|ment)|retract(?:ed|ion)|addendum)\b|정정|수정|철회|추가판독",
-        text,
-        re.I,
-    ):
+    if _REVISION.search(text):
         return anchors
     for cat, idx, reason in skipped:
         if reason != "nonunique_source" or idx < 2 or idx + 2 > len(lines):
@@ -169,6 +169,79 @@ def _labelled_repeats(text, lines, skipped):
             continue
         for i, start, end in [(idx, h, a), (idx + 2, j, b)]:
             anchors[cat, i] = (idx, text[start : end + len(line)])
+    return anchors
+
+
+def _section_repeats(text, lines, eligible):
+    """Match verbatim labelled statements in a closed findings/impression block.
+
+    Only indentation and trailing horizontal space may differ. A complete second
+    block may repeat a subset in another order. Any new or changed label or
+    wording defeats the block proof. This is provenance, not target identity.
+    """
+    if len(lines) < 4 or _REVISION.search(text):
+        return {}
+    if not _FINDING_HEADER.fullmatch(lines[0][1].strip()):
+        return {}
+    headings = [
+        index
+        for index, (_, line) in enumerate(lines)
+        if _SUMMARY_HEADER.fullmatch(line.strip())
+    ]
+    if len(headings) != 1 or not 2 <= headings[0] < len(lines) - 1:
+        return {}
+    boundary = headings[0]
+
+    def block(header, end):
+        rows = {}
+        for index in range(header + 1, end):
+            start, raw = lines[index]
+            line = raw.strip(" \t")
+            label = _LABEL.match(line)
+            # Require the intact original line rather than a segmented clause.
+            if (
+                not label
+                or len(_LABEL.findall(line)) != 1
+                or (start and text[start - 1] not in "\r\n")
+                or (
+                    start + len(raw) < len(text)
+                    and text[start + len(raw)] not in "\r\n"
+                )
+                or ";" in line
+                or "；" in line
+                or v7._VETO.search(line)
+                or _AMBIGUOUS.search(line)
+                or _QUALIFIER.search(line)
+                or v7._CONTINUATION.match(text[start + len(raw) :])
+            ):
+                return {}
+            key = tuple(value.casefold() for value in label.groups())
+            if key in rows:
+                return {}
+            quote = text[lines[header][0] : start + len(raw)]
+            rows[key] = (line, index + 1, quote)
+        return rows
+
+    findings = block(0, boundary)
+    summary = block(boundary, len(lines))
+    if (
+        not findings
+        or not summary
+        or any(
+            label not in findings or findings[label][0] != row[0]
+            for label, row in summary.items()
+        )
+    ):
+        return {}
+
+    anchors = {}
+    for label, (_, summary_id, summary_quote) in summary.items():
+        _, finding_id, finding_quote = findings[label]
+        for category in CATEGORIES:
+            a, b = (category, finding_id), (category, summary_id)
+            if a in eligible and b in eligible:
+                anchors[a] = (finding_id, finding_quote)
+                anchors[b] = (finding_id, summary_quote)
     return anchors
 
 
@@ -203,7 +276,13 @@ def _verified(text, category, start, line, anchor=None):
     return None if item["context_flagged"] or item["source_ambiguous"] else item
 
 
-def read_instances(text, model):
+def read_section_instances(text, model):
+    """Current synthetic public verifier with bounded section reconciliation."""
+    return read_instances(text, model, section_blocks=True)
+
+
+def read_instances(text, model, *, section_blocks=False):
+    """Keep the original verifier callable for exact historical replay."""
     compact = getattr(model, "compact_catalogue", False) is True
     evidence, verified, selected, rejected = {}, {}, set(), []
     screened = []
@@ -223,7 +302,18 @@ def read_instances(text, model):
         if len(pairs) + len(skipped) > 30:
             raise ValueError("Selection budget exceeded")
         anchors.update(_labelled_repeats(text, lines, skipped))
-        pairs.extend(anchors)
+        if section_blocks:
+            eligible = set(pairs) | {
+                (cat, idx)
+                for cat, idx, reason in skipped
+                if reason == "nonunique_source"
+            }
+            anchors.update(_section_repeats(text, lines, eligible))
+        pairs.extend(
+            key
+            for key in (sorted(anchors) if section_blocks else anchors)
+            if key not in pairs
+        )
         for cat, idx, reason in skipped:
             if (cat, idx) in anchors:
                 continue
@@ -425,7 +515,9 @@ def read_instances(text, model):
             )
     result.update(
         items=kept,
-        verification_version="section-anchors-v1",
+        verification_version=(
+            "section-anchors-v2" if section_blocks else "section-anchors-v1"
+        ),
         screened=screened,
         review_spans=review,
         review_context=review_context,
