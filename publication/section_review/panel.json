@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "mirrored-0-en",
+    "family": "mirrored",
+    "lang": "en",
+    "text": "Findings:\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.\nImpression)\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-0-en",
+    "family": "reordered",
+    "lang": "en",
+    "text": "Findings:\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.\nImpression)\nLesion C: Right pneumothorax, 5 mm.\nLesion B: Left acute subdural hematoma, 4 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-0-en",
+    "family": "subset",
+    "lang": "en",
+    "text": "Findings:\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.\nImpression)\nLesion C: Right pneumothorax, 5 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-0-en",
+    "family": "spacing",
+    "lang": "en",
+    "text": "Findings:\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.\nImpression)\n  Lesion B: Left acute subdural hematoma, 4 mm. \n\tLesion C: Right pneumothorax, 5 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-0-en",
+    "family": "measurement",
+    "lang": "en",
+    "text": "Findings:\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.\nImpression)\nLesion B: Left acute subdural hematoma, 6 mm.\nLesion C: Right pneumothorax, 5 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-0-en",
+    "family": "unlabelled",
+    "lang": "en",
+    "text": "Findings:\nLeft acute subdural hematoma, 4 mm.\nImpression)\nLeft parietal acute subdural hematoma.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-0-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.\nSeparate examination\nImpression)\nLesion B: Left acute subdural hematoma, 4 mm.\nLesion C: Right pneumothorax, 5 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-0-en",
+    "family": "distinct",
+    "lang": "en",
+    "text": "Left acute subdural hematoma, 4 mm.\nRight pneumothorax, 5 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-0-ko",
+    "family": "mirrored",
+    "lang": "ko",
+    "text": "소견：\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.\n판독)\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-0-ko",
+    "family": "reordered",
+    "lang": "ko",
+    "text": "소견：\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.\n판독)\n병변 C: 우측 기흉 5 mm.\n병변 B: 좌측 급성 경막하출혈 4 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-0-ko",
+    "family": "subset",
+    "lang": "ko",
+    "text": "소견：\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.\n판독)\n병변 C: 우측 기흉 5 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-0-ko",
+    "family": "spacing",
+    "lang": "ko",
+    "text": "소견：\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.\n판독)\n  병변 B: 좌측 급성 경막하출혈 4 mm. \n\t병변 C: 우측 기흉 5 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-0-ko",
+    "family": "measurement",
+    "lang": "ko",
+    "text": "소견：\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.\n판독)\n병변 B: 좌측 급성 경막하출혈 6 mm.\n병변 C: 우측 기흉 5 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-0-ko",
+    "family": "unlabelled",
+    "lang": "ko",
+    "text": "소견：\n좌측 급성 경막하출혈 4 mm.\n판독)\n좌측 두정엽 급성 경막하출혈.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-0-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견：\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.\n다른 검사\n판독)\n병변 B: 좌측 급성 경막하출혈 4 mm.\n병변 C: 우측 기흉 5 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-0-ko",
+    "family": "distinct",
+    "lang": "ko",
+    "text": "좌측 급성 경막하출혈 4 mm.\n우측 기흉 5 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-1-en",
+    "family": "mirrored",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.\r\nImpression)\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-1-en",
+    "family": "reordered",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.\r\nImpression)\r\nLesion 19: Right pneumothorax, 6 mm.\r\nLesion 17: Left acute subdural hematoma, 5 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-1-en",
+    "family": "subset",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.\r\nImpression)\r\nLesion 19: Right pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-1-en",
+    "family": "spacing",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.\r\nImpression)\r\n  Lesion 17: Left acute subdural hematoma, 5 mm. \r\n\tLesion 19: Right pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-1-en",
+    "family": "measurement",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.\r\nImpression)\r\nLesion 17: Left acute subdural hematoma, 7 mm.\r\nLesion 19: Right pneumothorax, 6 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-1-en",
+    "family": "unlabelled",
+    "lang": "en",
+    "text": "Findings:\r\nLeft acute subdural hematoma, 5 mm.\r\nImpression)\r\nLeft parietal acute subdural hematoma.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-1-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.\r\nSeparate examination\r\nImpression)\r\nLesion 17: Left acute subdural hematoma, 5 mm.\r\nLesion 19: Right pneumothorax, 6 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-1-en",
+    "family": "distinct",
+    "lang": "en",
+    "text": "Left acute subdural hematoma, 5 mm.\r\nRight pneumothorax, 6 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-1-ko",
+    "family": "mirrored",
+    "lang": "ko",
+    "text": "소견：\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.\r\n판독)\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-1-ko",
+    "family": "reordered",
+    "lang": "ko",
+    "text": "소견：\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.\r\n판독)\r\n병변 19: 우측 기흉 6 mm.\r\n병변 17: 좌측 급성 경막하출혈 5 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-1-ko",
+    "family": "subset",
+    "lang": "ko",
+    "text": "소견：\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.\r\n판독)\r\n병변 19: 우측 기흉 6 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-1-ko",
+    "family": "spacing",
+    "lang": "ko",
+    "text": "소견：\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.\r\n판독)\r\n  병변 17: 좌측 급성 경막하출혈 5 mm. \r\n\t병변 19: 우측 기흉 6 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-1-ko",
+    "family": "measurement",
+    "lang": "ko",
+    "text": "소견：\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.\r\n판독)\r\n병변 17: 좌측 급성 경막하출혈 7 mm.\r\n병변 19: 우측 기흉 6 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-1-ko",
+    "family": "unlabelled",
+    "lang": "ko",
+    "text": "소견：\r\n좌측 급성 경막하출혈 5 mm.\r\n판독)\r\n좌측 두정엽 급성 경막하출혈.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-1-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견：\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.\r\n다른 검사\r\n판독)\r\n병변 17: 좌측 급성 경막하출혈 5 mm.\r\n병변 19: 우측 기흉 6 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-1-ko",
+    "family": "distinct",
+    "lang": "ko",
+    "text": "좌측 급성 경막하출혈 5 mm.\r\n우측 기흉 6 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-2-en",
+    "family": "mirrored",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.\nImpression)\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-2-en",
+    "family": "reordered",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.\nImpression)\nLesion K: Right pneumothorax, 7 mm.\nLesion G: Left acute subdural hematoma, 6 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-2-en",
+    "family": "subset",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.\nImpression)\nLesion K: Right pneumothorax, 7 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-2-en",
+    "family": "spacing",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.\nImpression)\n  Lesion G: Left acute subdural hematoma, 6 mm. \n\tLesion K: Right pneumothorax, 7 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-2-en",
+    "family": "measurement",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.\nImpression)\nLesion G: Left acute subdural hematoma, 8 mm.\nLesion K: Right pneumothorax, 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-2-en",
+    "family": "unlabelled",
+    "lang": "en",
+    "text": "Findings:\nLeft acute subdural hematoma, 6 mm.\nImpression)\nLeft parietal acute subdural hematoma.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-2-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.\nSeparate examination\nImpression)\nLesion G: Left acute subdural hematoma, 6 mm.\nLesion K: Right pneumothorax, 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-2-en",
+    "family": "distinct",
+    "lang": "en",
+    "text": "Left acute subdural hematoma, 6 mm.\nRight pneumothorax, 7 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-2-ko",
+    "family": "mirrored",
+    "lang": "ko",
+    "text": "소견：\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.\n판독)\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-2-ko",
+    "family": "reordered",
+    "lang": "ko",
+    "text": "소견：\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.\n판독)\n병변 K: 우측 기흉 7 mm.\n병변 G: 좌측 급성 경막하출혈 6 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-2-ko",
+    "family": "subset",
+    "lang": "ko",
+    "text": "소견：\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.\n판독)\n병변 K: 우측 기흉 7 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-2-ko",
+    "family": "spacing",
+    "lang": "ko",
+    "text": "소견：\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.\n판독)\n  병변 G: 좌측 급성 경막하출혈 6 mm. \n\t병변 K: 우측 기흉 7 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-2-ko",
+    "family": "measurement",
+    "lang": "ko",
+    "text": "소견：\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.\n판독)\n병변 G: 좌측 급성 경막하출혈 8 mm.\n병변 K: 우측 기흉 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-2-ko",
+    "family": "unlabelled",
+    "lang": "ko",
+    "text": "소견：\n좌측 급성 경막하출혈 6 mm.\n판독)\n좌측 두정엽 급성 경막하출혈.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-2-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견：\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.\n다른 검사\n판독)\n병변 G: 좌측 급성 경막하출혈 6 mm.\n병변 K: 우측 기흉 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-2-ko",
+    "family": "distinct",
+    "lang": "ko",
+    "text": "좌측 급성 경막하출혈 6 mm.\n우측 기흉 7 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-3-en",
+    "family": "mirrored",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.\r\nImpression)\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-3-en",
+    "family": "reordered",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.\r\nImpression)\r\nLesion 31: Right pneumothorax, 8 mm.\r\nLesion 28: Left acute subdural hematoma, 7 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-3-en",
+    "family": "subset",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.\r\nImpression)\r\nLesion 31: Right pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-3-en",
+    "family": "spacing",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.\r\nImpression)\r\n  Lesion 28: Left acute subdural hematoma, 7 mm. \r\n\tLesion 31: Right pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-3-en",
+    "family": "measurement",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.\r\nImpression)\r\nLesion 28: Left acute subdural hematoma, 9 mm.\r\nLesion 31: Right pneumothorax, 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-3-en",
+    "family": "unlabelled",
+    "lang": "en",
+    "text": "Findings:\r\nLeft acute subdural hematoma, 7 mm.\r\nImpression)\r\nLeft parietal acute subdural hematoma.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-3-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.\r\nSeparate examination\r\nImpression)\r\nLesion 28: Left acute subdural hematoma, 7 mm.\r\nLesion 31: Right pneumothorax, 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-3-en",
+    "family": "distinct",
+    "lang": "en",
+    "text": "Left acute subdural hematoma, 7 mm.\r\nRight pneumothorax, 8 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "mirrored-3-ko",
+    "family": "mirrored",
+    "lang": "ko",
+    "text": "소견：\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.\r\n판독)\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "reordered-3-ko",
+    "family": "reordered",
+    "lang": "ko",
+    "text": "소견：\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.\r\n판독)\r\n병변 31: 우측 기흉 8 mm.\r\n병변 28: 좌측 급성 경막하출혈 7 mm.",
+    "groups": [
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "subset-3-ko",
+    "family": "subset",
+    "lang": "ko",
+    "text": "소견：\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.\r\n판독)\r\n병변 31: 우측 기흉 8 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5
+    ],
+    "complete": true
+  },
+  {
+    "id": "spacing-3-ko",
+    "family": "spacing",
+    "lang": "ko",
+    "text": "소견：\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.\r\n판독)\r\n  병변 28: 좌측 급성 경막하출혈 7 mm. \r\n\t병변 31: 우측 기흉 8 mm.",
+    "groups": [
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": true
+  },
+  {
+    "id": "measurement-3-ko",
+    "family": "measurement",
+    "lang": "ko",
+    "text": "소견：\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.\r\n판독)\r\n병변 28: 좌측 급성 경막하출혈 9 mm.\r\n병변 31: 우측 기흉 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "complete": false
+  },
+  {
+    "id": "unlabelled-3-ko",
+    "family": "unlabelled",
+    "lang": "ko",
+    "text": "소견：\r\n좌측 급성 경막하출혈 7 mm.\r\n판독)\r\n좌측 두정엽 급성 경막하출혈.",
+    "groups": null,
+    "ids": [
+      2,
+      4
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-3-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견：\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.\r\n다른 검사\r\n판독)\r\n병변 28: 좌측 급성 경막하출혈 7 mm.\r\n병변 31: 우측 기흉 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "complete": false
+  },
+  {
+    "id": "distinct-3-ko",
+    "family": "distinct",
+    "lang": "ko",
+    "text": "좌측 급성 경막하출혈 7 mm.\r\n우측 기흉 8 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  }
+]
