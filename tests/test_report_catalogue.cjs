@@ -89,3 +89,24 @@ test('one review notice retains all unresolved quotes and the rejection count',(
  assert.deepEqual(messages.filter(m=>m.style==='quote').map(m=>m.text),['검체 A','Specimen B']);
  assert(messages.some(m=>m.text.includes('2 item(s) withheld')));
 });
+test('identity review distinguishes omission and selection without merging passages',()=>{
+ for (const proposed of [false,true]){
+  const nodes={modelmeta:{},model:{replaceChildren(){},append(){}},modelheading:{}},elements=[];
+  function el(tag,style,text){
+   const n={tag,style,text,children:[],append(...args){this.children.push(...args);},setAttribute(k,v){this[k]=v;}};
+   elements.push(n);return n;
+  }
+  const c={ui,label:el,el,$:id=>nodes[id]};vm.createContext(c);
+  vm.runInContext(html.slice(html.indexOf('function showModel('),html.indexOf('async function openCase(')),c);
+  const entry={category:'critical_finding',agreement:'model only',span_id:3,quote:'원문 A'};
+  c.showModel({available:true,items:[entry,{...entry,span_id:4,quote:'other'}],verification_incomplete:true,
+   review_spans:[{proposed,review_reason:'unresolved_identity',category:entry.category,compare_span_ids:[3],quote:'<B>'}]},{name:'synthetic'});
+  const details=elements.filter(e=>e.tag==='details');
+  assert.equal(details.length,1);
+  assert.equal(details[0].children[1].text,'원문 A');
+  assert.equal(details[0].children[1]['data-source-evidence'],'');
+  const msg=elements.find(e=>e.text?.startsWith('The model ')).text;
+  assert(msg.includes(proposed?'selected':'omitted'));
+  assert(fs.readFileSync(require.resolve('../js/interface-copy.js'),'utf8').includes('"'+msg+'": "모델'));
+ }
+});

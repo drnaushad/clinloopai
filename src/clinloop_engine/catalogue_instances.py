@@ -134,7 +134,45 @@ def _segments(text):
         yield match.start(), line
 
 
-def _verified(text, category, start, line):
+_FINDING_HEADER = re.compile(r"(?:findings?|소견)\s*[:：)]", re.I)
+_SUMMARY_HEADER = re.compile(r"(?:conclusion|impression|결론|판독)\s*[:：)]", re.I)
+
+
+def _labelled_repeats(text, lines, skipped):
+    """Anchor exact repeated wording by two unique, adjacent section headers."""
+    anchors = {}
+    if re.search(
+        r"\b(?:correct(?:ed|ion)|amend(?:ed|ment)|retract(?:ed|ion)|addendum)\b|정정|수정|철회|추가판독",
+        text,
+        re.I,
+    ):
+        return anchors
+    for cat, idx, reason in skipped:
+        if reason != "nonunique_source" or idx < 2 or idx + 2 > len(lines):
+            continue
+        (h, first), (a, line), (j, second), (b, other) = lines[idx - 2 : idx + 2]
+        if not (
+            _FINDING_HEADER.fullmatch(first.strip())
+            and _SUMMARY_HEADER.fullmatch(second.strip())
+            and line == other
+            and text.count(line) == 2
+            and not any(v7._CONTINUATION.match(text[x + len(line) :]) for x in (a, b))
+            and _LABEL.match(line)
+            and len(_LABEL.findall(line)) == 1
+            and not (_AMBIGUOUS.search(line) or _QUALIFIER.search(line))
+            and (cat, idx + 2, reason) in skipped
+            and all(
+                not text[x + len(s) : y].strip()
+                for x, s, y in [(h, first, a), (a, line, j), (j, second, b)]
+            )
+        ):
+            continue
+        for i, start, end in [(idx, h, a), (idx + 2, j, b)]:
+            anchors[cat, i] = (idx, text[start : end + len(line)])
+    return anchors
+
+
+def _verified(text, category, start, line, anchor=None):
     """Reuse the unchanged reader's full-document checks separately per span."""
     quote = v7._context_quote(category, line, text[start + len(line) :])
 
@@ -145,6 +183,23 @@ def _verified(text, category, start, line):
     if not check.get("available") or not check["items"]:
         return None
     item = check["items"][0]
+    if item["context_flagged"]:
+        return None
+    if anchor:
+        if not item["source_ambiguous"] or item["source_occurrences"] != 2:
+            return None
+        # Require a second unique full-document match, including the header.
+        quote = anchor[1]
+        check = read_report(text, local)
+        if not check.get("available") or not check["items"]:
+            return None
+        item = check["items"][0]
+        item.update(
+            anchor_quote=quote,
+            anchor_start=start + len(line) - len(quote),
+            anchor_end=start + len(line),
+            line_occurrences=2,
+        )
     return None if item["context_flagged"] or item["source_ambiguous"] else item
 
 
@@ -152,6 +207,7 @@ def read_instances(text, model):
     compact = getattr(model, "compact_catalogue", False) is True
     evidence, verified, selected, rejected = {}, {}, set(), []
     screened = []
+    anchors = {}
     rejected_proposals = []
 
     def reject(cat, idx, reason):
@@ -162,9 +218,26 @@ def read_instances(text, model):
         if prompt != PROMPT + text:
             raise ValueError("No reversible source map")
         lines = list(_segments(text))
-        pairs = v7.candidate_pairs(text, lines, supports=_supports)
-        if len(pairs) > 30:
+        skipped = []
+        pairs = v7.candidate_pairs(text, lines, supports=_supports, skipped=skipped)
+        if len(pairs) + len(skipped) > 30:
             raise ValueError("Selection budget exceeded")
+        anchors.update(_labelled_repeats(text, lines, skipped))
+        pairs.extend(anchors)
+        for cat, idx, reason in skipped:
+            if (cat, idx) in anchors:
+                continue
+            start, line = lines[idx - 1]
+            evidence[cat, idx] = dict(
+                category=cat,
+                span_id=idx,
+                quote=line,
+                source_start=start,
+                source_end=start + len(line),
+                human_review_required=True,
+                identity_verified=False,
+                reason=reason,
+            )
         numbered = "\n".join(f"[{i}] {line}" for i, (_, line) in enumerate(lines, 1))
         choices = []
         for cat, idx in (pairs if compact else reversed(pairs)):
@@ -190,7 +263,7 @@ def read_instances(text, model):
                 ):
                     screened.append((cat, idx, "context"))
                     continue
-            item = _verified(text, cat, start, line)
+            item = _verified(text, cat, start, line, anchors.get((cat, idx)))
             if item is None:
                 screened.append((cat, idx, "context"))
                 continue
@@ -284,6 +357,10 @@ def read_instances(text, model):
     digest = hashlib.sha256(text.encode()).hexdigest()
 
     def relation(a, b):
+        first = anchors.get((a["category"], a["span_id"]))
+        second = anchors.get((b["category"], b["span_id"]))
+        if first and second and first[0] == second[0]:
+            return "repeat"
         kind = _relation(a["category"], a["quote"], b["quote"])
         if kind == "repeat":
             left, right = sorted((a, b), key=lambda v: v["source_start"])
@@ -323,9 +400,30 @@ def read_instances(text, model):
         if len(matches) == 1 and key not in selected and key in verified:
             matches[0]["supporting_spans"].append(dict(evidence[key], proposed=False))
         else:
-            review.append(dict(evidence[key], proposed=key in selected))
+            span = evidence[key]
+            compare = (
+                [
+                    it["span_id"]
+                    for it in kept
+                    if it["category"] == cat and relation(it, span) == "unknown"
+                ]
+                if key in verified
+                else []
+            )
+            reason = span.get("reason") or (
+                "unresolved_identity" if compare else "not_selected"
+            )
+            review.append(
+                dict(
+                    span,
+                    proposed=key in selected,
+                    review_reason=reason,
+                    compare_span_ids=compare,
+                )
+            )
     result.update(
         items=kept,
+        verification_version="section-anchors-v1",
         screened=screened,
         review_spans=review,
         corroborating=corroborating,

@@ -65,7 +65,7 @@ def supported(category: str, line: str) -> bool:
     return category == 'abnormal_pathology' and bool(_PATH.search(line))
 
 
-def candidate_pairs(text, lines, *, supports=supported):
+def candidate_pairs(text, lines, *, supports=supported, skipped=None):
     """Retrieve possible source lines. A model must still select and pass context checks."""
     historical = False
     pairs = []
@@ -77,7 +77,16 @@ def candidate_pairs(text, lines, *, supports=supported):
             continue
         elif _HISTORY.match(line.strip()):
             historical = True
-        if historical or len(line.strip()) < 4 or len(line) > 300 or text.count(line) != 1:
+        if historical or len(line.strip()) < 4:
+            continue
+        if len(line) > 300 or text.count(line) != 1:
+            if skipped is not None:
+                if len(line) > 300:
+                    skipped.append((None, idx, "line_limit"))
+                else:
+                    for category in sorted(CATEGORIES):
+                        if supports(category, line):
+                            skipped.append((category, idx, "nonunique_source"))
             continue
         for category in sorted(CATEGORIES):
             if supports(category, line):
