@@ -390,6 +390,7 @@ def read_instances(text, model):
             kept.append(item)
         retained.add(key)
     review = []
+    review_context = []
     for key in sorted(evidence.keys() - retained):
         cat, idx = key
         matches = [
@@ -413,10 +414,11 @@ def read_instances(text, model):
             reason = span.get("reason") or (
                 "unresolved_identity" if compare else "not_selected"
             )
-            review.append(
+            review.append(dict(span, proposed=key in selected))
+            review_context.append(
                 dict(
-                    span,
-                    proposed=key in selected,
+                    category=cat,
+                    span_id=idx,
                     review_reason=reason,
                     compare_span_ids=compare,
                 )
@@ -426,6 +428,7 @@ def read_instances(text, model):
         verification_version="section-anchors-v1",
         screened=screened,
         review_spans=review,
+        review_context=review_context,
         corroborating=corroborating,
         unselected_categories=sorted(
             {k[0] for k in evidence if k[0] in CATEGORIES} - {k[0] for k in retained}

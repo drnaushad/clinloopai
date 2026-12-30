@@ -201,11 +201,12 @@ function showModel(reading, model) {
   if (reading.review_spans?.length) {
     if (!reading.verification_incomplete) box.append(label("p", "status", "Unresolved source passages. Check each against the report."));
     for (const span of reading.review_spans) {
-      if (span.review_reason === "unresolved_identity") {
+      const context = reading.review_context?.find(x => x.category === span.category && x.span_id === span.span_id) || {};
+      if (context.review_reason === "unresolved_identity") {
         box.append(label("p", "meta", span.proposed
           ? "The model selected this passage. It may describe the same finding or a different one."
           : "The model omitted this passage. It may describe the same finding or a different one."));
-        const ids = new Set(span.compare_span_ids || []);
+        const ids = new Set(context.compare_span_ids || []);
         for (const item of reading.items) {
           if (item.category !== span.category || !ids.has(item.span_id)) continue;
           const comparison = el("details");
@@ -215,11 +216,11 @@ function showModel(reading, model) {
           comparison.append(original);
           box.append(comparison);
         }
-      } else if (span.review_reason === "not_selected") {
+      } else if (context.review_reason === "not_selected") {
         box.append(label("p", "meta", "The model omitted this passage."));
-      } else if (span.review_reason === "nonunique_source") {
+      } else if (context.review_reason === "nonunique_source") {
         box.append(label("p", "meta", "Repeated wording needs source review."));
-      } else if (span.review_reason === "line_limit") {
+      } else if (context.review_reason === "line_limit") {
         box.append(label("p", "meta", "This passage exceeded the selection limit."));
       }
       const evidence = el("div", "quote", span.quote);

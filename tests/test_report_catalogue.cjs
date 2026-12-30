@@ -100,7 +100,7 @@ test('identity review distinguishes omission and selection without merging passa
   vm.runInContext(html.slice(html.indexOf('function showModel('),html.indexOf('async function openCase(')),c);
   const entry={category:'critical_finding',agreement:'model only',span_id:3,quote:'원문 A'};
   c.showModel({available:true,items:[entry,{...entry,span_id:4,quote:'other'}],verification_incomplete:true,
-   review_spans:[{proposed,review_reason:'unresolved_identity',category:entry.category,compare_span_ids:[3],quote:'<B>'}]},{name:'synthetic'});
+   review_context:[{span_id:5,review_reason:'unresolved_identity',category:entry.category,compare_span_ids:[3]}],review_spans:[{proposed,span_id:5,category:entry.category,quote:'<B>'}]},{name:'synthetic'});
   const details=elements.filter(e=>e.tag==='details');
   assert.equal(details.length,1);
   assert.equal(details[0].children[1].text,'원문 A');

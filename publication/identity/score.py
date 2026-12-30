@@ -32,8 +32,14 @@ for row in json.loads((base / "live-audit.json").read_text())["rows"]:
     assert result["verification_incomplete"] == row["incomplete"] == True
     assert result["rejection_reasons"] == row["reasons"]
     (review,) = result["review_spans"]
-    assert row["review"] == [review["span_id"]] == ([11] if len(row["selected"]) == 2 else [4])
-    assert review["review_reason"] == "unresolved_identity" and review[
+    assert (
+        row["review"]
+        == [review["span_id"]]
+        == ([11] if len(row["selected"]) == 2 else [4])
+    )
+    (context,) = result["review_context"]
+    assert context["span_id"] == review["span_id"]
+    assert context["review_reason"] == "unresolved_identity" and context[
         "compare_span_ids"
     ] == [row["selected"][0]]
     live["both" if review["proposed"] else "conclusion_only"] += 1

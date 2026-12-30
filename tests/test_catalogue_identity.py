@@ -37,15 +37,15 @@ def test_missing_and_rejected_both_explain_uncertainty():
     for ids in [[1], [2], [1, 2]]:
         r = run("Left apical pneumothorax.\nLeft pneumothorax.", ids)
         (s,) = r["review_spans"]
-        assert s["review_reason"] == "unresolved_identity"
-        assert s["compare_span_ids"] == [r["items"][0]["span_id"]]
+        assert r["review_context"][0]["review_reason"] == "unresolved_identity"
+        assert r["review_context"][0]["compare_span_ids"] == [r["items"][0]["span_id"]]
         assert s["proposed"] == (len(ids) == 2)
         assert r["verification_incomplete"] and not s["identity_verified"]
 
 
 def test_distinct_omission_not_identity():
     r = run("Left pneumothorax.\nRight pneumothorax.", [1])
-    assert r["review_spans"][0]["review_reason"] == "not_selected"
+    assert r["review_context"][0]["review_reason"] == "not_selected"
 
 
 def test_label_is_not_enough_across_intervening_text():
@@ -74,7 +74,7 @@ def test_limit_and_omission_in_same_report():
     text = "X" * 301 + "\nLeft pneumothorax."
     r = run(text, [])
     assert r["verification_incomplete"]
-    assert {s["review_reason"] for s in r["review_spans"]} == {
+    assert {s["review_reason"] for s in r["review_context"]} == {
         "line_limit",
         "not_selected",
     }
