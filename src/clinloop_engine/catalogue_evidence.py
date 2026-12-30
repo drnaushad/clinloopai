@@ -82,7 +82,7 @@ def candidate_pairs(text, lines, *, supports=supported, skipped=None):
         if len(line) > 300 or text.count(line) != 1:
             if skipped is not None:
                 if len(line) > 300:
-                    skipped.append((None, idx, "line_limit"))
+                    skipped.append(("unclassified", idx, "line_limit"))
                 else:
                     for category in sorted(CATEGORIES):
                         if supports(category, line):

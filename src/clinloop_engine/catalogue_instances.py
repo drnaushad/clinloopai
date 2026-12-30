@@ -428,7 +428,7 @@ def read_instances(text, model):
         review_spans=review,
         corroborating=corroborating,
         unselected_categories=sorted(
-            {k[0] for k in evidence} - {k[0] for k in retained}
+            {k[0] for k in evidence if k[0] in CATEGORIES} - {k[0] for k in retained}
         ),
         rejection_reasons=rejected,
         rejected_proposals=rejected_proposals,

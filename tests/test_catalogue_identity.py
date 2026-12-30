@@ -68,3 +68,14 @@ def test_oversize_never_silent():
     text = "Left pneumothorax. " + "X" * 300
     r = run(text, [])
     assert r["verification_incomplete"] and r["review_spans"][0]["quote"] == text
+
+
+def test_limit_and_omission_in_same_report():
+    text = "X" * 301 + "\nLeft pneumothorax."
+    r = run(text, [])
+    assert r["verification_incomplete"]
+    assert {s["review_reason"] for s in r["review_spans"]} == {
+        "line_limit",
+        "not_selected",
+    }
+    assert "unclassified" not in r["unselected_categories"]
