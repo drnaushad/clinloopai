@@ -1,0 +1,10 @@
+{
+ "repeat-en":"Findings)\nLesion K: left acute subdural hematoma, 8 mm.\nImpression)\nLesion K: left acute subdural hematoma, 8 mm.",
+ "repeat-ko":"소견)\n병변 K: 좌측 급성 경막하출혈 8 mm.\n결론)\n병변 K: 좌측 급성 경막하출혈 8 mm.",
+ "uncertain-en":"Findings)\nRight parietal acute subdural hematoma, 7 mm.\nConclusion)\nRight acute subdural hematoma (7 mm).",
+ "uncertain-ko":"소견)\n우측 두정엽 급성 경막하출혈 7 mm.\n판독)\n우측 급성 경막하출혈 (7 mm).",
+ "distinct-en":"Left pneumothorax.\nRight pneumothorax.",
+ "distinct-ko":"좌측 기흉.\n우측 기흉.",
+ "conflict-en":"Findings)\nLesion R: right pneumothorax, 5 mm.\nConclusion)\nLesion R: right pneumothorax, 9 mm.",
+ "conflict-ko":"소견)\n병변 R: 우측 기흉 5 mm.\n결론)\n병변 R: 우측 기흉 9 mm."
+}
