@@ -104,7 +104,7 @@ def run():
         for r in json.loads(Path("data/demo_reports.json").read_text())["cases"]
         if r["id"] == "M008"
     )
-    live = json.loads((ROOT.parent / "identity/live-audit.json").read_text())["rows"]
+    live = json.loads((ROOT / "live-audit.json").read_text())["rows"]
     assert len(live) == 15
     for row in live:
         assert row["source"] == hashlib.sha256(source.encode()).hexdigest()
@@ -114,6 +114,10 @@ def run():
         assert sorted(
             i["span_id"] for i in result["items"] + result["review_spans"]
         ) == [4, 11]
+        assert [span["span_id"] for span in result["review_spans"]] == row[
+            "review_spans"
+        ]
+        assert result["rejection_reasons"] == row["reasons"]
         assert result["review_context"][0]["review_reason"] == "unresolved_identity"
         assert not result["items"][0]["supporting_spans"]
 
@@ -143,15 +147,17 @@ def run():
                     assert row["prompt_sha256"] == before["prompt_sha256"]
                     count["reused"] += 1
 
+                captured = []
+
                 def replay(prompt, system):
-                    assert (
+                    captured.append(
                         hashlib.sha256((system + "\0" + prompt).encode()).hexdigest()
-                        == row["prompt_sha256"]
                     )
                     return raw
 
                 replay.compact_catalogue = name == "medllama2:latest"
                 result = reader(PANEL[case_id]["text"], replay)
+                assert captured == [row["prompt_sha256"]], (stage, name, case_id)
                 assert json.loads(json.dumps(result)) == row["reading"], (
                     stage,
                     name,
