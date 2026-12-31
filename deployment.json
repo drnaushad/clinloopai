@@ -1,12 +1,12 @@
 {
   "version": "2026-11-06.safety1",
   "channel": "research-preview",
-  "source_commit": "0c1f3ab8625ba75242ada94319294d59c69d989d",
-  "previous_public_commit": "03e60ae559225c6fbc4926051325236bf31ba018",
+  "source_commit": "953c47f9195847a450a9c401f543909ca7fe70eb",
+  "previous_public_commit": "df73f7929d5cc1604e60ecd3c4c332dc61511238",
   "published_on": "2026-12-31",
   "clinical_use_authorized": false,
   "clinical_validation": "pending",
-  "source_sha256": "d46cd077f9834fff07ad5f25644993314c4992b945bae437dbe4b2dbef43546d",
+  "source_sha256": "868a06faafd63c96f1279bb79885d3ec101526cbc859ae3776dd99d10d825f16",
   "engine_bundle_sha256": "65fbb5b879a65b022edd7186f34647af233dda4969eca1433a985559483d145d",
   "scope": "Synthetic research preview. Optional live comparison of fixed synthetic reports only. No clinical use or hospital access.",
   "source_hash_method": "git archive --format=tar HEAD"
