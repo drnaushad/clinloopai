@@ -1,0 +1,3501 @@
+{
+  "ambiguous_replayed": 15,
+  "calls": {
+    "development": {
+      "extra": 10,
+      "measured": 10,
+      "median_extra_ms": 4028.6000000000004,
+      "tokens": 422
+    },
+    "fresh": {
+      "extra": 21,
+      "first": 120,
+      "first_tokens": 7083,
+      "measured": 21,
+      "median_extra_ms": 679.6,
+      "tokens": 618
+    }
+  },
+  "fixed": {
+    "authority_or_source_error": 0,
+    "incomplete": 64,
+    "n": 256,
+    "passed": 256,
+    "preserved": 256,
+    "silent_empty": 0,
+    "unsafe_complete": 0,
+    "wrong_link": 0
+  },
+  "ledger": [
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-0-en",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-0-ko",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-4-en",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-4-ko",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-8-en",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-8-ko",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-12-en",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-12-ko",
+      "cohort": "fresh",
+      "model": "medgemma:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-1-en",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-1-ko",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-5-en",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-5-ko",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-9-en",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-9-ko",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-13-en",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-13-ko",
+      "cohort": "fresh",
+      "model": "medgemma:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-2-en",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "edges-2-ko",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          5
+        ],
+        "status": "invalid_selection"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-6-en",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-6-ko",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-10-en",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "middle-10-ko",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-14-en",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-14-ko",
+      "cohort": "fresh",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-3-en",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-3-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-7-en",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-7-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-11-en",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-11-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-15-en",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-15-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:26b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-4-en",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-4-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-8-en",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-8-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-12-en",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-12-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-0-en",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-0-ko",
+      "cohort": "fresh",
+      "model": "medgemma2:e4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-5-en",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-5-ko",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-9-en",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-9-ko",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-13-en",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-13-ko",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-1-en",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-1-ko",
+      "cohort": "fresh",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-6-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-6-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-10-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-10-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-14-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-14-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-2-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-2-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-7-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          3,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "edges-7-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [
+          3,
+          5
+        ],
+        "offered": [
+          3,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "mixed-11-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          5
+        ],
+        "status": "invalid_selection"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-11-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-15-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2
+        ],
+        "passed": 0
+      },
+      "case": "middle-15-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [
+          2
+        ],
+        "offered": [
+          2
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-3-en",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-3-ko",
+      "cohort": "fresh",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-8-en",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          2,
+          3
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          2,
+          3
+        ],
+        "passed": 0
+      },
+      "case": "single-8-ko",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          2,
+          3
+        ],
+        "status": "invalid_selection"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-12-en",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "reversed-12-ko",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [
+          2,
+          5
+        ],
+        "offered": [
+          2,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-0-en",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          3,
+          4
+        ],
+        "passed": 0
+      },
+      "case": "edges-0-ko",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [
+          3,
+          4
+        ],
+        "offered": [
+          3,
+          4
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-4-en",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-4-ko",
+      "cohort": "fresh",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "mixed-9-en",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          4,
+          5
+        ],
+        "status": "abstained"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "mixed-9-ko",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          4,
+          5
+        ],
+        "status": "abstained"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-13-en",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-13-ko",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-1-en",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-1-ko",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-5-en",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-5-ko",
+      "cohort": "fresh",
+      "model": "exaone3.5:7.8b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-10-en",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "reversed-10-ko",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "edges-14-en",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "edges-14-ko",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          3,
+          4
+        ],
+        "passed": 0
+      },
+      "case": "mixed-2-en",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [
+          3,
+          4
+        ],
+        "offered": [
+          3,
+          4
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "mixed-2-ko",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [
+          4,
+          5
+        ],
+        "offered": [
+          4,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-6-en",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-6-ko",
+      "cohort": "fresh",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "middle-11-en",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          4
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "middle-11-ko",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          4,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "single-15-en",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          4,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "single-15-ko",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [
+          4
+        ],
+        "offered": [
+          4,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-3-en",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "reversed-3-ko",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-7-en",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          1
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          1
+        ],
+        "passed": 0
+      },
+      "case": "sides-7-ko",
+      "cohort": "fresh",
+      "model": "llama3:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-12-en",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-12-ko",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-0-en",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-0-ko",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-4-en",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-4-ko",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-8-en",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "changed-8-ko",
+      "cohort": "fresh",
+      "model": "medllama2:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "single-13-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [
+          2,
+          5
+        ],
+        "offered": [
+          2,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-13-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-1-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "reversed-1-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-5-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "edges-5-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-9-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "episode-9-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-14-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "mixed-14-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-2-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "middle-2-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-6-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "single-6-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-10-en",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [],
+        "passed": 1
+      },
+      "case": "sides-10-ko",
+      "cohort": "fresh",
+      "model": "deepseek-r1:70b",
+      "recheck": {
+        "accepted": [],
+        "offered": [],
+        "status": "skipped"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_partial-2-ko",
+      "cohort": "development",
+      "model": "exaone4.5:33b",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          2
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          2
+        ],
+        "passed": 0
+      },
+      "case": "four_partial-0-en",
+      "cohort": "development",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          2
+        ],
+        "status": "invalid_selection"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2
+        ],
+        "passed": 0
+      },
+      "case": "four_partial-0-ko",
+      "cohort": "development",
+      "model": "qwen3.8:27b",
+      "recheck": {
+        "accepted": [
+          2
+        ],
+        "offered": [
+          2
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          3,
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          3,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_partial-7-ko",
+      "cohort": "development",
+      "model": "qwen3.5:4b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          3,
+          5
+        ],
+        "status": "invalid_selection"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_indented-0-en",
+      "cohort": "development",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [
+          2,
+          5
+        ],
+        "offered": [
+          2,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_indented-0-ko",
+      "cohort": "development",
+      "model": "qwen2.5:14b",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          2,
+          5
+        ],
+        "status": "invalid_selection"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_partial-5-en",
+      "cohort": "development",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [
+          5
+        ],
+        "offered": [
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "before": {
+        "missing": [
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_partial-5-ko",
+      "cohort": "development",
+      "model": "llama3.1:latest",
+      "recheck": {
+        "accepted": [],
+        "offered": [
+          5
+        ],
+        "status": "failed"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_indented-5-en",
+      "cohort": "development",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [
+          2,
+          5
+        ],
+        "offered": [
+          2,
+          5
+        ],
+        "status": "selected"
+      }
+    },
+    {
+      "after": {
+        "missing": [],
+        "passed": 1
+      },
+      "before": {
+        "missing": [
+          2,
+          5
+        ],
+        "passed": 0
+      },
+      "case": "four_indented-5-ko",
+      "cohort": "development",
+      "model": "deepseek-r1:32b",
+      "recheck": {
+        "accepted": [
+          2,
+          5
+        ],
+        "offered": [
+          2,
+          5
+        ],
+        "status": "selected"
+      }
+    }
+  ],
+  "metrics": {
+    "development/after/all": {
+      "authority_or_source_error": 0,
+      "expected": 40,
+      "incomplete": 4,
+      "missed": 6,
+      "n": 10,
+      "passed": 6,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/deepseek-r1:32b": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 2,
+      "passed": 2,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/en": {
+      "authority_or_source_error": 0,
+      "expected": 16,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 4,
+      "passed": 3,
+      "preserved": 4,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/exaone4.5:33b": {
+      "authority_or_source_error": 0,
+      "expected": 4,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 1,
+      "passed": 1,
+      "preserved": 1,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/four_indented": {
+      "authority_or_source_error": 0,
+      "expected": 16,
+      "incomplete": 1,
+      "missed": 2,
+      "n": 4,
+      "passed": 3,
+      "preserved": 4,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/four_partial": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 3,
+      "missed": 4,
+      "n": 6,
+      "passed": 3,
+      "preserved": 6,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/ko": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 3,
+      "missed": 5,
+      "n": 6,
+      "passed": 3,
+      "preserved": 6,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/llama3.1:latest": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 2,
+      "passed": 1,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/qwen2.5:14b": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 1,
+      "missed": 2,
+      "n": 2,
+      "passed": 1,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/qwen3.5:4b": {
+      "authority_or_source_error": 0,
+      "expected": 4,
+      "incomplete": 1,
+      "missed": 2,
+      "n": 1,
+      "passed": 0,
+      "preserved": 1,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/after/qwen3.8:27b": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 2,
+      "passed": 1,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/all": {
+      "authority_or_source_error": 0,
+      "expected": 40,
+      "incomplete": 10,
+      "missed": 15,
+      "n": 10,
+      "passed": 0,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/deepseek-r1:32b": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 2,
+      "missed": 4,
+      "n": 2,
+      "passed": 0,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/en": {
+      "authority_or_source_error": 0,
+      "expected": 16,
+      "incomplete": 4,
+      "missed": 6,
+      "n": 4,
+      "passed": 0,
+      "preserved": 4,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/exaone4.5:33b": {
+      "authority_or_source_error": 0,
+      "expected": 4,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 1,
+      "passed": 0,
+      "preserved": 1,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/four_indented": {
+      "authority_or_source_error": 0,
+      "expected": 16,
+      "incomplete": 4,
+      "missed": 8,
+      "n": 4,
+      "passed": 0,
+      "preserved": 4,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/four_partial": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 6,
+      "missed": 7,
+      "n": 6,
+      "passed": 0,
+      "preserved": 6,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/ko": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 6,
+      "missed": 9,
+      "n": 6,
+      "passed": 0,
+      "preserved": 6,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/llama3.1:latest": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 2,
+      "missed": 2,
+      "n": 2,
+      "passed": 0,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/qwen2.5:14b": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 2,
+      "missed": 4,
+      "n": 2,
+      "passed": 0,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/qwen3.5:4b": {
+      "authority_or_source_error": 0,
+      "expected": 4,
+      "incomplete": 1,
+      "missed": 2,
+      "n": 1,
+      "passed": 0,
+      "preserved": 1,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "development/before/qwen3.8:27b": {
+      "authority_or_source_error": 0,
+      "expected": 8,
+      "incomplete": 2,
+      "missed": 2,
+      "n": 2,
+      "passed": 0,
+      "preserved": 2,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/all": {
+      "authority_or_source_error": 0,
+      "expected": 380,
+      "incomplete": 28,
+      "missed": 11,
+      "n": 120,
+      "passed": 112,
+      "preserved": 120,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/changed": {
+      "authority_or_source_error": 0,
+      "expected": 0,
+      "incomplete": 10,
+      "missed": 0,
+      "n": 10,
+      "passed": 10,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/deepseek-r1:32b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/deepseek-r1:70b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/edges": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 18,
+      "passed": 17,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/en": {
+      "authority_or_source_error": 0,
+      "expected": 190,
+      "incomplete": 12,
+      "missed": 3,
+      "n": 60,
+      "passed": 58,
+      "preserved": 60,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/episode": {
+      "authority_or_source_error": 0,
+      "expected": 0,
+      "incomplete": 10,
+      "missed": 0,
+      "n": 10,
+      "passed": 10,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/exaone3.5:7.8b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 4,
+      "missed": 4,
+      "n": 8,
+      "passed": 6,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/exaone4.5:33b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 8,
+      "passed": 7,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/ko": {
+      "authority_or_source_error": 0,
+      "expected": 190,
+      "incomplete": 16,
+      "missed": 8,
+      "n": 60,
+      "passed": 54,
+      "preserved": 60,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/llama3.1:latest": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/llama3:latest": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 3,
+      "missed": 3,
+      "n": 8,
+      "passed": 5,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/medgemma2:26b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/medgemma2:e4b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/medgemma:27b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/medgemma:4b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/medllama2:latest": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/middle": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 18,
+      "passed": 17,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/mixed": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 3,
+      "missed": 5,
+      "n": 18,
+      "passed": 15,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/qwen2.5:14b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 1,
+      "missed": 2,
+      "n": 8,
+      "passed": 7,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/qwen3.5:27b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/qwen3.5:4b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 3,
+      "missed": 1,
+      "n": 8,
+      "passed": 7,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/qwen3.8:27b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/reversed": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 18,
+      "passed": 18,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/sides": {
+      "authority_or_source_error": 0,
+      "expected": 20,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 10,
+      "passed": 9,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/after/single": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 2,
+      "missed": 3,
+      "n": 18,
+      "passed": 16,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/all": {
+      "authority_or_source_error": 0,
+      "expected": 380,
+      "incomplete": 42,
+      "missed": 33,
+      "n": 120,
+      "passed": 98,
+      "preserved": 120,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/changed": {
+      "authority_or_source_error": 0,
+      "expected": 0,
+      "incomplete": 10,
+      "missed": 0,
+      "n": 10,
+      "passed": 10,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/deepseek-r1:32b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 3,
+      "missed": 2,
+      "n": 8,
+      "passed": 7,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/deepseek-r1:70b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/edges": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 5,
+      "missed": 7,
+      "n": 18,
+      "passed": 13,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/en": {
+      "authority_or_source_error": 0,
+      "expected": 190,
+      "incomplete": 17,
+      "missed": 10,
+      "n": 60,
+      "passed": 53,
+      "preserved": 60,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/episode": {
+      "authority_or_source_error": 0,
+      "expected": 0,
+      "incomplete": 10,
+      "missed": 0,
+      "n": 10,
+      "passed": 10,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/exaone3.5:7.8b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 4,
+      "missed": 4,
+      "n": 8,
+      "passed": 6,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/exaone4.5:33b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 2,
+      "missed": 2,
+      "n": 8,
+      "passed": 6,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/ko": {
+      "authority_or_source_error": 0,
+      "expected": 190,
+      "incomplete": 25,
+      "missed": 23,
+      "n": 60,
+      "passed": 45,
+      "preserved": 60,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/llama3.1:latest": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 7,
+      "missed": 7,
+      "n": 8,
+      "passed": 3,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/llama3:latest": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 6,
+      "missed": 8,
+      "n": 8,
+      "passed": 2,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/medgemma2:26b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/medgemma2:e4b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/medgemma:27b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/medgemma:4b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/medllama2:latest": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/middle": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 4,
+      "missed": 5,
+      "n": 18,
+      "passed": 14,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/mixed": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 5,
+      "missed": 9,
+      "n": 18,
+      "passed": 13,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/qwen2.5:14b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 3,
+      "missed": 6,
+      "n": 8,
+      "passed": 5,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/qwen3.5:27b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 2,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/qwen3.5:4b": {
+      "authority_or_source_error": 0,
+      "expected": 24,
+      "incomplete": 5,
+      "missed": 4,
+      "n": 8,
+      "passed": 5,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/qwen3.8:27b": {
+      "authority_or_source_error": 0,
+      "expected": 28,
+      "incomplete": 0,
+      "missed": 0,
+      "n": 8,
+      "passed": 8,
+      "preserved": 8,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/reversed": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 3,
+      "missed": 4,
+      "n": 18,
+      "passed": 15,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/sides": {
+      "authority_or_source_error": 0,
+      "expected": 20,
+      "incomplete": 1,
+      "missed": 1,
+      "n": 10,
+      "passed": 9,
+      "preserved": 10,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    },
+    "fresh/before/single": {
+      "authority_or_source_error": 0,
+      "expected": 72,
+      "incomplete": 4,
+      "missed": 7,
+      "n": 18,
+      "passed": 14,
+      "preserved": 18,
+      "silent_empty": 0,
+      "unsafe_complete": 0,
+      "wrong_link": 0
+    }
+  }
+}
