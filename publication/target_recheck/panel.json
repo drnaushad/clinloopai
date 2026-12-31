@@ -1,0 +1,6722 @@
+[
+  {
+    "id": "reversed-0-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\nLesion A: Left pneumothorax, 3 mm.\nLesion F: Acute left pulmonary embolism.\nLesion K: Left parietal acute subdural hematoma, 5 mm.\nLesion P: Right apical pneumothorax, 6 mm.\nImpression)\nLesion P: Right apical pneumothorax, 6 mm.\nLesion K: Left parietal acute subdural hematoma, 5 mm.\nLesion F: Acute left pulmonary embolism.\nLesion A: Left pneumothorax, 3 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-0-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\nLesion 101: Acute left pulmonary embolism.\nLesion 102: Left parietal acute subdural hematoma, 5 mm.\nLesion 103: Right apical pneumothorax, 6 mm.\nLesion 104: Left pneumothorax, 3 mm.\nImpression)\nLesion 102: Left parietal acute subdural hematoma, 5 mm.\nLesion 103: Right apical pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-0-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\nLesion A: Left parietal acute subdural hematoma, 5 mm.\nLesion F: Right apical pneumothorax, 6 mm.\nLesion K: Left pneumothorax, 3 mm.\nLesion P: Acute left pulmonary embolism.\nImpression)\nLesion A: Left parietal acute subdural hematoma, 5 mm.\nLesion P: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-0-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\nLesion 101: Right apical pneumothorax, 6 mm.\nLesion 102: Left pneumothorax, 3 mm.\nLesion 103: Acute left pulmonary embolism.\nLesion 104: Left parietal acute subdural hematoma, 5 mm.\nImpression)\nLesion 103: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-0-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\nLesion A: Left pneumothorax, 3 mm.\nLesion F: Acute left pulmonary embolism.\nLesion K: Left parietal acute subdural hematoma, 5 mm.\nLesion P: Right apical pneumothorax, 6 mm.\nImpression)\n  Lesion K: Left parietal acute subdural hematoma, 5 mm.\n  Lesion A: Left pneumothorax, 3 mm.\n  Lesion P: Right apical pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-0-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\nLesion A: Left pneumothorax, 3 mm.\nLesion F: Acute left pulmonary embolism.\nLesion K: Left parietal acute subdural hematoma, 5 mm.\nLesion P: Right apical pneumothorax, 6 mm.\nImpression)\nLesion A: Left pneumothorax, 3 cm.\nLesion F: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-0-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion A: Left pneumothorax, 3 mm.\nLesion F: Acute left pulmonary embolism.\nLesion K: Left parietal acute subdural hematoma, 5 mm.\nLesion P: Right apical pneumothorax, 6 mm.\nNew examination\nImpression)\nLesion K: Left parietal acute subdural hematoma, 5 mm.\nLesion A: Left pneumothorax, 3 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-0-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 6 mm.\nLeft pneumothorax, 3 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-0-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\n병변 A: 좌측 기흉 3 mm.\n병변 F: 좌측 급성 폐색전증.\n병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 P: 우측 폐첨부 기흉 6 mm.\n판독：\n병변 P: 우측 폐첨부 기흉 6 mm.\n병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 F: 좌측 급성 폐색전증.\n병변 A: 좌측 기흉 3 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-0-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\n병변 101: 좌측 급성 폐색전증.\n병변 102: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 103: 우측 폐첨부 기흉 6 mm.\n병변 104: 좌측 기흉 3 mm.\n판독：\n병변 102: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 103: 우측 폐첨부 기흉 6 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-0-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\n병변 A: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 F: 우측 폐첨부 기흉 6 mm.\n병변 K: 좌측 기흉 3 mm.\n병변 P: 좌측 급성 폐색전증.\n판독：\n병변 A: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 P: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-0-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\n병변 101: 우측 폐첨부 기흉 6 mm.\n병변 102: 좌측 기흉 3 mm.\n병변 103: 좌측 급성 폐색전증.\n병변 104: 좌측 두정엽 급성 경막하출혈 5 mm.\n판독：\n병변 103: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-0-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\n병변 A: 좌측 기흉 3 mm.\n병변 F: 좌측 급성 폐색전증.\n병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 P: 우측 폐첨부 기흉 6 mm.\n판독：\n  병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n  병변 A: 좌측 기흉 3 mm.\n  병변 P: 우측 폐첨부 기흉 6 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-0-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\n병변 A: 좌측 기흉 3 mm.\n병변 F: 좌측 급성 폐색전증.\n병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 P: 우측 폐첨부 기흉 6 mm.\n판독：\n병변 A: 좌측 기흉 3 cm.\n병변 F: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-0-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\n병변 A: 좌측 기흉 3 mm.\n병변 F: 좌측 급성 폐색전증.\n병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 P: 우측 폐첨부 기흉 6 mm.\n새 검사\n판독：\n병변 K: 좌측 두정엽 급성 경막하출혈 5 mm.\n병변 A: 좌측 기흉 3 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-0-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 6 mm.\n좌측 기흉 3 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-1-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 105: Acute left pulmonary embolism.\r\nLesion 106: Left pneumothorax, 4 mm.\r\nLesion 107: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 108: Right apical pneumothorax, 7 mm.\r\nImpression)\r\nLesion 108: Right apical pneumothorax, 7 mm.\r\nLesion 107: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 106: Left pneumothorax, 4 mm.\r\nLesion 105: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-1-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion B: Left pneumothorax, 4 mm.\r\nLesion G: Left parietal acute subdural hematoma, 6 mm.\r\nLesion L: Right apical pneumothorax, 7 mm.\r\nLesion Q: Acute left pulmonary embolism.\r\nImpression)\r\nLesion G: Left parietal acute subdural hematoma, 6 mm.\r\nLesion L: Right apical pneumothorax, 7 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-1-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 105: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 106: Right apical pneumothorax, 7 mm.\r\nLesion 107: Acute left pulmonary embolism.\r\nLesion 108: Left pneumothorax, 4 mm.\r\nImpression)\r\nLesion 105: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 108: Left pneumothorax, 4 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-1-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion B: Right apical pneumothorax, 7 mm.\r\nLesion G: Acute left pulmonary embolism.\r\nLesion L: Left pneumothorax, 4 mm.\r\nLesion Q: Left parietal acute subdural hematoma, 6 mm.\r\nImpression)\r\nLesion L: Left pneumothorax, 4 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-1-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 105: Acute left pulmonary embolism.\r\nLesion 106: Left pneumothorax, 4 mm.\r\nLesion 107: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 108: Right apical pneumothorax, 7 mm.\r\nImpression)\r\n  Lesion 107: Left parietal acute subdural hematoma, 6 mm.\r\n  Lesion 105: Acute left pulmonary embolism.\r\n  Lesion 108: Right apical pneumothorax, 7 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-1-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 105: Acute left pulmonary embolism.\r\nLesion 106: Left pneumothorax, 4 mm.\r\nLesion 107: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 108: Right apical pneumothorax, 7 mm.\r\nImpression)\r\nLesion 105: Acute right pulmonary embolism.\r\nLesion 106: Left pneumothorax, 4 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-1-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 105: Acute left pulmonary embolism.\r\nLesion 106: Left pneumothorax, 4 mm.\r\nLesion 107: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 108: Right apical pneumothorax, 7 mm.\r\nNew examination\r\nImpression)\r\nLesion 107: Left parietal acute subdural hematoma, 6 mm.\r\nLesion 105: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-1-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 7 mm.\r\nLeft pneumothorax, 4 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-1-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 105: 좌측 급성 폐색전증.\r\n병변 106: 좌측 기흉 4 mm.\r\n병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 108: 우측 폐첨부 기흉 7 mm.\r\n판독：\r\n병변 108: 우측 폐첨부 기흉 7 mm.\r\n병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 106: 좌측 기흉 4 mm.\r\n병변 105: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-1-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 B: 좌측 기흉 4 mm.\r\n병변 G: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 L: 우측 폐첨부 기흉 7 mm.\r\n병변 Q: 좌측 급성 폐색전증.\r\n판독：\r\n병변 G: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 L: 우측 폐첨부 기흉 7 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-1-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 105: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 106: 우측 폐첨부 기흉 7 mm.\r\n병변 107: 좌측 급성 폐색전증.\r\n병변 108: 좌측 기흉 4 mm.\r\n판독：\r\n병변 105: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 108: 좌측 기흉 4 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-1-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 B: 우측 폐첨부 기흉 7 mm.\r\n병변 G: 좌측 급성 폐색전증.\r\n병변 L: 좌측 기흉 4 mm.\r\n병변 Q: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n판독：\r\n병변 L: 좌측 기흉 4 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-1-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 105: 좌측 급성 폐색전증.\r\n병변 106: 좌측 기흉 4 mm.\r\n병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 108: 우측 폐첨부 기흉 7 mm.\r\n판독：\r\n  병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n  병변 105: 좌측 급성 폐색전증.\r\n  병변 108: 우측 폐첨부 기흉 7 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-1-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 105: 좌측 급성 폐색전증.\r\n병변 106: 좌측 기흉 4 mm.\r\n병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 108: 우측 폐첨부 기흉 7 mm.\r\n판독：\r\n병변 105: 우측 급성 폐색전증.\r\n병변 106: 좌측 기흉 4 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-1-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 105: 좌측 급성 폐색전증.\r\n병변 106: 좌측 기흉 4 mm.\r\n병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 108: 우측 폐첨부 기흉 7 mm.\r\n새 검사\r\n판독：\r\n병변 107: 좌측 두정엽 급성 경막하출혈 6 mm.\r\n병변 105: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-1-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 7 mm.\r\n좌측 기흉 4 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-2-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion C: Left parietal acute subdural hematoma, 7 mm.\r\nLesion H: Right apical pneumothorax, 8 mm.\r\nLesion M: Left pneumothorax, 5 mm.\r\nLesion R: Acute left pulmonary embolism.\r\nImpression)\r\nLesion R: Acute left pulmonary embolism.\r\nLesion M: Left pneumothorax, 5 mm.\r\nLesion H: Right apical pneumothorax, 8 mm.\r\nLesion C: Left parietal acute subdural hematoma, 7 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-2-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 109: Right apical pneumothorax, 8 mm.\r\nLesion 110: Left pneumothorax, 5 mm.\r\nLesion 111: Acute left pulmonary embolism.\r\nLesion 112: Left parietal acute subdural hematoma, 7 mm.\r\nImpression)\r\nLesion 110: Left pneumothorax, 5 mm.\r\nLesion 111: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-2-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion C: Left pneumothorax, 5 mm.\r\nLesion H: Acute left pulmonary embolism.\r\nLesion M: Left parietal acute subdural hematoma, 7 mm.\r\nLesion R: Right apical pneumothorax, 8 mm.\r\nImpression)\r\nLesion C: Left pneumothorax, 5 mm.\r\nLesion R: Right apical pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-2-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 109: Acute left pulmonary embolism.\r\nLesion 110: Left parietal acute subdural hematoma, 7 mm.\r\nLesion 111: Right apical pneumothorax, 8 mm.\r\nLesion 112: Left pneumothorax, 5 mm.\r\nImpression)\r\nLesion 111: Right apical pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-2-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion C: Left parietal acute subdural hematoma, 7 mm.\r\nLesion H: Right apical pneumothorax, 8 mm.\r\nLesion M: Left pneumothorax, 5 mm.\r\nLesion R: Acute left pulmonary embolism.\r\nImpression)\r\n  Lesion M: Left pneumothorax, 5 mm.\r\n  Lesion C: Left parietal acute subdural hematoma, 7 mm.\r\n  Lesion R: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-2-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion C: Left parietal acute subdural hematoma, 7 mm.\r\nLesion H: Right apical pneumothorax, 8 mm.\r\nLesion M: Left pneumothorax, 5 mm.\r\nLesion R: Acute left pulmonary embolism.\r\nImpression)\r\nLesion C: Left parietal acute subdural hematoma, 7 cm.\r\nLesion H: Right apical pneumothorax, 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-2-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion C: Left parietal acute subdural hematoma, 7 mm.\r\nLesion H: Right apical pneumothorax, 8 mm.\r\nLesion M: Left pneumothorax, 5 mm.\r\nLesion R: Acute left pulmonary embolism.\r\nNew examination\r\nImpression)\r\nLesion M: Left pneumothorax, 5 mm.\r\nLesion C: Left parietal acute subdural hematoma, 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-2-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 8 mm.\r\nLeft pneumothorax, 5 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-2-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n병변 H: 우측 폐첨부 기흉 8 mm.\r\n병변 M: 좌측 기흉 5 mm.\r\n병변 R: 좌측 급성 폐색전증.\r\n판독：\r\n병변 R: 좌측 급성 폐색전증.\r\n병변 M: 좌측 기흉 5 mm.\r\n병변 H: 우측 폐첨부 기흉 8 mm.\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-2-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 109: 우측 폐첨부 기흉 8 mm.\r\n병변 110: 좌측 기흉 5 mm.\r\n병변 111: 좌측 급성 폐색전증.\r\n병변 112: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n판독：\r\n병변 110: 좌측 기흉 5 mm.\r\n병변 111: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-2-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 C: 좌측 기흉 5 mm.\r\n병변 H: 좌측 급성 폐색전증.\r\n병변 M: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n병변 R: 우측 폐첨부 기흉 8 mm.\r\n판독：\r\n병변 C: 좌측 기흉 5 mm.\r\n병변 R: 우측 폐첨부 기흉 8 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-2-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 109: 좌측 급성 폐색전증.\r\n병변 110: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n병변 111: 우측 폐첨부 기흉 8 mm.\r\n병변 112: 좌측 기흉 5 mm.\r\n판독：\r\n병변 111: 우측 폐첨부 기흉 8 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-2-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n병변 H: 우측 폐첨부 기흉 8 mm.\r\n병변 M: 좌측 기흉 5 mm.\r\n병변 R: 좌측 급성 폐색전증.\r\n판독：\r\n  병변 M: 좌측 기흉 5 mm.\r\n  병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n  병변 R: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-2-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n병변 H: 우측 폐첨부 기흉 8 mm.\r\n병변 M: 좌측 기흉 5 mm.\r\n병변 R: 좌측 급성 폐색전증.\r\n판독：\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 cm.\r\n병변 H: 우측 폐첨부 기흉 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-2-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.\r\n병변 H: 우측 폐첨부 기흉 8 mm.\r\n병변 M: 좌측 기흉 5 mm.\r\n병변 R: 좌측 급성 폐색전증.\r\n새 검사\r\n판독：\r\n병변 M: 좌측 기흉 5 mm.\r\n병변 C: 좌측 두정엽 급성 경막하출혈 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-2-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 8 mm.\r\n좌측 기흉 5 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-3-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\nLesion 113: Left parietal acute subdural hematoma, 8 mm.\nLesion 114: Right apical pneumothorax, 9 mm.\nLesion 115: Acute left pulmonary embolism.\nLesion 116: Left pneumothorax, 6 mm.\nImpression)\nLesion 116: Left pneumothorax, 6 mm.\nLesion 115: Acute left pulmonary embolism.\nLesion 114: Right apical pneumothorax, 9 mm.\nLesion 113: Left parietal acute subdural hematoma, 8 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-3-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\nLesion D: Right apical pneumothorax, 9 mm.\nLesion I: Acute left pulmonary embolism.\nLesion N: Left pneumothorax, 6 mm.\nLesion S: Left parietal acute subdural hematoma, 8 mm.\nImpression)\nLesion I: Acute left pulmonary embolism.\nLesion N: Left pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-3-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\nLesion 113: Acute left pulmonary embolism.\nLesion 114: Left pneumothorax, 6 mm.\nLesion 115: Left parietal acute subdural hematoma, 8 mm.\nLesion 116: Right apical pneumothorax, 9 mm.\nImpression)\nLesion 113: Acute left pulmonary embolism.\nLesion 116: Right apical pneumothorax, 9 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-3-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\nLesion D: Left pneumothorax, 6 mm.\nLesion I: Left parietal acute subdural hematoma, 8 mm.\nLesion N: Right apical pneumothorax, 9 mm.\nLesion S: Acute left pulmonary embolism.\nImpression)\nLesion N: Right apical pneumothorax, 9 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-3-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\nLesion 113: Left parietal acute subdural hematoma, 8 mm.\nLesion 114: Right apical pneumothorax, 9 mm.\nLesion 115: Acute left pulmonary embolism.\nLesion 116: Left pneumothorax, 6 mm.\nImpression)\n  Lesion 115: Acute left pulmonary embolism.\n  Lesion 113: Left parietal acute subdural hematoma, 8 mm.\n  Lesion 116: Left pneumothorax, 6 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-3-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\nLesion 113: Left parietal acute subdural hematoma, 8 mm.\nLesion 114: Right apical pneumothorax, 9 mm.\nLesion 115: Acute left pulmonary embolism.\nLesion 116: Left pneumothorax, 6 mm.\nImpression)\nLesion 113: Left parietal acute subdural hematoma, 8 cm.\nLesion 114: Right apical pneumothorax, 9 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-3-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion 113: Left parietal acute subdural hematoma, 8 mm.\nLesion 114: Right apical pneumothorax, 9 mm.\nLesion 115: Acute left pulmonary embolism.\nLesion 116: Left pneumothorax, 6 mm.\nNew examination\nImpression)\nLesion 115: Acute left pulmonary embolism.\nLesion 113: Left parietal acute subdural hematoma, 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-3-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 9 mm.\nLeft pneumothorax, 6 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-3-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\n병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.\n병변 114: 우측 폐첨부 기흉 9 mm.\n병변 115: 좌측 급성 폐색전증.\n병변 116: 좌측 기흉 6 mm.\n판독：\n병변 116: 좌측 기흉 6 mm.\n병변 115: 좌측 급성 폐색전증.\n병변 114: 우측 폐첨부 기흉 9 mm.\n병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-3-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\n병변 D: 우측 폐첨부 기흉 9 mm.\n병변 I: 좌측 급성 폐색전증.\n병변 N: 좌측 기흉 6 mm.\n병변 S: 좌측 두정엽 급성 경막하출혈 8 mm.\n판독：\n병변 I: 좌측 급성 폐색전증.\n병변 N: 좌측 기흉 6 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-3-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\n병변 113: 좌측 급성 폐색전증.\n병변 114: 좌측 기흉 6 mm.\n병변 115: 좌측 두정엽 급성 경막하출혈 8 mm.\n병변 116: 우측 폐첨부 기흉 9 mm.\n판독：\n병변 113: 좌측 급성 폐색전증.\n병변 116: 우측 폐첨부 기흉 9 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-3-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\n병변 D: 좌측 기흉 6 mm.\n병변 I: 좌측 두정엽 급성 경막하출혈 8 mm.\n병변 N: 우측 폐첨부 기흉 9 mm.\n병변 S: 좌측 급성 폐색전증.\n판독：\n병변 N: 우측 폐첨부 기흉 9 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-3-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\n병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.\n병변 114: 우측 폐첨부 기흉 9 mm.\n병변 115: 좌측 급성 폐색전증.\n병변 116: 좌측 기흉 6 mm.\n판독：\n  병변 115: 좌측 급성 폐색전증.\n  병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.\n  병변 116: 좌측 기흉 6 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-3-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\n병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.\n병변 114: 우측 폐첨부 기흉 9 mm.\n병변 115: 좌측 급성 폐색전증.\n병변 116: 좌측 기흉 6 mm.\n판독：\n병변 113: 좌측 두정엽 급성 경막하출혈 8 cm.\n병변 114: 우측 폐첨부 기흉 9 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-3-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\n병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.\n병변 114: 우측 폐첨부 기흉 9 mm.\n병변 115: 좌측 급성 폐색전증.\n병변 116: 좌측 기흉 6 mm.\n새 검사\n판독：\n병변 115: 좌측 급성 폐색전증.\n병변 113: 좌측 두정엽 급성 경막하출혈 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-3-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 9 mm.\n좌측 기흉 6 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-4-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion E: Left pneumothorax, 7 mm.\r\nLesion J: Acute left pulmonary embolism.\r\nLesion O: Left parietal acute subdural hematoma, 9 mm.\r\nLesion T: Right apical pneumothorax, 10 mm.\r\nImpression)\r\nLesion T: Right apical pneumothorax, 10 mm.\r\nLesion O: Left parietal acute subdural hematoma, 9 mm.\r\nLesion J: Acute left pulmonary embolism.\r\nLesion E: Left pneumothorax, 7 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-4-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 117: Acute left pulmonary embolism.\r\nLesion 118: Left parietal acute subdural hematoma, 9 mm.\r\nLesion 119: Right apical pneumothorax, 10 mm.\r\nLesion 120: Left pneumothorax, 7 mm.\r\nImpression)\r\nLesion 118: Left parietal acute subdural hematoma, 9 mm.\r\nLesion 119: Right apical pneumothorax, 10 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-4-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion E: Left parietal acute subdural hematoma, 9 mm.\r\nLesion J: Right apical pneumothorax, 10 mm.\r\nLesion O: Left pneumothorax, 7 mm.\r\nLesion T: Acute left pulmonary embolism.\r\nImpression)\r\nLesion E: Left parietal acute subdural hematoma, 9 mm.\r\nLesion T: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-4-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 117: Right apical pneumothorax, 10 mm.\r\nLesion 118: Left pneumothorax, 7 mm.\r\nLesion 119: Acute left pulmonary embolism.\r\nLesion 120: Left parietal acute subdural hematoma, 9 mm.\r\nImpression)\r\nLesion 119: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-4-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion E: Left pneumothorax, 7 mm.\r\nLesion J: Acute left pulmonary embolism.\r\nLesion O: Left parietal acute subdural hematoma, 9 mm.\r\nLesion T: Right apical pneumothorax, 10 mm.\r\nImpression)\r\n  Lesion O: Left parietal acute subdural hematoma, 9 mm.\r\n  Lesion E: Left pneumothorax, 7 mm.\r\n  Lesion T: Right apical pneumothorax, 10 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-4-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion E: Left pneumothorax, 7 mm.\r\nLesion J: Acute left pulmonary embolism.\r\nLesion O: Left parietal acute subdural hematoma, 9 mm.\r\nLesion T: Right apical pneumothorax, 10 mm.\r\nImpression)\r\nLesion E: Left pneumothorax, 7 cm.\r\nLesion J: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-4-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion E: Left pneumothorax, 7 mm.\r\nLesion J: Acute left pulmonary embolism.\r\nLesion O: Left parietal acute subdural hematoma, 9 mm.\r\nLesion T: Right apical pneumothorax, 10 mm.\r\nNew examination\r\nImpression)\r\nLesion O: Left parietal acute subdural hematoma, 9 mm.\r\nLesion E: Left pneumothorax, 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-4-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 10 mm.\r\nLeft pneumothorax, 7 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-4-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 E: 좌측 기흉 7 mm.\r\n병변 J: 좌측 급성 폐색전증.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 T: 우측 폐첨부 기흉 10 mm.\r\n판독：\r\n병변 T: 우측 폐첨부 기흉 10 mm.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 J: 좌측 급성 폐색전증.\r\n병변 E: 좌측 기흉 7 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-4-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 117: 좌측 급성 폐색전증.\r\n병변 118: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 119: 우측 폐첨부 기흉 10 mm.\r\n병변 120: 좌측 기흉 7 mm.\r\n판독：\r\n병변 118: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 119: 우측 폐첨부 기흉 10 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-4-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 E: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 J: 우측 폐첨부 기흉 10 mm.\r\n병변 O: 좌측 기흉 7 mm.\r\n병변 T: 좌측 급성 폐색전증.\r\n판독：\r\n병변 E: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 T: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-4-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 117: 우측 폐첨부 기흉 10 mm.\r\n병변 118: 좌측 기흉 7 mm.\r\n병변 119: 좌측 급성 폐색전증.\r\n병변 120: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n판독：\r\n병변 119: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-4-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 E: 좌측 기흉 7 mm.\r\n병변 J: 좌측 급성 폐색전증.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 T: 우측 폐첨부 기흉 10 mm.\r\n판독：\r\n  병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n  병변 E: 좌측 기흉 7 mm.\r\n  병변 T: 우측 폐첨부 기흉 10 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-4-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 E: 좌측 기흉 7 mm.\r\n병변 J: 좌측 급성 폐색전증.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 T: 우측 폐첨부 기흉 10 mm.\r\n판독：\r\n병변 E: 좌측 기흉 7 cm.\r\n병변 J: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-4-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 E: 좌측 기흉 7 mm.\r\n병변 J: 좌측 급성 폐색전증.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 T: 우측 폐첨부 기흉 10 mm.\r\n새 검사\r\n판독：\r\n병변 O: 좌측 두정엽 급성 경막하출혈 9 mm.\r\n병변 E: 좌측 기흉 7 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-4-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 10 mm.\r\n좌측 기흉 7 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-5-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 121: Acute left pulmonary embolism.\r\nLesion 122: Left pneumothorax, 8 mm.\r\nLesion 123: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 124: Right apical pneumothorax, 11 mm.\r\nImpression)\r\nLesion 124: Right apical pneumothorax, 11 mm.\r\nLesion 123: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 122: Left pneumothorax, 8 mm.\r\nLesion 121: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-5-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion F: Left pneumothorax, 8 mm.\r\nLesion K: Left parietal acute subdural hematoma, 10 mm.\r\nLesion P: Right apical pneumothorax, 11 mm.\r\nLesion U: Acute left pulmonary embolism.\r\nImpression)\r\nLesion K: Left parietal acute subdural hematoma, 10 mm.\r\nLesion P: Right apical pneumothorax, 11 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-5-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 121: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 122: Right apical pneumothorax, 11 mm.\r\nLesion 123: Acute left pulmonary embolism.\r\nLesion 124: Left pneumothorax, 8 mm.\r\nImpression)\r\nLesion 121: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 124: Left pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-5-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion F: Right apical pneumothorax, 11 mm.\r\nLesion K: Acute left pulmonary embolism.\r\nLesion P: Left pneumothorax, 8 mm.\r\nLesion U: Left parietal acute subdural hematoma, 10 mm.\r\nImpression)\r\nLesion P: Left pneumothorax, 8 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-5-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 121: Acute left pulmonary embolism.\r\nLesion 122: Left pneumothorax, 8 mm.\r\nLesion 123: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 124: Right apical pneumothorax, 11 mm.\r\nImpression)\r\n  Lesion 123: Left parietal acute subdural hematoma, 10 mm.\r\n  Lesion 121: Acute left pulmonary embolism.\r\n  Lesion 124: Right apical pneumothorax, 11 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-5-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 121: Acute left pulmonary embolism.\r\nLesion 122: Left pneumothorax, 8 mm.\r\nLesion 123: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 124: Right apical pneumothorax, 11 mm.\r\nImpression)\r\nLesion 121: Acute right pulmonary embolism.\r\nLesion 122: Left pneumothorax, 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-5-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 121: Acute left pulmonary embolism.\r\nLesion 122: Left pneumothorax, 8 mm.\r\nLesion 123: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 124: Right apical pneumothorax, 11 mm.\r\nNew examination\r\nImpression)\r\nLesion 123: Left parietal acute subdural hematoma, 10 mm.\r\nLesion 121: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-5-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 11 mm.\r\nLeft pneumothorax, 8 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-5-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 121: 좌측 급성 폐색전증.\r\n병변 122: 좌측 기흉 8 mm.\r\n병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 124: 우측 폐첨부 기흉 11 mm.\r\n판독：\r\n병변 124: 우측 폐첨부 기흉 11 mm.\r\n병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 122: 좌측 기흉 8 mm.\r\n병변 121: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-5-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 F: 좌측 기흉 8 mm.\r\n병변 K: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 P: 우측 폐첨부 기흉 11 mm.\r\n병변 U: 좌측 급성 폐색전증.\r\n판독：\r\n병변 K: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 P: 우측 폐첨부 기흉 11 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-5-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 121: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 122: 우측 폐첨부 기흉 11 mm.\r\n병변 123: 좌측 급성 폐색전증.\r\n병변 124: 좌측 기흉 8 mm.\r\n판독：\r\n병변 121: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 124: 좌측 기흉 8 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-5-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 F: 우측 폐첨부 기흉 11 mm.\r\n병변 K: 좌측 급성 폐색전증.\r\n병변 P: 좌측 기흉 8 mm.\r\n병변 U: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n판독：\r\n병변 P: 좌측 기흉 8 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-5-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 121: 좌측 급성 폐색전증.\r\n병변 122: 좌측 기흉 8 mm.\r\n병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 124: 우측 폐첨부 기흉 11 mm.\r\n판독：\r\n  병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n  병변 121: 좌측 급성 폐색전증.\r\n  병변 124: 우측 폐첨부 기흉 11 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-5-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 121: 좌측 급성 폐색전증.\r\n병변 122: 좌측 기흉 8 mm.\r\n병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 124: 우측 폐첨부 기흉 11 mm.\r\n판독：\r\n병변 121: 우측 급성 폐색전증.\r\n병변 122: 좌측 기흉 8 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-5-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 121: 좌측 급성 폐색전증.\r\n병변 122: 좌측 기흉 8 mm.\r\n병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 124: 우측 폐첨부 기흉 11 mm.\r\n새 검사\r\n판독：\r\n병변 123: 좌측 두정엽 급성 경막하출혈 10 mm.\r\n병변 121: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-5-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 11 mm.\r\n좌측 기흉 8 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-6-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left parietal acute subdural hematoma, 11 mm.\nLesion L: Right apical pneumothorax, 12 mm.\nLesion Q: Left pneumothorax, 9 mm.\nLesion V: Acute left pulmonary embolism.\nImpression)\nLesion V: Acute left pulmonary embolism.\nLesion Q: Left pneumothorax, 9 mm.\nLesion L: Right apical pneumothorax, 12 mm.\nLesion G: Left parietal acute subdural hematoma, 11 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-6-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\nLesion 125: Right apical pneumothorax, 12 mm.\nLesion 126: Left pneumothorax, 9 mm.\nLesion 127: Acute left pulmonary embolism.\nLesion 128: Left parietal acute subdural hematoma, 11 mm.\nImpression)\nLesion 126: Left pneumothorax, 9 mm.\nLesion 127: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-6-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left pneumothorax, 9 mm.\nLesion L: Acute left pulmonary embolism.\nLesion Q: Left parietal acute subdural hematoma, 11 mm.\nLesion V: Right apical pneumothorax, 12 mm.\nImpression)\nLesion G: Left pneumothorax, 9 mm.\nLesion V: Right apical pneumothorax, 12 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-6-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\nLesion 125: Acute left pulmonary embolism.\nLesion 126: Left parietal acute subdural hematoma, 11 mm.\nLesion 127: Right apical pneumothorax, 12 mm.\nLesion 128: Left pneumothorax, 9 mm.\nImpression)\nLesion 127: Right apical pneumothorax, 12 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-6-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left parietal acute subdural hematoma, 11 mm.\nLesion L: Right apical pneumothorax, 12 mm.\nLesion Q: Left pneumothorax, 9 mm.\nLesion V: Acute left pulmonary embolism.\nImpression)\n  Lesion Q: Left pneumothorax, 9 mm.\n  Lesion G: Left parietal acute subdural hematoma, 11 mm.\n  Lesion V: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-6-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left parietal acute subdural hematoma, 11 mm.\nLesion L: Right apical pneumothorax, 12 mm.\nLesion Q: Left pneumothorax, 9 mm.\nLesion V: Acute left pulmonary embolism.\nImpression)\nLesion G: Left parietal acute subdural hematoma, 11 cm.\nLesion L: Right apical pneumothorax, 12 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-6-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion G: Left parietal acute subdural hematoma, 11 mm.\nLesion L: Right apical pneumothorax, 12 mm.\nLesion Q: Left pneumothorax, 9 mm.\nLesion V: Acute left pulmonary embolism.\nNew examination\nImpression)\nLesion Q: Left pneumothorax, 9 mm.\nLesion G: Left parietal acute subdural hematoma, 11 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-6-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 12 mm.\nLeft pneumothorax, 9 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-6-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\n병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.\n병변 L: 우측 폐첨부 기흉 12 mm.\n병변 Q: 좌측 기흉 9 mm.\n병변 V: 좌측 급성 폐색전증.\n판독：\n병변 V: 좌측 급성 폐색전증.\n병변 Q: 좌측 기흉 9 mm.\n병변 L: 우측 폐첨부 기흉 12 mm.\n병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-6-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\n병변 125: 우측 폐첨부 기흉 12 mm.\n병변 126: 좌측 기흉 9 mm.\n병변 127: 좌측 급성 폐색전증.\n병변 128: 좌측 두정엽 급성 경막하출혈 11 mm.\n판독：\n병변 126: 좌측 기흉 9 mm.\n병변 127: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-6-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\n병변 G: 좌측 기흉 9 mm.\n병변 L: 좌측 급성 폐색전증.\n병변 Q: 좌측 두정엽 급성 경막하출혈 11 mm.\n병변 V: 우측 폐첨부 기흉 12 mm.\n판독：\n병변 G: 좌측 기흉 9 mm.\n병변 V: 우측 폐첨부 기흉 12 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-6-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\n병변 125: 좌측 급성 폐색전증.\n병변 126: 좌측 두정엽 급성 경막하출혈 11 mm.\n병변 127: 우측 폐첨부 기흉 12 mm.\n병변 128: 좌측 기흉 9 mm.\n판독：\n병변 127: 우측 폐첨부 기흉 12 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-6-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\n병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.\n병변 L: 우측 폐첨부 기흉 12 mm.\n병변 Q: 좌측 기흉 9 mm.\n병변 V: 좌측 급성 폐색전증.\n판독：\n  병변 Q: 좌측 기흉 9 mm.\n  병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.\n  병변 V: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-6-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\n병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.\n병변 L: 우측 폐첨부 기흉 12 mm.\n병변 Q: 좌측 기흉 9 mm.\n병변 V: 좌측 급성 폐색전증.\n판독：\n병변 G: 좌측 두정엽 급성 경막하출혈 11 cm.\n병변 L: 우측 폐첨부 기흉 12 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-6-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\n병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.\n병변 L: 우측 폐첨부 기흉 12 mm.\n병변 Q: 좌측 기흉 9 mm.\n병변 V: 좌측 급성 폐색전증.\n새 검사\n판독：\n병변 Q: 좌측 기흉 9 mm.\n병변 G: 좌측 두정엽 급성 경막하출혈 11 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-6-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 12 mm.\n좌측 기흉 9 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-7-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 129: Left parietal acute subdural hematoma, 12 mm.\r\nLesion 130: Right apical pneumothorax, 13 mm.\r\nLesion 131: Acute left pulmonary embolism.\r\nLesion 132: Left pneumothorax, 10 mm.\r\nImpression)\r\nLesion 132: Left pneumothorax, 10 mm.\r\nLesion 131: Acute left pulmonary embolism.\r\nLesion 130: Right apical pneumothorax, 13 mm.\r\nLesion 129: Left parietal acute subdural hematoma, 12 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-7-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion H: Right apical pneumothorax, 13 mm.\r\nLesion M: Acute left pulmonary embolism.\r\nLesion R: Left pneumothorax, 10 mm.\r\nLesion W: Left parietal acute subdural hematoma, 12 mm.\r\nImpression)\r\nLesion M: Acute left pulmonary embolism.\r\nLesion R: Left pneumothorax, 10 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-7-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 129: Acute left pulmonary embolism.\r\nLesion 130: Left pneumothorax, 10 mm.\r\nLesion 131: Left parietal acute subdural hematoma, 12 mm.\r\nLesion 132: Right apical pneumothorax, 13 mm.\r\nImpression)\r\nLesion 129: Acute left pulmonary embolism.\r\nLesion 132: Right apical pneumothorax, 13 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-7-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion H: Left pneumothorax, 10 mm.\r\nLesion M: Left parietal acute subdural hematoma, 12 mm.\r\nLesion R: Right apical pneumothorax, 13 mm.\r\nLesion W: Acute left pulmonary embolism.\r\nImpression)\r\nLesion R: Right apical pneumothorax, 13 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-7-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 129: Left parietal acute subdural hematoma, 12 mm.\r\nLesion 130: Right apical pneumothorax, 13 mm.\r\nLesion 131: Acute left pulmonary embolism.\r\nLesion 132: Left pneumothorax, 10 mm.\r\nImpression)\r\n  Lesion 131: Acute left pulmonary embolism.\r\n  Lesion 129: Left parietal acute subdural hematoma, 12 mm.\r\n  Lesion 132: Left pneumothorax, 10 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-7-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 129: Left parietal acute subdural hematoma, 12 mm.\r\nLesion 130: Right apical pneumothorax, 13 mm.\r\nLesion 131: Acute left pulmonary embolism.\r\nLesion 132: Left pneumothorax, 10 mm.\r\nImpression)\r\nLesion 129: Left parietal acute subdural hematoma, 12 cm.\r\nLesion 130: Right apical pneumothorax, 13 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-7-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 129: Left parietal acute subdural hematoma, 12 mm.\r\nLesion 130: Right apical pneumothorax, 13 mm.\r\nLesion 131: Acute left pulmonary embolism.\r\nLesion 132: Left pneumothorax, 10 mm.\r\nNew examination\r\nImpression)\r\nLesion 131: Acute left pulmonary embolism.\r\nLesion 129: Left parietal acute subdural hematoma, 12 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-7-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 13 mm.\r\nLeft pneumothorax, 10 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-7-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n병변 130: 우측 폐첨부 기흉 13 mm.\r\n병변 131: 좌측 급성 폐색전증.\r\n병변 132: 좌측 기흉 10 mm.\r\n판독：\r\n병변 132: 좌측 기흉 10 mm.\r\n병변 131: 좌측 급성 폐색전증.\r\n병변 130: 우측 폐첨부 기흉 13 mm.\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-7-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 H: 우측 폐첨부 기흉 13 mm.\r\n병변 M: 좌측 급성 폐색전증.\r\n병변 R: 좌측 기흉 10 mm.\r\n병변 W: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n판독：\r\n병변 M: 좌측 급성 폐색전증.\r\n병변 R: 좌측 기흉 10 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-7-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 129: 좌측 급성 폐색전증.\r\n병변 130: 좌측 기흉 10 mm.\r\n병변 131: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n병변 132: 우측 폐첨부 기흉 13 mm.\r\n판독：\r\n병변 129: 좌측 급성 폐색전증.\r\n병변 132: 우측 폐첨부 기흉 13 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-7-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 H: 좌측 기흉 10 mm.\r\n병변 M: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n병변 R: 우측 폐첨부 기흉 13 mm.\r\n병변 W: 좌측 급성 폐색전증.\r\n판독：\r\n병변 R: 우측 폐첨부 기흉 13 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-7-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n병변 130: 우측 폐첨부 기흉 13 mm.\r\n병변 131: 좌측 급성 폐색전증.\r\n병변 132: 좌측 기흉 10 mm.\r\n판독：\r\n  병변 131: 좌측 급성 폐색전증.\r\n  병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n  병변 132: 좌측 기흉 10 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-7-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n병변 130: 우측 폐첨부 기흉 13 mm.\r\n병변 131: 좌측 급성 폐색전증.\r\n병변 132: 좌측 기흉 10 mm.\r\n판독：\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 cm.\r\n병변 130: 우측 폐첨부 기흉 13 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-7-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.\r\n병변 130: 우측 폐첨부 기흉 13 mm.\r\n병변 131: 좌측 급성 폐색전증.\r\n병변 132: 좌측 기흉 10 mm.\r\n새 검사\r\n판독：\r\n병변 131: 좌측 급성 폐색전증.\r\n병변 129: 좌측 두정엽 급성 경막하출혈 12 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-7-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 13 mm.\r\n좌측 기흉 10 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-8-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion I: Left pneumothorax, 11 mm.\r\nLesion N: Acute left pulmonary embolism.\r\nLesion S: Left parietal acute subdural hematoma, 13 mm.\r\nLesion X: Right apical pneumothorax, 14 mm.\r\nImpression)\r\nLesion X: Right apical pneumothorax, 14 mm.\r\nLesion S: Left parietal acute subdural hematoma, 13 mm.\r\nLesion N: Acute left pulmonary embolism.\r\nLesion I: Left pneumothorax, 11 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-8-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 133: Acute left pulmonary embolism.\r\nLesion 134: Left parietal acute subdural hematoma, 13 mm.\r\nLesion 135: Right apical pneumothorax, 14 mm.\r\nLesion 136: Left pneumothorax, 11 mm.\r\nImpression)\r\nLesion 134: Left parietal acute subdural hematoma, 13 mm.\r\nLesion 135: Right apical pneumothorax, 14 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-8-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion I: Left parietal acute subdural hematoma, 13 mm.\r\nLesion N: Right apical pneumothorax, 14 mm.\r\nLesion S: Left pneumothorax, 11 mm.\r\nLesion X: Acute left pulmonary embolism.\r\nImpression)\r\nLesion I: Left parietal acute subdural hematoma, 13 mm.\r\nLesion X: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-8-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 133: Right apical pneumothorax, 14 mm.\r\nLesion 134: Left pneumothorax, 11 mm.\r\nLesion 135: Acute left pulmonary embolism.\r\nLesion 136: Left parietal acute subdural hematoma, 13 mm.\r\nImpression)\r\nLesion 135: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-8-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion I: Left pneumothorax, 11 mm.\r\nLesion N: Acute left pulmonary embolism.\r\nLesion S: Left parietal acute subdural hematoma, 13 mm.\r\nLesion X: Right apical pneumothorax, 14 mm.\r\nImpression)\r\n  Lesion S: Left parietal acute subdural hematoma, 13 mm.\r\n  Lesion I: Left pneumothorax, 11 mm.\r\n  Lesion X: Right apical pneumothorax, 14 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-8-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion I: Left pneumothorax, 11 mm.\r\nLesion N: Acute left pulmonary embolism.\r\nLesion S: Left parietal acute subdural hematoma, 13 mm.\r\nLesion X: Right apical pneumothorax, 14 mm.\r\nImpression)\r\nLesion I: Left pneumothorax, 11 cm.\r\nLesion N: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-8-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion I: Left pneumothorax, 11 mm.\r\nLesion N: Acute left pulmonary embolism.\r\nLesion S: Left parietal acute subdural hematoma, 13 mm.\r\nLesion X: Right apical pneumothorax, 14 mm.\r\nNew examination\r\nImpression)\r\nLesion S: Left parietal acute subdural hematoma, 13 mm.\r\nLesion I: Left pneumothorax, 11 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-8-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 14 mm.\r\nLeft pneumothorax, 11 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-8-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 I: 좌측 기흉 11 mm.\r\n병변 N: 좌측 급성 폐색전증.\r\n병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 X: 우측 폐첨부 기흉 14 mm.\r\n판독：\r\n병변 X: 우측 폐첨부 기흉 14 mm.\r\n병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 N: 좌측 급성 폐색전증.\r\n병변 I: 좌측 기흉 11 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-8-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 133: 좌측 급성 폐색전증.\r\n병변 134: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 135: 우측 폐첨부 기흉 14 mm.\r\n병변 136: 좌측 기흉 11 mm.\r\n판독：\r\n병변 134: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 135: 우측 폐첨부 기흉 14 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-8-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 I: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 N: 우측 폐첨부 기흉 14 mm.\r\n병변 S: 좌측 기흉 11 mm.\r\n병변 X: 좌측 급성 폐색전증.\r\n판독：\r\n병변 I: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 X: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-8-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 133: 우측 폐첨부 기흉 14 mm.\r\n병변 134: 좌측 기흉 11 mm.\r\n병변 135: 좌측 급성 폐색전증.\r\n병변 136: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n판독：\r\n병변 135: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-8-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 I: 좌측 기흉 11 mm.\r\n병변 N: 좌측 급성 폐색전증.\r\n병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 X: 우측 폐첨부 기흉 14 mm.\r\n판독：\r\n  병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n  병변 I: 좌측 기흉 11 mm.\r\n  병변 X: 우측 폐첨부 기흉 14 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-8-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 I: 좌측 기흉 11 mm.\r\n병변 N: 좌측 급성 폐색전증.\r\n병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 X: 우측 폐첨부 기흉 14 mm.\r\n판독：\r\n병변 I: 좌측 기흉 11 cm.\r\n병변 N: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-8-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 I: 좌측 기흉 11 mm.\r\n병변 N: 좌측 급성 폐색전증.\r\n병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 X: 우측 폐첨부 기흉 14 mm.\r\n새 검사\r\n판독：\r\n병변 S: 좌측 두정엽 급성 경막하출혈 13 mm.\r\n병변 I: 좌측 기흉 11 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-8-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 14 mm.\r\n좌측 기흉 11 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-9-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\nLesion 137: Acute left pulmonary embolism.\nLesion 138: Left pneumothorax, 12 mm.\nLesion 139: Left parietal acute subdural hematoma, 14 mm.\nLesion 140: Right apical pneumothorax, 15 mm.\nImpression)\nLesion 140: Right apical pneumothorax, 15 mm.\nLesion 139: Left parietal acute subdural hematoma, 14 mm.\nLesion 138: Left pneumothorax, 12 mm.\nLesion 137: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-9-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\nLesion J: Left pneumothorax, 12 mm.\nLesion O: Left parietal acute subdural hematoma, 14 mm.\nLesion T: Right apical pneumothorax, 15 mm.\nLesion Y: Acute left pulmonary embolism.\nImpression)\nLesion O: Left parietal acute subdural hematoma, 14 mm.\nLesion T: Right apical pneumothorax, 15 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-9-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\nLesion 137: Left parietal acute subdural hematoma, 14 mm.\nLesion 138: Right apical pneumothorax, 15 mm.\nLesion 139: Acute left pulmonary embolism.\nLesion 140: Left pneumothorax, 12 mm.\nImpression)\nLesion 137: Left parietal acute subdural hematoma, 14 mm.\nLesion 140: Left pneumothorax, 12 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-9-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\nLesion J: Right apical pneumothorax, 15 mm.\nLesion O: Acute left pulmonary embolism.\nLesion T: Left pneumothorax, 12 mm.\nLesion Y: Left parietal acute subdural hematoma, 14 mm.\nImpression)\nLesion T: Left pneumothorax, 12 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-9-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\nLesion 137: Acute left pulmonary embolism.\nLesion 138: Left pneumothorax, 12 mm.\nLesion 139: Left parietal acute subdural hematoma, 14 mm.\nLesion 140: Right apical pneumothorax, 15 mm.\nImpression)\n  Lesion 139: Left parietal acute subdural hematoma, 14 mm.\n  Lesion 137: Acute left pulmonary embolism.\n  Lesion 140: Right apical pneumothorax, 15 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-9-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\nLesion 137: Acute left pulmonary embolism.\nLesion 138: Left pneumothorax, 12 mm.\nLesion 139: Left parietal acute subdural hematoma, 14 mm.\nLesion 140: Right apical pneumothorax, 15 mm.\nImpression)\nLesion 137: Acute right pulmonary embolism.\nLesion 138: Left pneumothorax, 12 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-9-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion 137: Acute left pulmonary embolism.\nLesion 138: Left pneumothorax, 12 mm.\nLesion 139: Left parietal acute subdural hematoma, 14 mm.\nLesion 140: Right apical pneumothorax, 15 mm.\nNew examination\nImpression)\nLesion 139: Left parietal acute subdural hematoma, 14 mm.\nLesion 137: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-9-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 15 mm.\nLeft pneumothorax, 12 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-9-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\n병변 137: 좌측 급성 폐색전증.\n병변 138: 좌측 기흉 12 mm.\n병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 140: 우측 폐첨부 기흉 15 mm.\n판독：\n병변 140: 우측 폐첨부 기흉 15 mm.\n병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 138: 좌측 기흉 12 mm.\n병변 137: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-9-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\n병변 J: 좌측 기흉 12 mm.\n병변 O: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 T: 우측 폐첨부 기흉 15 mm.\n병변 Y: 좌측 급성 폐색전증.\n판독：\n병변 O: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 T: 우측 폐첨부 기흉 15 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-9-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\n병변 137: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 138: 우측 폐첨부 기흉 15 mm.\n병변 139: 좌측 급성 폐색전증.\n병변 140: 좌측 기흉 12 mm.\n판독：\n병변 137: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 140: 좌측 기흉 12 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-9-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\n병변 J: 우측 폐첨부 기흉 15 mm.\n병변 O: 좌측 급성 폐색전증.\n병변 T: 좌측 기흉 12 mm.\n병변 Y: 좌측 두정엽 급성 경막하출혈 14 mm.\n판독：\n병변 T: 좌측 기흉 12 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-9-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\n병변 137: 좌측 급성 폐색전증.\n병변 138: 좌측 기흉 12 mm.\n병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 140: 우측 폐첨부 기흉 15 mm.\n판독：\n  병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n  병변 137: 좌측 급성 폐색전증.\n  병변 140: 우측 폐첨부 기흉 15 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-9-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\n병변 137: 좌측 급성 폐색전증.\n병변 138: 좌측 기흉 12 mm.\n병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 140: 우측 폐첨부 기흉 15 mm.\n판독：\n병변 137: 우측 급성 폐색전증.\n병변 138: 좌측 기흉 12 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-9-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\n병변 137: 좌측 급성 폐색전증.\n병변 138: 좌측 기흉 12 mm.\n병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 140: 우측 폐첨부 기흉 15 mm.\n새 검사\n판독：\n병변 139: 좌측 두정엽 급성 경막하출혈 14 mm.\n병변 137: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-9-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 15 mm.\n좌측 기흉 12 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-10-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion K: Left parietal acute subdural hematoma, 15 mm.\r\nLesion P: Right apical pneumothorax, 16 mm.\r\nLesion U: Left pneumothorax, 13 mm.\r\nLesion Z: Acute left pulmonary embolism.\r\nImpression)\r\nLesion Z: Acute left pulmonary embolism.\r\nLesion U: Left pneumothorax, 13 mm.\r\nLesion P: Right apical pneumothorax, 16 mm.\r\nLesion K: Left parietal acute subdural hematoma, 15 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-10-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 141: Right apical pneumothorax, 16 mm.\r\nLesion 142: Left pneumothorax, 13 mm.\r\nLesion 143: Acute left pulmonary embolism.\r\nLesion 144: Left parietal acute subdural hematoma, 15 mm.\r\nImpression)\r\nLesion 142: Left pneumothorax, 13 mm.\r\nLesion 143: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-10-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion K: Left pneumothorax, 13 mm.\r\nLesion P: Acute left pulmonary embolism.\r\nLesion U: Left parietal acute subdural hematoma, 15 mm.\r\nLesion Z: Right apical pneumothorax, 16 mm.\r\nImpression)\r\nLesion K: Left pneumothorax, 13 mm.\r\nLesion Z: Right apical pneumothorax, 16 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-10-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 141: Acute left pulmonary embolism.\r\nLesion 142: Left parietal acute subdural hematoma, 15 mm.\r\nLesion 143: Right apical pneumothorax, 16 mm.\r\nLesion 144: Left pneumothorax, 13 mm.\r\nImpression)\r\nLesion 143: Right apical pneumothorax, 16 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-10-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion K: Left parietal acute subdural hematoma, 15 mm.\r\nLesion P: Right apical pneumothorax, 16 mm.\r\nLesion U: Left pneumothorax, 13 mm.\r\nLesion Z: Acute left pulmonary embolism.\r\nImpression)\r\n  Lesion U: Left pneumothorax, 13 mm.\r\n  Lesion K: Left parietal acute subdural hematoma, 15 mm.\r\n  Lesion Z: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-10-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion K: Left parietal acute subdural hematoma, 15 mm.\r\nLesion P: Right apical pneumothorax, 16 mm.\r\nLesion U: Left pneumothorax, 13 mm.\r\nLesion Z: Acute left pulmonary embolism.\r\nImpression)\r\nLesion K: Left parietal acute subdural hematoma, 15 cm.\r\nLesion P: Right apical pneumothorax, 16 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-10-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion K: Left parietal acute subdural hematoma, 15 mm.\r\nLesion P: Right apical pneumothorax, 16 mm.\r\nLesion U: Left pneumothorax, 13 mm.\r\nLesion Z: Acute left pulmonary embolism.\r\nNew examination\r\nImpression)\r\nLesion U: Left pneumothorax, 13 mm.\r\nLesion K: Left parietal acute subdural hematoma, 15 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-10-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 16 mm.\r\nLeft pneumothorax, 13 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-10-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n병변 P: 우측 폐첨부 기흉 16 mm.\r\n병변 U: 좌측 기흉 13 mm.\r\n병변 Z: 좌측 급성 폐색전증.\r\n판독：\r\n병변 Z: 좌측 급성 폐색전증.\r\n병변 U: 좌측 기흉 13 mm.\r\n병변 P: 우측 폐첨부 기흉 16 mm.\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-10-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 141: 우측 폐첨부 기흉 16 mm.\r\n병변 142: 좌측 기흉 13 mm.\r\n병변 143: 좌측 급성 폐색전증.\r\n병변 144: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n판독：\r\n병변 142: 좌측 기흉 13 mm.\r\n병변 143: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-10-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 K: 좌측 기흉 13 mm.\r\n병변 P: 좌측 급성 폐색전증.\r\n병변 U: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n병변 Z: 우측 폐첨부 기흉 16 mm.\r\n판독：\r\n병변 K: 좌측 기흉 13 mm.\r\n병변 Z: 우측 폐첨부 기흉 16 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-10-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 141: 좌측 급성 폐색전증.\r\n병변 142: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n병변 143: 우측 폐첨부 기흉 16 mm.\r\n병변 144: 좌측 기흉 13 mm.\r\n판독：\r\n병변 143: 우측 폐첨부 기흉 16 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-10-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n병변 P: 우측 폐첨부 기흉 16 mm.\r\n병변 U: 좌측 기흉 13 mm.\r\n병변 Z: 좌측 급성 폐색전증.\r\n판독：\r\n  병변 U: 좌측 기흉 13 mm.\r\n  병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n  병변 Z: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-10-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n병변 P: 우측 폐첨부 기흉 16 mm.\r\n병변 U: 좌측 기흉 13 mm.\r\n병변 Z: 좌측 급성 폐색전증.\r\n판독：\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 cm.\r\n병변 P: 우측 폐첨부 기흉 16 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-10-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.\r\n병변 P: 우측 폐첨부 기흉 16 mm.\r\n병변 U: 좌측 기흉 13 mm.\r\n병변 Z: 좌측 급성 폐색전증.\r\n새 검사\r\n판독：\r\n병변 U: 좌측 기흉 13 mm.\r\n병변 K: 좌측 두정엽 급성 경막하출혈 15 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-10-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 16 mm.\r\n좌측 기흉 13 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-11-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 145: Left parietal acute subdural hematoma, 16 mm.\r\nLesion 146: Right apical pneumothorax, 17 mm.\r\nLesion 147: Acute left pulmonary embolism.\r\nLesion 148: Left pneumothorax, 14 mm.\r\nImpression)\r\nLesion 148: Left pneumothorax, 14 mm.\r\nLesion 147: Acute left pulmonary embolism.\r\nLesion 146: Right apical pneumothorax, 17 mm.\r\nLesion 145: Left parietal acute subdural hematoma, 16 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-11-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion L: Right apical pneumothorax, 17 mm.\r\nLesion Q: Acute left pulmonary embolism.\r\nLesion V: Left pneumothorax, 14 mm.\r\nLesion A: Left parietal acute subdural hematoma, 16 mm.\r\nImpression)\r\nLesion Q: Acute left pulmonary embolism.\r\nLesion V: Left pneumothorax, 14 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-11-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 145: Acute left pulmonary embolism.\r\nLesion 146: Left pneumothorax, 14 mm.\r\nLesion 147: Left parietal acute subdural hematoma, 16 mm.\r\nLesion 148: Right apical pneumothorax, 17 mm.\r\nImpression)\r\nLesion 145: Acute left pulmonary embolism.\r\nLesion 148: Right apical pneumothorax, 17 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-11-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion L: Left pneumothorax, 14 mm.\r\nLesion Q: Left parietal acute subdural hematoma, 16 mm.\r\nLesion V: Right apical pneumothorax, 17 mm.\r\nLesion A: Acute left pulmonary embolism.\r\nImpression)\r\nLesion V: Right apical pneumothorax, 17 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-11-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 145: Left parietal acute subdural hematoma, 16 mm.\r\nLesion 146: Right apical pneumothorax, 17 mm.\r\nLesion 147: Acute left pulmonary embolism.\r\nLesion 148: Left pneumothorax, 14 mm.\r\nImpression)\r\n  Lesion 147: Acute left pulmonary embolism.\r\n  Lesion 145: Left parietal acute subdural hematoma, 16 mm.\r\n  Lesion 148: Left pneumothorax, 14 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-11-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 145: Left parietal acute subdural hematoma, 16 mm.\r\nLesion 146: Right apical pneumothorax, 17 mm.\r\nLesion 147: Acute left pulmonary embolism.\r\nLesion 148: Left pneumothorax, 14 mm.\r\nImpression)\r\nLesion 145: Left parietal acute subdural hematoma, 16 cm.\r\nLesion 146: Right apical pneumothorax, 17 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-11-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 145: Left parietal acute subdural hematoma, 16 mm.\r\nLesion 146: Right apical pneumothorax, 17 mm.\r\nLesion 147: Acute left pulmonary embolism.\r\nLesion 148: Left pneumothorax, 14 mm.\r\nNew examination\r\nImpression)\r\nLesion 147: Acute left pulmonary embolism.\r\nLesion 145: Left parietal acute subdural hematoma, 16 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-11-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 17 mm.\r\nLeft pneumothorax, 14 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-11-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n병변 146: 우측 폐첨부 기흉 17 mm.\r\n병변 147: 좌측 급성 폐색전증.\r\n병변 148: 좌측 기흉 14 mm.\r\n판독：\r\n병변 148: 좌측 기흉 14 mm.\r\n병변 147: 좌측 급성 폐색전증.\r\n병변 146: 우측 폐첨부 기흉 17 mm.\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-11-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 L: 우측 폐첨부 기흉 17 mm.\r\n병변 Q: 좌측 급성 폐색전증.\r\n병변 V: 좌측 기흉 14 mm.\r\n병변 A: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n판독：\r\n병변 Q: 좌측 급성 폐색전증.\r\n병변 V: 좌측 기흉 14 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-11-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 145: 좌측 급성 폐색전증.\r\n병변 146: 좌측 기흉 14 mm.\r\n병변 147: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n병변 148: 우측 폐첨부 기흉 17 mm.\r\n판독：\r\n병변 145: 좌측 급성 폐색전증.\r\n병변 148: 우측 폐첨부 기흉 17 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-11-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 L: 좌측 기흉 14 mm.\r\n병변 Q: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n병변 V: 우측 폐첨부 기흉 17 mm.\r\n병변 A: 좌측 급성 폐색전증.\r\n판독：\r\n병변 V: 우측 폐첨부 기흉 17 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-11-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n병변 146: 우측 폐첨부 기흉 17 mm.\r\n병변 147: 좌측 급성 폐색전증.\r\n병변 148: 좌측 기흉 14 mm.\r\n판독：\r\n  병변 147: 좌측 급성 폐색전증.\r\n  병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n  병변 148: 좌측 기흉 14 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-11-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n병변 146: 우측 폐첨부 기흉 17 mm.\r\n병변 147: 좌측 급성 폐색전증.\r\n병변 148: 좌측 기흉 14 mm.\r\n판독：\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 cm.\r\n병변 146: 우측 폐첨부 기흉 17 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-11-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.\r\n병변 146: 우측 폐첨부 기흉 17 mm.\r\n병변 147: 좌측 급성 폐색전증.\r\n병변 148: 좌측 기흉 14 mm.\r\n새 검사\r\n판독：\r\n병변 147: 좌측 급성 폐색전증.\r\n병변 145: 좌측 두정엽 급성 경막하출혈 16 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-11-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 17 mm.\r\n좌측 기흉 14 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-12-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\nLesion M: Left pneumothorax, 15 mm.\nLesion R: Acute left pulmonary embolism.\nLesion W: Left parietal acute subdural hematoma, 17 mm.\nLesion B: Right apical pneumothorax, 18 mm.\nImpression)\nLesion B: Right apical pneumothorax, 18 mm.\nLesion W: Left parietal acute subdural hematoma, 17 mm.\nLesion R: Acute left pulmonary embolism.\nLesion M: Left pneumothorax, 15 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-12-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\nLesion 149: Acute left pulmonary embolism.\nLesion 150: Left parietal acute subdural hematoma, 17 mm.\nLesion 151: Right apical pneumothorax, 18 mm.\nLesion 152: Left pneumothorax, 15 mm.\nImpression)\nLesion 150: Left parietal acute subdural hematoma, 17 mm.\nLesion 151: Right apical pneumothorax, 18 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-12-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\nLesion M: Left parietal acute subdural hematoma, 17 mm.\nLesion R: Right apical pneumothorax, 18 mm.\nLesion W: Left pneumothorax, 15 mm.\nLesion B: Acute left pulmonary embolism.\nImpression)\nLesion M: Left parietal acute subdural hematoma, 17 mm.\nLesion B: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-12-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\nLesion 149: Right apical pneumothorax, 18 mm.\nLesion 150: Left pneumothorax, 15 mm.\nLesion 151: Acute left pulmonary embolism.\nLesion 152: Left parietal acute subdural hematoma, 17 mm.\nImpression)\nLesion 151: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-12-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\nLesion M: Left pneumothorax, 15 mm.\nLesion R: Acute left pulmonary embolism.\nLesion W: Left parietal acute subdural hematoma, 17 mm.\nLesion B: Right apical pneumothorax, 18 mm.\nImpression)\n  Lesion W: Left parietal acute subdural hematoma, 17 mm.\n  Lesion M: Left pneumothorax, 15 mm.\n  Lesion B: Right apical pneumothorax, 18 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-12-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\nLesion M: Left pneumothorax, 15 mm.\nLesion R: Acute left pulmonary embolism.\nLesion W: Left parietal acute subdural hematoma, 17 mm.\nLesion B: Right apical pneumothorax, 18 mm.\nImpression)\nLesion M: Left pneumothorax, 15 cm.\nLesion R: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-12-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion M: Left pneumothorax, 15 mm.\nLesion R: Acute left pulmonary embolism.\nLesion W: Left parietal acute subdural hematoma, 17 mm.\nLesion B: Right apical pneumothorax, 18 mm.\nNew examination\nImpression)\nLesion W: Left parietal acute subdural hematoma, 17 mm.\nLesion M: Left pneumothorax, 15 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-12-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 18 mm.\nLeft pneumothorax, 15 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-12-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\n병변 M: 좌측 기흉 15 mm.\n병변 R: 좌측 급성 폐색전증.\n병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 B: 우측 폐첨부 기흉 18 mm.\n판독：\n병변 B: 우측 폐첨부 기흉 18 mm.\n병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 R: 좌측 급성 폐색전증.\n병변 M: 좌측 기흉 15 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-12-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\n병변 149: 좌측 급성 폐색전증.\n병변 150: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 151: 우측 폐첨부 기흉 18 mm.\n병변 152: 좌측 기흉 15 mm.\n판독：\n병변 150: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 151: 우측 폐첨부 기흉 18 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-12-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\n병변 M: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 R: 우측 폐첨부 기흉 18 mm.\n병변 W: 좌측 기흉 15 mm.\n병변 B: 좌측 급성 폐색전증.\n판독：\n병변 M: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 B: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-12-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\n병변 149: 우측 폐첨부 기흉 18 mm.\n병변 150: 좌측 기흉 15 mm.\n병변 151: 좌측 급성 폐색전증.\n병변 152: 좌측 두정엽 급성 경막하출혈 17 mm.\n판독：\n병변 151: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-12-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\n병변 M: 좌측 기흉 15 mm.\n병변 R: 좌측 급성 폐색전증.\n병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 B: 우측 폐첨부 기흉 18 mm.\n판독：\n  병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n  병변 M: 좌측 기흉 15 mm.\n  병변 B: 우측 폐첨부 기흉 18 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-12-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\n병변 M: 좌측 기흉 15 mm.\n병변 R: 좌측 급성 폐색전증.\n병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 B: 우측 폐첨부 기흉 18 mm.\n판독：\n병변 M: 좌측 기흉 15 cm.\n병변 R: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-12-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\n병변 M: 좌측 기흉 15 mm.\n병변 R: 좌측 급성 폐색전증.\n병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 B: 우측 폐첨부 기흉 18 mm.\n새 검사\n판독：\n병변 W: 좌측 두정엽 급성 경막하출혈 17 mm.\n병변 M: 좌측 기흉 15 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-12-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 18 mm.\n좌측 기흉 15 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-13-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 153: Acute left pulmonary embolism.\r\nLesion 154: Left pneumothorax, 16 mm.\r\nLesion 155: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 156: Right apical pneumothorax, 19 mm.\r\nImpression)\r\nLesion 156: Right apical pneumothorax, 19 mm.\r\nLesion 155: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 154: Left pneumothorax, 16 mm.\r\nLesion 153: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-13-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion N: Left pneumothorax, 16 mm.\r\nLesion S: Left parietal acute subdural hematoma, 18 mm.\r\nLesion X: Right apical pneumothorax, 19 mm.\r\nLesion C: Acute left pulmonary embolism.\r\nImpression)\r\nLesion S: Left parietal acute subdural hematoma, 18 mm.\r\nLesion X: Right apical pneumothorax, 19 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-13-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 153: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 154: Right apical pneumothorax, 19 mm.\r\nLesion 155: Acute left pulmonary embolism.\r\nLesion 156: Left pneumothorax, 16 mm.\r\nImpression)\r\nLesion 153: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 156: Left pneumothorax, 16 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-13-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion N: Right apical pneumothorax, 19 mm.\r\nLesion S: Acute left pulmonary embolism.\r\nLesion X: Left pneumothorax, 16 mm.\r\nLesion C: Left parietal acute subdural hematoma, 18 mm.\r\nImpression)\r\nLesion X: Left pneumothorax, 16 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-13-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 153: Acute left pulmonary embolism.\r\nLesion 154: Left pneumothorax, 16 mm.\r\nLesion 155: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 156: Right apical pneumothorax, 19 mm.\r\nImpression)\r\n  Lesion 155: Left parietal acute subdural hematoma, 18 mm.\r\n  Lesion 153: Acute left pulmonary embolism.\r\n  Lesion 156: Right apical pneumothorax, 19 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-13-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 153: Acute left pulmonary embolism.\r\nLesion 154: Left pneumothorax, 16 mm.\r\nLesion 155: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 156: Right apical pneumothorax, 19 mm.\r\nImpression)\r\nLesion 153: Acute right pulmonary embolism.\r\nLesion 154: Left pneumothorax, 16 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-13-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 153: Acute left pulmonary embolism.\r\nLesion 154: Left pneumothorax, 16 mm.\r\nLesion 155: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 156: Right apical pneumothorax, 19 mm.\r\nNew examination\r\nImpression)\r\nLesion 155: Left parietal acute subdural hematoma, 18 mm.\r\nLesion 153: Acute left pulmonary embolism.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-13-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 19 mm.\r\nLeft pneumothorax, 16 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-13-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 153: 좌측 급성 폐색전증.\r\n병변 154: 좌측 기흉 16 mm.\r\n병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 156: 우측 폐첨부 기흉 19 mm.\r\n판독：\r\n병변 156: 우측 폐첨부 기흉 19 mm.\r\n병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 154: 좌측 기흉 16 mm.\r\n병변 153: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-13-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 N: 좌측 기흉 16 mm.\r\n병변 S: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 X: 우측 폐첨부 기흉 19 mm.\r\n병변 C: 좌측 급성 폐색전증.\r\n판독：\r\n병변 S: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 X: 우측 폐첨부 기흉 19 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-13-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 153: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 154: 우측 폐첨부 기흉 19 mm.\r\n병변 155: 좌측 급성 폐색전증.\r\n병변 156: 좌측 기흉 16 mm.\r\n판독：\r\n병변 153: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 156: 좌측 기흉 16 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-13-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 N: 우측 폐첨부 기흉 19 mm.\r\n병변 S: 좌측 급성 폐색전증.\r\n병변 X: 좌측 기흉 16 mm.\r\n병변 C: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n판독：\r\n병변 X: 좌측 기흉 16 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-13-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 153: 좌측 급성 폐색전증.\r\n병변 154: 좌측 기흉 16 mm.\r\n병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 156: 우측 폐첨부 기흉 19 mm.\r\n판독：\r\n  병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n  병변 153: 좌측 급성 폐색전증.\r\n  병변 156: 우측 폐첨부 기흉 19 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-13-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 153: 좌측 급성 폐색전증.\r\n병변 154: 좌측 기흉 16 mm.\r\n병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 156: 우측 폐첨부 기흉 19 mm.\r\n판독：\r\n병변 153: 우측 급성 폐색전증.\r\n병변 154: 좌측 기흉 16 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-13-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 153: 좌측 급성 폐색전증.\r\n병변 154: 좌측 기흉 16 mm.\r\n병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 156: 우측 폐첨부 기흉 19 mm.\r\n새 검사\r\n판독：\r\n병변 155: 좌측 두정엽 급성 경막하출혈 18 mm.\r\n병변 153: 좌측 급성 폐색전증.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-13-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 19 mm.\r\n좌측 기흉 16 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-14-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion O: Left parietal acute subdural hematoma, 19 mm.\r\nLesion T: Right apical pneumothorax, 20 mm.\r\nLesion Y: Left pneumothorax, 17 mm.\r\nLesion D: Acute left pulmonary embolism.\r\nImpression)\r\nLesion D: Acute left pulmonary embolism.\r\nLesion Y: Left pneumothorax, 17 mm.\r\nLesion T: Right apical pneumothorax, 20 mm.\r\nLesion O: Left parietal acute subdural hematoma, 19 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-14-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 157: Right apical pneumothorax, 20 mm.\r\nLesion 158: Left pneumothorax, 17 mm.\r\nLesion 159: Acute left pulmonary embolism.\r\nLesion 160: Left parietal acute subdural hematoma, 19 mm.\r\nImpression)\r\nLesion 158: Left pneumothorax, 17 mm.\r\nLesion 159: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-14-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\r\nLesion O: Left pneumothorax, 17 mm.\r\nLesion T: Acute left pulmonary embolism.\r\nLesion Y: Left parietal acute subdural hematoma, 19 mm.\r\nLesion D: Right apical pneumothorax, 20 mm.\r\nImpression)\r\nLesion O: Left pneumothorax, 17 mm.\r\nLesion D: Right apical pneumothorax, 20 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-14-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\r\nLesion 157: Acute left pulmonary embolism.\r\nLesion 158: Left parietal acute subdural hematoma, 19 mm.\r\nLesion 159: Right apical pneumothorax, 20 mm.\r\nLesion 160: Left pneumothorax, 17 mm.\r\nImpression)\r\nLesion 159: Right apical pneumothorax, 20 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-14-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion O: Left parietal acute subdural hematoma, 19 mm.\r\nLesion T: Right apical pneumothorax, 20 mm.\r\nLesion Y: Left pneumothorax, 17 mm.\r\nLesion D: Acute left pulmonary embolism.\r\nImpression)\r\n  Lesion Y: Left pneumothorax, 17 mm.\r\n  Lesion O: Left parietal acute subdural hematoma, 19 mm.\r\n  Lesion D: Acute left pulmonary embolism.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-14-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\r\nLesion O: Left parietal acute subdural hematoma, 19 mm.\r\nLesion T: Right apical pneumothorax, 20 mm.\r\nLesion Y: Left pneumothorax, 17 mm.\r\nLesion D: Acute left pulmonary embolism.\r\nImpression)\r\nLesion O: Left parietal acute subdural hematoma, 19 cm.\r\nLesion T: Right apical pneumothorax, 20 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-14-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\r\nLesion O: Left parietal acute subdural hematoma, 19 mm.\r\nLesion T: Right apical pneumothorax, 20 mm.\r\nLesion Y: Left pneumothorax, 17 mm.\r\nLesion D: Acute left pulmonary embolism.\r\nNew examination\r\nImpression)\r\nLesion Y: Left pneumothorax, 17 mm.\r\nLesion O: Left parietal acute subdural hematoma, 19 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-14-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 20 mm.\r\nLeft pneumothorax, 17 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-14-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n병변 T: 우측 폐첨부 기흉 20 mm.\r\n병변 Y: 좌측 기흉 17 mm.\r\n병변 D: 좌측 급성 폐색전증.\r\n판독：\r\n병변 D: 좌측 급성 폐색전증.\r\n병변 Y: 좌측 기흉 17 mm.\r\n병변 T: 우측 폐첨부 기흉 20 mm.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-14-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\r\n병변 157: 우측 폐첨부 기흉 20 mm.\r\n병변 158: 좌측 기흉 17 mm.\r\n병변 159: 좌측 급성 폐색전증.\r\n병변 160: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n판독：\r\n병변 158: 좌측 기흉 17 mm.\r\n병변 159: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-14-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\r\n병변 O: 좌측 기흉 17 mm.\r\n병변 T: 좌측 급성 폐색전증.\r\n병변 Y: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n병변 D: 우측 폐첨부 기흉 20 mm.\r\n판독：\r\n병변 O: 좌측 기흉 17 mm.\r\n병변 D: 우측 폐첨부 기흉 20 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-14-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\r\n병변 157: 좌측 급성 폐색전증.\r\n병변 158: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n병변 159: 우측 폐첨부 기흉 20 mm.\r\n병변 160: 좌측 기흉 17 mm.\r\n판독：\r\n병변 159: 우측 폐첨부 기흉 20 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-14-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n병변 T: 우측 폐첨부 기흉 20 mm.\r\n병변 Y: 좌측 기흉 17 mm.\r\n병변 D: 좌측 급성 폐색전증.\r\n판독：\r\n  병변 Y: 좌측 기흉 17 mm.\r\n  병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n  병변 D: 좌측 급성 폐색전증.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-14-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n병변 T: 우측 폐첨부 기흉 20 mm.\r\n병변 Y: 좌측 기흉 17 mm.\r\n병변 D: 좌측 급성 폐색전증.\r\n판독：\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 cm.\r\n병변 T: 우측 폐첨부 기흉 20 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-14-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.\r\n병변 T: 우측 폐첨부 기흉 20 mm.\r\n병변 Y: 좌측 기흉 17 mm.\r\n병변 D: 좌측 급성 폐색전증.\r\n새 검사\r\n판독：\r\n병변 Y: 좌측 기흉 17 mm.\r\n병변 O: 좌측 두정엽 급성 경막하출혈 19 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-14-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 20 mm.\r\n좌측 기흉 17 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-15-en",
+    "family": "reversed",
+    "lang": "en",
+    "text": "Findings:\nLesion 161: Left parietal acute subdural hematoma, 20 mm.\nLesion 162: Right apical pneumothorax, 21 mm.\nLesion 163: Acute left pulmonary embolism.\nLesion 164: Left pneumothorax, 18 mm.\nImpression)\nLesion 164: Left pneumothorax, 18 mm.\nLesion 163: Acute left pulmonary embolism.\nLesion 162: Right apical pneumothorax, 21 mm.\nLesion 161: Left parietal acute subdural hematoma, 20 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-15-en",
+    "family": "middle",
+    "lang": "en",
+    "text": "Findings:\nLesion P: Right apical pneumothorax, 21 mm.\nLesion U: Acute left pulmonary embolism.\nLesion Z: Left pneumothorax, 18 mm.\nLesion E: Left parietal acute subdural hematoma, 20 mm.\nImpression)\nLesion U: Acute left pulmonary embolism.\nLesion Z: Left pneumothorax, 18 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-15-en",
+    "family": "edges",
+    "lang": "en",
+    "text": "Findings:\nLesion 161: Acute left pulmonary embolism.\nLesion 162: Left pneumothorax, 18 mm.\nLesion 163: Left parietal acute subdural hematoma, 20 mm.\nLesion 164: Right apical pneumothorax, 21 mm.\nImpression)\nLesion 161: Acute left pulmonary embolism.\nLesion 164: Right apical pneumothorax, 21 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-15-en",
+    "family": "single",
+    "lang": "en",
+    "text": "Findings:\nLesion P: Left pneumothorax, 18 mm.\nLesion U: Left parietal acute subdural hematoma, 20 mm.\nLesion Z: Right apical pneumothorax, 21 mm.\nLesion E: Acute left pulmonary embolism.\nImpression)\nLesion Z: Right apical pneumothorax, 21 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-15-en",
+    "family": "mixed",
+    "lang": "en",
+    "text": "Findings:\nLesion 161: Left parietal acute subdural hematoma, 20 mm.\nLesion 162: Right apical pneumothorax, 21 mm.\nLesion 163: Acute left pulmonary embolism.\nLesion 164: Left pneumothorax, 18 mm.\nImpression)\n  Lesion 163: Acute left pulmonary embolism.\n  Lesion 161: Left parietal acute subdural hematoma, 20 mm.\n  Lesion 164: Left pneumothorax, 18 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-15-en",
+    "family": "changed",
+    "lang": "en",
+    "text": "Findings:\nLesion 161: Left parietal acute subdural hematoma, 20 mm.\nLesion 162: Right apical pneumothorax, 21 mm.\nLesion 163: Acute left pulmonary embolism.\nLesion 164: Left pneumothorax, 18 mm.\nImpression)\nLesion 161: Left parietal acute subdural hematoma, 20 cm.\nLesion 162: Right apical pneumothorax, 21 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-15-en",
+    "family": "episode",
+    "lang": "en",
+    "text": "Findings:\nLesion 161: Left parietal acute subdural hematoma, 20 mm.\nLesion 162: Right apical pneumothorax, 21 mm.\nLesion 163: Acute left pulmonary embolism.\nLesion 164: Left pneumothorax, 18 mm.\nNew examination\nImpression)\nLesion 163: Acute left pulmonary embolism.\nLesion 161: Left parietal acute subdural hematoma, 20 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-15-en",
+    "family": "sides",
+    "lang": "en",
+    "text": "Right apical pneumothorax, 21 mm.\nLeft pneumothorax, 18 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  },
+  {
+    "id": "reversed-15-ko",
+    "family": "reversed",
+    "lang": "ko",
+    "text": "소견)\n병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.\n병변 162: 우측 폐첨부 기흉 21 mm.\n병변 163: 좌측 급성 폐색전증.\n병변 164: 좌측 기흉 18 mm.\n판독：\n병변 164: 좌측 기흉 18 mm.\n병변 163: 좌측 급성 폐색전증.\n병변 162: 우측 폐첨부 기흉 21 mm.\n병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.",
+    "groups": [
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "complete": true
+  },
+  {
+    "id": "middle-15-ko",
+    "family": "middle",
+    "lang": "ko",
+    "text": "소견)\n병변 P: 우측 폐첨부 기흉 21 mm.\n병변 U: 좌측 급성 폐색전증.\n병변 Z: 좌측 기흉 18 mm.\n병변 E: 좌측 두정엽 급성 경막하출혈 20 mm.\n판독：\n병변 U: 좌측 급성 폐색전증.\n병변 Z: 좌측 기흉 18 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "edges-15-ko",
+    "family": "edges",
+    "lang": "ko",
+    "text": "소견)\n병변 161: 좌측 급성 폐색전증.\n병변 162: 좌측 기흉 18 mm.\n병변 163: 좌측 두정엽 급성 경막하출혈 20 mm.\n병변 164: 우측 폐첨부 기흉 21 mm.\n판독：\n병변 161: 좌측 급성 폐색전증.\n병변 164: 우측 폐첨부 기흉 21 mm.",
+    "groups": [
+      [
+        2,
+        7
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": true
+  },
+  {
+    "id": "single-15-ko",
+    "family": "single",
+    "lang": "ko",
+    "text": "소견)\n병변 P: 좌측 기흉 18 mm.\n병변 U: 좌측 두정엽 급성 경막하출혈 20 mm.\n병변 Z: 우측 폐첨부 기흉 21 mm.\n병변 E: 좌측 급성 폐색전증.\n판독：\n병변 Z: 우측 폐첨부 기흉 21 mm.",
+    "groups": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "complete": true
+  },
+  {
+    "id": "mixed-15-ko",
+    "family": "mixed",
+    "lang": "ko",
+    "text": "소견)\n병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.\n병변 162: 우측 폐첨부 기흉 21 mm.\n병변 163: 좌측 급성 폐색전증.\n병변 164: 좌측 기흉 18 mm.\n판독：\n  병변 163: 좌측 급성 폐색전증.\n  병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.\n  병변 164: 좌측 기흉 18 mm.",
+    "groups": [
+      [
+        2,
+        8
+      ],
+      [
+        3
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "complete": true
+  },
+  {
+    "id": "changed-15-ko",
+    "family": "changed",
+    "lang": "ko",
+    "text": "소견)\n병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.\n병변 162: 우측 폐첨부 기흉 21 mm.\n병변 163: 좌측 급성 폐색전증.\n병변 164: 좌측 기흉 18 mm.\n판독：\n병변 161: 좌측 두정엽 급성 경막하출혈 20 cm.\n병변 162: 우측 폐첨부 기흉 21 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "complete": false
+  },
+  {
+    "id": "episode-15-ko",
+    "family": "episode",
+    "lang": "ko",
+    "text": "소견)\n병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.\n병변 162: 우측 폐첨부 기흉 21 mm.\n병변 163: 좌측 급성 폐색전증.\n병변 164: 좌측 기흉 18 mm.\n새 검사\n판독：\n병변 163: 좌측 급성 폐색전증.\n병변 161: 좌측 두정엽 급성 경막하출혈 20 mm.",
+    "groups": null,
+    "ids": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9
+    ],
+    "complete": false
+  },
+  {
+    "id": "sides-15-ko",
+    "family": "sides",
+    "lang": "ko",
+    "text": "우측 폐첨부 기흉 21 mm.\n좌측 기흉 18 mm.",
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "ids": [
+      1,
+      2
+    ],
+    "complete": true
+  }
+]
