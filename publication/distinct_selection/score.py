@@ -144,8 +144,18 @@ def run():
     paths = [ROOT / f"{arm}.jsonl" for arm in ("baseline", "candidate")]
     if all(path.exists() for path in paths):
         counts = Counter()
+        paired = Counter()
         arms = [read_rows(path) for path in paths]
         for (name, case_id), old, new in zip(schedule(), *arms, strict=True):
+            before = score(PANEL[case_id], old["reading"])["passed"]
+            after = score(PANEL[case_id], new["reading"])["passed"]
+            transition = {
+                (0, 0): "both_failed",
+                (0, 1): "recovered",
+                (1, 0): "regressed",
+                (1, 1): "both_passed",
+            }
+            paired[transition[before, after]] += 1
             for arm, row, reader in [
                 ("baseline", old, read_section_instances),
                 ("candidate", new, read_distinct_instances),
@@ -181,6 +191,7 @@ def run():
         assert counts["baseline"] == 90 and counts["candidate"] + counts["reused"] == 90
         assert {r["model"] for r in arms[1]} == set(MODELS)
         receipt["calls"] = counts
+        receipt["paired_readings"] = paired
     print(json.dumps(receipt, ensure_ascii=False, indent=2, sort_keys=True))
 
 
